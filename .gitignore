@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Инструменты
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# IDE
+.idea/
+
+# Секреты и локальное окружение
+.env
+*.local
+
+# Данные — в репозиторий не кладём
+data/
+*.parquet
