@@ -4,7 +4,10 @@ version = "0.1.0"
 description = "Аналитическая платформа по рынку вакансий"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "boto3>=1.43.97",
     "httpx>=0.27",
+    "pyarrow>=25.0.1",
+    "python-dotenv>=1.2.3",
 ]
 
 [dependency-groups]
@@ -13,6 +16,7 @@ dev = [
     "mypy>=1.11",
     "pytest>=8.3",
     "apache-airflow-task-sdk>=1.3.2",
+    "boto3-stubs[s3]>=1.43.97",
 ]
 
 [tool.ruff]
@@ -29,3 +33,11 @@ ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vacancy_analytics"]
+
