@@ -1,4 +1,5 @@
 import json
+
 import httpx
 
 ASHBY_CANDIDATES = ["tailwind", "addi", "armory", "bynder", "terra", "nous"]
@@ -30,10 +31,7 @@ def main() -> None:
 
         print(f"\n{'=' * 60}\nASHBY — ищем борд с вакансиями\n{'=' * 60}")
         for slug in ASHBY_CANDIDATES:
-            url = (
-                f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
-                "?includeCompensation=true"
-            )
+            url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true"
             jobs = client.get(url).json().get("jobs", [])
             print(f"{slug:<12} вакансий: {len(jobs)}")
             if jobs:
