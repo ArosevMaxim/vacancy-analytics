@@ -107,7 +107,7 @@ def write_partition(
     jobs: Iterable[RawJob],
     vendor: str,
     logical_date: date,
-    batch_size: int = 20_000,
+    batch_size: int = 5_000,
     bucket: str = RAW_BUCKET,
 ) -> list[tuple[str, int]]:
     written: list[tuple[str, int]] = []

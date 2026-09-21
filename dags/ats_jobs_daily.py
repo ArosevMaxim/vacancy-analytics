@@ -3,7 +3,8 @@ from datetime import UTC, date, datetime, timedelta
 
 from airflow.sdk import dag, get_current_context, task
 
-VENDORS = ["greenhouse", "lever", "ashby"]
+ATS_VENDORS = ["greenhouse", "lever", "ashby"]
+ALL_VENDORS = [*ATS_VENDORS, "amazon"]
 LIMIT_PER_VENDOR = 170
 
 
@@ -34,6 +35,12 @@ def ats_jobs_daily() -> None:
         )
 
     @task
+    def collect_amazon() -> dict[str, int]:
+        from vacancy_analytics.sources.leaders import amazon
+
+        return amazon.collect_amazon(resolve_run_date())
+
+    @task
     def load(vendor: str) -> dict[str, int]:
         from vacancy_analytics.ods import load_vendor
 
@@ -51,12 +58,13 @@ def ats_jobs_daily() -> None:
 
         sync_jobs(resolve_run_date())
 
-    (
-            collect.expand(vendor=VENDORS)
-            >> load.expand(vendor=VENDORS)
-            >> merge.expand(vendor=VENDORS)
-            >> sync()
-    )
+    ats = collect.expand(vendor=ATS_VENDORS)
+    leaders = collect_amazon()
+    loaded = load.expand(vendor=ALL_VENDORS)
+
+    ats >> loaded
+    leaders >> loaded
+    loaded >> merge.expand(vendor=ALL_VENDORS) >> sync()
 
 
 ats_jobs_daily()
