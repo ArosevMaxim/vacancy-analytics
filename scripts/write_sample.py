@@ -1,6 +1,6 @@
 import csv
 import random
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime
 from pathlib import Path
 
 import httpx
@@ -25,7 +25,7 @@ def main() -> None:
         rows = list(csv.DictReader(f))
 
     logical_date = date.today()
-    ingested_at = datetime.now(timezone.utc)
+    ingested_at = datetime.now(UTC)
     s3 = make_s3_client()
 
     with httpx.Client(timeout=30.0, follow_redirects=True) as client:

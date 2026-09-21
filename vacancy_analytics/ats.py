@@ -1,4 +1,7 @@
+import threading
 import time
+from collections.abc import Iterator, Sequence
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -9,6 +12,22 @@ BOARD_URLS: dict[str, str] = {
     "lever": "https://api.lever.co/v0/postings/{slug}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true",
 }
+
+
+class RateLimiter:
+    def __init__(self, calls_per_second: float) -> None:
+        self._min_interval = 1.0 / calls_per_second
+        self._lock = threading.Lock()
+        self._next_allowed = 0.0
+
+    def acquire(self) -> None:
+        with self._lock:
+            now = time.monotonic()
+            wait = self._next_allowed - now
+            if wait > 0:
+                time.sleep(wait)
+                now += wait
+            self._next_allowed = now + self._min_interval
 
 
 def build_url(vendor: str, slug: str) -> str:
@@ -65,3 +84,21 @@ def fetch_board(
             time.sleep(backoff * 2**attempt)
 
     return BoardResult(vendor, slug, "failed", error=last_error)
+
+
+def fetch_boards(
+    client: httpx.Client,
+    boards: Sequence[tuple[str, str]],
+    workers: int = 8,
+    calls_per_second: float = 4.0,
+) -> Iterator[BoardResult]:
+    limiters = {vendor: RateLimiter(calls_per_second) for vendor in BOARD_URLS}
+
+    def task(vendor: str, slug: str) -> BoardResult:
+        limiters[vendor].acquire()
+        return fetch_board(client, vendor, slug)
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(task, vendor, slug) for vendor, slug in boards]
+        for future in as_completed(futures):
+            yield future.result()

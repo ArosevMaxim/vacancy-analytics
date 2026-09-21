@@ -1,6 +1,7 @@
 import io
 import json
 import os
+from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from datetime import date, datetime
 from typing import Any
@@ -85,3 +86,52 @@ def write_parquet(
 
     client.put_object(Bucket=bucket, Key=key, Body=body)
     return len(body)
+
+
+
+def batched(items: Iterable[RawJob], size: int) -> Iterator[list[RawJob]]:
+    batch: list[RawJob] = []
+    for item in items:
+        batch.append(item)
+        if len(batch) >= size:
+            yield batch
+            batch = []
+    if batch:
+        yield batch
+
+
+def write_partition(
+    client: S3Client,
+    jobs: Iterable[RawJob],
+    vendor: str,
+    logical_date: date,
+    batch_size: int = 20_000,
+    bucket: str = RAW_BUCKET,
+) -> list[tuple[str, int]]:
+    written: list[tuple[str, int]] = []
+    for part, chunk in enumerate(batched(jobs, batch_size)):
+        key = build_object_key(vendor, logical_date, part)
+        size = write_parquet(client, chunk, key, bucket)
+        written.append((key, size))
+    return written
+
+def clear_partition(
+    client: S3Client,
+    vendor: str,
+    logical_date: date,
+    bucket: str = RAW_BUCKET,
+) -> int:
+    prefix = f"ats/vendor={vendor}/dt={logical_date.isoformat()}/"
+    paginator = client.get_paginator("list_objects_v2")
+
+    keys: list[str] = []
+    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
+        keys.extend(obj["Key"] for obj in page.get("Contents", []))
+
+    for i in range(0, len(keys), 1000):
+        client.delete_objects(
+            Bucket=bucket,
+            Delete={"Objects": [{"Key": k} for k in keys[i : i + 1000]]},
+        )
+
+    return len(keys)

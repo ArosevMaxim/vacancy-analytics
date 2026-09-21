@@ -1,7 +1,9 @@
+import time
+
 import httpx
 import pytest
 
-from vacancy_analytics.ats import build_url, extract_jobs, fetch_board
+from vacancy_analytics.ats import RateLimiter, build_url, extract_jobs, fetch_board, fetch_boards
 
 
 def test_build_url_greenhouse() -> None:
@@ -91,3 +93,27 @@ def test_fetch_board_does_not_retry_on_404() -> None:
 
     assert result.status == "not_found"
     assert len(calls) == 1
+
+
+def test_rate_limiter_spaces_calls() -> None:
+    limiter = RateLimiter(calls_per_second=20.0)
+
+    start = time.monotonic()
+    for _ in range(5):
+        limiter.acquire()
+    elapsed = time.monotonic() - start
+
+    assert elapsed >= 0.2
+
+
+def test_fetch_boards_returns_all() -> None:
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, json={"jobs": [{"id": 1}]})
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    boards = [("greenhouse", f"slug-{i}") for i in range(12)]
+
+    results = list(fetch_boards(client, boards, workers=4, calls_per_second=100.0))
+
+    assert len(results) == 12
+    assert all(r.status == "ok" for r in results)
