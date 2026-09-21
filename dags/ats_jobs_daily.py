@@ -45,10 +45,17 @@ def ats_jobs_daily() -> None:
 
         return merge_vendor(vendor, resolve_run_date())
 
+    @task
+    def sync() -> None:
+        from vacancy_analytics.warehouse import sync_jobs
+
+        sync_jobs(resolve_run_date())
+
     (
-        collect.expand(vendor=VENDORS)
-        >> load.expand(vendor=VENDORS)
-        >> merge.expand(vendor=VENDORS)
+            collect.expand(vendor=VENDORS)
+            >> load.expand(vendor=VENDORS)
+            >> merge.expand(vendor=VENDORS)
+            >> sync()
     )
 
 
