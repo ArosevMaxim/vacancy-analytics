@@ -5,7 +5,7 @@ import io
 import os
 from collections.abc import Iterator
 from contextlib import closing
-from datetime import date
+from datetime import date, timedelta
 from typing import TYPE_CHECKING
 
 import psycopg2
@@ -145,3 +145,13 @@ def merge_jobs(conn: connection, vendor: str, logical_date: date) -> dict[str, i
 def merge_vendor(vendor: str, logical_date: date) -> dict[str, int]:
     with closing(connect_ods()) as conn:
         return merge_jobs(conn, vendor, logical_date)
+
+def prune_ods(logical_date: date, keep_days: int = 7) -> dict[str, int]:
+    cutoff = logical_date - timedelta(days=keep_days)
+    result: dict[str, int] = {}
+    with closing(connect_ods()) as conn:
+        with conn, conn.cursor() as cur:
+            for table in ("ods.raw_jobs", "ods.board_status"):
+                cur.execute(f"delete from {table} where logical_date < %s", (cutoff,))
+                result[table] = cur.rowcount
+    return result

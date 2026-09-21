@@ -58,13 +58,19 @@ def ats_jobs_daily() -> None:
 
         sync_jobs(resolve_run_date())
 
+    @task
+    def prune() -> dict[str, int]:
+        from vacancy_analytics.ods import prune_ods
+
+        return prune_ods(resolve_run_date())
+
     ats = collect.expand(vendor=ATS_VENDORS)
     leaders = collect_amazon()
     loaded = load.expand(vendor=ALL_VENDORS)
 
     ats >> loaded
     leaders >> loaded
-    loaded >> merge.expand(vendor=ALL_VENDORS) >> sync()
+    loaded >> merge.expand(vendor=ALL_VENDORS) >> sync() >> prune()
 
 
 ats_jobs_daily()
