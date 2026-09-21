@@ -6,7 +6,7 @@ from pathlib import Path
 import httpx
 from dotenv import load_dotenv
 
-from vacancy_analytics.ats import fetch_board
+from vacancy_analytics.sources.ats.client import fetch_board
 from vacancy_analytics.storage import (
     build_object_key,
     make_s3_client,

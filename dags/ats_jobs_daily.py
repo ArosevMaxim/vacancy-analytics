@@ -24,7 +24,7 @@ def resolve_run_date() -> date:
 def ats_jobs_daily() -> None:
     @task
     def collect(vendor: str) -> dict[str, int]:
-        from vacancy_analytics.pipeline import collect_vendor
+        from vacancy_analytics.sources.ats.collect import collect_vendor
 
         return collect_vendor(
             vendor=vendor,

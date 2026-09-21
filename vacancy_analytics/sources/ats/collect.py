@@ -6,7 +6,7 @@ from pathlib import Path
 
 import httpx
 
-from vacancy_analytics.ats import fetch_boards
+from vacancy_analytics.sources.ats.client import fetch_boards
 from vacancy_analytics.storage import (
     RawJob,
     clear_partition,

@@ -3,7 +3,13 @@ import time
 import httpx
 import pytest
 
-from vacancy_analytics.ats import RateLimiter, build_url, extract_jobs, fetch_board, fetch_boards
+from vacancy_analytics.sources.ats.client import (
+    RateLimiter,
+    build_url,
+    extract_jobs,
+    fetch_board,
+    fetch_boards,
+)
 
 
 def test_build_url_greenhouse() -> None:

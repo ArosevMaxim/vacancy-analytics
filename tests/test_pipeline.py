@@ -1,6 +1,6 @@
 import pytest
 
-from vacancy_analytics.pipeline import CollectionFailedError, check_health
+from vacancy_analytics.sources.ats.collect import CollectionFailedError, check_health
 
 
 def report(ok: int, not_found: int, failed: int) -> dict[str, int]:
