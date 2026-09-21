@@ -1,15 +1,19 @@
+from __future__ import annotations
+
 import io
 import json
 import os
 from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from datetime import date, datetime
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 import boto3
 import pyarrow as pa
 import pyarrow.parquet as pq
-from mypy_boto3_s3.client import S3Client
+
+if TYPE_CHECKING:
+    from mypy_boto3_s3.client import S3Client
 
 RAW_BUCKET = "raw"
 
@@ -50,14 +54,13 @@ def to_raw_job(
         logical_date=logical_date,
     )
 
+
 def build_object_key(
     vendor: str,
     logical_date: date,
     part: int = 0,
 ) -> str:
-    return (
-        f"ats/vendor={vendor}/dt={logical_date.isoformat()}/part-{part:05d}.parquet"
-    )
+    return f"ats/vendor={vendor}/dt={logical_date.isoformat()}/part-{part:05d}.parquet"
 
 
 def write_parquet(
@@ -88,7 +91,6 @@ def write_parquet(
     return len(body)
 
 
-
 def batched(items: Iterable[RawJob], size: int) -> Iterator[list[RawJob]]:
     batch: list[RawJob] = []
     for item in items:
@@ -114,6 +116,7 @@ def write_partition(
         size = write_parquet(client, chunk, key, bucket)
         written.append((key, size))
     return written
+
 
 def clear_partition(
     client: S3Client,

@@ -1,0 +1,62 @@
+import csv
+from collections import Counter
+from collections.abc import Iterator
+from datetime import UTC, date, datetime
+from pathlib import Path
+
+import httpx
+
+from vacancy_analytics.ats import fetch_boards
+from vacancy_analytics.storage import (
+    RawJob,
+    clear_partition,
+    make_s3_client,
+    to_raw_job,
+    write_partition,
+)
+
+
+def load_board_slugs(path: str, vendor: str, limit: int | None = None) -> list[str]:
+    with Path(path).open(encoding="utf-8", newline="") as f:
+        slugs = sorted(
+            row["board_slug"]
+            for row in csv.DictReader(f)
+            if row["ats_vendor"] == vendor
+        )
+    return slugs if limit is None else slugs[:limit]
+
+
+def collect_vendor(
+    vendor: str,
+    logical_date: date,
+    directory_path: str,
+    limit: int | None = None,
+) -> dict[str, int]:
+    slugs = load_board_slugs(directory_path, vendor, limit)
+    boards = [(vendor, slug) for slug in slugs]
+    ingested_at = datetime.now(UTC)
+    counts: Counter[str] = Counter()
+
+    def raw_jobs(client: httpx.Client) -> Iterator[RawJob]:
+        for result in fetch_boards(client, boards):
+            counts[result.status] += 1
+            counts["jobs"] += len(result.jobs)
+            for job in result.jobs:
+                yield to_raw_job(vendor, result.slug, job, ingested_at, logical_date)
+
+    s3 = make_s3_client()
+    removed = clear_partition(s3, vendor, logical_date)
+
+    with httpx.Client(timeout=30.0, follow_redirects=True) as client:
+        written = write_partition(s3, raw_jobs(client), vendor, logical_date)
+
+    return {
+        "boards": len(boards),
+        "ok": counts["ok"],
+        "not_found": counts["not_found"],
+        "failed": counts["failed"],
+        "jobs": counts["jobs"],
+        "files": len(written),
+        "bytes": sum(size for _, size in written),
+        "removed_files": removed,
+    }

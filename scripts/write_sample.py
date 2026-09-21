@@ -41,9 +41,7 @@ def main() -> None:
                 if result.status != "ok":
                     continue
                 for job in result.jobs:
-                    raw_job = to_raw_job(
-                        vendor, row["board_slug"], job, ingested_at, logical_date
-                    )
+                    raw_job = to_raw_job(vendor, row["board_slug"], job, ingested_at, logical_date)
                     raw_jobs.append(raw_job)
                     raw_bytes += len(raw_job.raw.encode("utf-8"))
 
