@@ -1,10 +1,15 @@
 import os
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 
 from airflow.sdk import dag, get_current_context, task
 
 VENDORS = ["greenhouse", "lever", "ashby"]
 LIMIT_PER_VENDOR = 170
+
+
+def resolve_run_date() -> date:
+    logical_date = get_current_context().get("logical_date")
+    return logical_date.date() if logical_date else datetime.now(UTC).date()
 
 
 @dag(
@@ -21,18 +26,30 @@ def ats_jobs_daily() -> None:
     def collect(vendor: str) -> dict[str, int]:
         from vacancy_analytics.pipeline import collect_vendor
 
-        context = get_current_context()
-        logical_date = context.get("logical_date")
-        run_date = logical_date.date() if logical_date else datetime.now(UTC).date()
-
         return collect_vendor(
             vendor=vendor,
-            logical_date=run_date,
+            logical_date=resolve_run_date(),
             directory_path=os.environ["ATS_DIRECTORY_PATH"],
             limit=LIMIT_PER_VENDOR,
         )
 
-    collect.expand(vendor=VENDORS)
+    @task
+    def load(vendor: str) -> dict[str, int]:
+        from vacancy_analytics.ods import load_vendor
+
+        return load_vendor(vendor, resolve_run_date())
+
+    @task
+    def merge(vendor: str) -> dict[str, int]:
+        from vacancy_analytics.ods import merge_vendor
+
+        return merge_vendor(vendor, resolve_run_date())
+
+    (
+        collect.expand(vendor=VENDORS)
+        >> load.expand(vendor=VENDORS)
+        >> merge.expand(vendor=VENDORS)
+    )
 
 
 ats_jobs_daily()

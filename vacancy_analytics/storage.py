@@ -164,3 +164,9 @@ def write_board_statuses(
     return key
 
 
+def list_keys(client: S3Client, prefix: str, bucket: str = RAW_BUCKET) -> list[str]:
+    paginator = client.get_paginator("list_objects_v2")
+    keys: list[str] = []
+    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
+        keys.extend(obj["Key"] for obj in page.get("Contents", []))
+    return sorted(keys)

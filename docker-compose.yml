@@ -15,6 +15,11 @@ x-airflow-common: &airflow-common
     S3_ACCESS_KEY: ${S3_ACCESS_KEY}
     S3_SECRET_KEY: ${S3_SECRET_KEY}
     ATS_DIRECTORY_PATH: /opt/airflow/project/seeds/lastroundai-ats-company-directory-2026-08.csv
+    ODS_HOST: ods
+    ODS_PORT: "5432"
+    ODS_DB: ${ODS_DB}
+    ODS_USER: ${ODS_USER}
+    ODS_PASSWORD: ${ODS_PASSWORD}
   volumes:
     - ./dags:/opt/airflow/dags
     - ./logs:/opt/airflow/logs
@@ -25,6 +30,8 @@ x-airflow-common: &airflow-common
     postgres:
       condition: service_healthy
     minio:
+      condition: service_healthy
+    ods:
       condition: service_healthy
 
 services:
