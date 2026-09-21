@@ -25,6 +25,21 @@ def load_board_slugs(path: str, vendor: str, limit: int | None = None) -> list[s
         )
     return slugs if limit is None else slugs[:limit]
 
+class CollectionFailedError(RuntimeError):
+    pass
+
+
+def check_health(report: dict[str, int], max_failed_share: float = 0.2) -> None:
+    boards = report["boards"]
+    if boards == 0:
+        return
+    if report["ok"] == 0:
+        raise CollectionFailedError(f"Ни один из {boards} бордов не ответил успешно")
+    failed_share = report["failed"] / boards
+    if failed_share > max_failed_share:
+        raise CollectionFailedError(
+            f"Не ответили {report['failed']} из {boards} бордов ({failed_share:.0%})"
+        )
 
 def collect_vendor(
     vendor: str,
@@ -50,7 +65,7 @@ def collect_vendor(
     with httpx.Client(timeout=30.0, follow_redirects=True) as client:
         written = write_partition(s3, raw_jobs(client), vendor, logical_date)
 
-    return {
+    report = {
         "boards": len(boards),
         "ok": counts["ok"],
         "not_found": counts["not_found"],
@@ -60,3 +75,5 @@ def collect_vendor(
         "bytes": sum(size for _, size in written),
         "removed_files": removed,
     }
+    check_health(report)
+    return report

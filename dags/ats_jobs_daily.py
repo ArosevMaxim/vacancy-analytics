@@ -1,5 +1,5 @@
 import os
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 
 from airflow.sdk import dag, get_current_context, task
 
@@ -10,7 +10,7 @@ LIMIT_PER_VENDOR = 170
 @dag(
     dag_id="ats_jobs_daily",
     schedule="0 4 * * *",
-    start_date=datetime(2026, 9, 1, tzinfo=timezone.utc),
+    start_date=datetime(2026, 9, 1, tzinfo=UTC),
     catchup=False,
     max_active_runs=1,
     default_args={"retries": 2, "retry_delay": timedelta(minutes=5)},
@@ -23,7 +23,7 @@ def ats_jobs_daily() -> None:
 
         context = get_current_context()
         logical_date = context.get("logical_date")
-        run_date = logical_date.date() if logical_date else datetime.now(timezone.utc).date()
+        run_date = logical_date.date() if logical_date else datetime.now(UTC).date()
 
         return collect_vendor(
             vendor=vendor,
