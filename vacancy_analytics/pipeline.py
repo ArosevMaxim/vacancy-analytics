@@ -12,6 +12,7 @@ from vacancy_analytics.storage import (
     clear_partition,
     make_s3_client,
     to_raw_job,
+    write_board_statuses,
     write_partition,
 )
 
@@ -51,11 +52,13 @@ def collect_vendor(
     boards = [(vendor, slug) for slug in slugs]
     ingested_at = datetime.now(UTC)
     counts: Counter[str] = Counter()
+    board_statuses: list[tuple[str, str]] = []
 
     def raw_jobs(client: httpx.Client) -> Iterator[RawJob]:
         for result in fetch_boards(client, boards):
             counts[result.status] += 1
             counts["jobs"] += len(result.jobs)
+            board_statuses.append((result.slug, result.status))
             for job in result.jobs:
                 yield to_raw_job(vendor, result.slug, job, ingested_at, logical_date)
 
@@ -65,6 +68,7 @@ def collect_vendor(
     with httpx.Client(timeout=30.0, follow_redirects=True) as client:
         written = write_partition(s3, raw_jobs(client), vendor, logical_date)
 
+    write_board_statuses(s3, board_statuses, vendor, logical_date, ingested_at)
     report = {
         "boards": len(boards),
         "ok": counts["ok"],

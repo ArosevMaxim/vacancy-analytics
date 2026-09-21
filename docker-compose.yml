@@ -137,6 +137,23 @@ services:
       airflow-init:
         condition: service_completed_successfully
 
+  ods:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ${ODS_USER}
+      POSTGRES_PASSWORD: ${ODS_PASSWORD}
+      POSTGRES_DB: ${ODS_DB}
+    ports:
+      - "5435:5432"
+    volumes:
+      - ods-data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD", "pg_isready", "-U", "${ODS_USER}" ]
+      interval: 10s
+      retries: 5
+      start_period: 5s
+    restart: always
 volumes:
   airflow-db:
   minio-data:
+  ods-data:

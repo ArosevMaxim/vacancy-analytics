@@ -138,3 +138,29 @@ def clear_partition(
         )
 
     return len(keys)
+
+
+def write_board_statuses(
+    client: S3Client,
+    statuses: list[tuple[str, str]],
+    vendor: str,
+    logical_date: date,
+    ingested_at: datetime,
+    bucket: str = RAW_BUCKET,
+) -> str:
+    key = f"ats_boards/vendor={vendor}/dt={logical_date.isoformat()}/boards.parquet"
+    table = pa.table(
+        {
+            "vendor": [vendor] * len(statuses),
+            "board_slug": [slug for slug, _ in statuses],
+            "status": [status for _, status in statuses],
+            "ingested_at": [ingested_at] * len(statuses),
+            "logical_date": [logical_date] * len(statuses),
+        }
+    )
+    buffer = io.BytesIO()
+    pq.write_table(table, buffer, compression="zstd")
+    client.put_object(Bucket=bucket, Key=key, Body=buffer.getvalue())
+    return key
+
+
