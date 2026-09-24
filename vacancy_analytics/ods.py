@@ -12,7 +12,14 @@ import psycopg2
 import pyarrow.parquet as pq
 from psycopg2.extensions import connection
 
-from vacancy_analytics.storage import RAW_BUCKET, list_keys, make_s3_client
+from vacancy_analytics.storage import (
+    BOARDS_DATASET,
+    JOBS_DATASET,
+    RAW_BUCKET,
+    list_keys,
+    make_s3_client,
+    partition_prefix,
+)
 
 if TYPE_CHECKING:
     from mypy_boto3_s3.client import S3Client
@@ -61,9 +68,8 @@ def load_partition(
     vendor: str,
     logical_date: date,
 ) -> dict[str, int]:
-    dt = logical_date.isoformat()
-    job_keys = list_keys(s3, f"ats/vendor={vendor}/dt={dt}/")
-    board_keys = list_keys(s3, f"ats_boards/vendor={vendor}/dt={dt}/")
+    job_keys = list_keys(s3, partition_prefix(JOBS_DATASET, vendor, logical_date))
+    board_keys = list_keys(s3, partition_prefix(BOARDS_DATASET, vendor, logical_date))
     jobs = 0
     boards = 0
 

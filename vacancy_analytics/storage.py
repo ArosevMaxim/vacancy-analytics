@@ -16,6 +16,8 @@ if TYPE_CHECKING:
     from mypy_boto3_s3.client import S3Client
 
 RAW_BUCKET = "raw"
+JOBS_DATASET = "jobs"
+BOARDS_DATASET = "boards"
 
 
 def make_s3_client() -> S3Client:
@@ -55,12 +57,29 @@ def to_raw_job(
     )
 
 
-def build_object_key(
-    vendor: str,
-    logical_date: date,
-    part: int = 0,
-) -> str:
-    return f"ats/vendor={vendor}/dt={logical_date.isoformat()}/part-{part:05d}.parquet"
+def partition_prefix(dataset: str, vendor: str, logical_date: date) -> str:
+    return f"{dataset}/vendor={vendor}/dt={logical_date.isoformat()}/"
+
+
+def build_object_key(vendor: str, logical_date: date, part: int = 0) -> str:
+    return f"{partition_prefix(JOBS_DATASET, vendor, logical_date)}part-{part:05d}.parquet"
+
+
+def list_keys(client: S3Client, prefix: str, bucket: str = RAW_BUCKET) -> list[str]:
+    paginator = client.get_paginator("list_objects_v2")
+    keys: list[str] = []
+    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
+        keys.extend(obj["Key"] for obj in page.get("Contents", []))
+    return sorted(keys)
+
+
+def delete_keys(client: S3Client, keys: list[str], bucket: str = RAW_BUCKET) -> int:
+    for i in range(0, len(keys), 1000):
+        client.delete_objects(
+            Bucket=bucket,
+            Delete={"Objects": [{"Key": k} for k in keys[i : i + 1000]]},
+        )
+    return len(keys)
 
 
 def write_parquet(
@@ -124,20 +143,8 @@ def clear_partition(
     logical_date: date,
     bucket: str = RAW_BUCKET,
 ) -> int:
-    prefix = f"ats/vendor={vendor}/dt={logical_date.isoformat()}/"
-    paginator = client.get_paginator("list_objects_v2")
-
-    keys: list[str] = []
-    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
-        keys.extend(obj["Key"] for obj in page.get("Contents", []))
-
-    for i in range(0, len(keys), 1000):
-        client.delete_objects(
-            Bucket=bucket,
-            Delete={"Objects": [{"Key": k} for k in keys[i : i + 1000]]},
-        )
-
-    return len(keys)
+    keys = list_keys(client, partition_prefix(JOBS_DATASET, vendor, logical_date), bucket)
+    return delete_keys(client, keys, bucket)
 
 
 def write_board_statuses(
@@ -148,7 +155,7 @@ def write_board_statuses(
     ingested_at: datetime,
     bucket: str = RAW_BUCKET,
 ) -> str:
-    key = f"ats_boards/vendor={vendor}/dt={logical_date.isoformat()}/boards.parquet"
+    key = f"{partition_prefix(BOARDS_DATASET, vendor, logical_date)}boards.parquet"
     table = pa.table(
         {
             "vendor": [vendor] * len(statuses),
@@ -162,11 +169,3 @@ def write_board_statuses(
     pq.write_table(table, buffer, compression="zstd")
     client.put_object(Bucket=bucket, Key=key, Body=buffer.getvalue())
     return key
-
-
-def list_keys(client: S3Client, prefix: str, bucket: str = RAW_BUCKET) -> list[str]:
-    paginator = client.get_paginator("list_objects_v2")
-    keys: list[str] = []
-    for page in paginator.paginate(Bucket=bucket, Prefix=prefix):
-        keys.extend(obj["Key"] for obj in page.get("Contents", []))
-    return sorted(keys)
