@@ -46,11 +46,12 @@ def to_raw_job(
     job: dict[str, Any],
     ingested_at: datetime,
     logical_date: date,
+    job_id: str | None = None,
 ) -> RawJob:
     return RawJob(
         vendor=vendor,
         board_slug=board_slug,
-        job_id=str(job.get("id", "")),
+        job_id=job_id if job_id is not None else str(job.get("id", "")),
         raw=json.dumps(job, ensure_ascii=False, separators=(",", ":")),
         ingested_at=ingested_at,
         logical_date=logical_date,
