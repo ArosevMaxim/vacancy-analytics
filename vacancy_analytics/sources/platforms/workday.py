@@ -156,3 +156,6 @@ def collect_workday(tenant: str, directory_path: str, logical_date: date) -> dic
         "files": len(written),
         "bytes": sum(size for _, size in written),
     }
+
+def all_tenants(directory_path: str) -> list[str]:
+    return sorted({site.tenant for site in load_sites(directory_path)})

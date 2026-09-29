@@ -64,13 +64,19 @@ def ats_jobs_daily() -> None:
 
         return prune_ods(resolve_run_date())
 
+    @task
+    def prune_lake_task() -> dict[str, int]:
+        from vacancy_analytics.storage import make_s3_client, prune_lake
+
+        return prune_lake(make_s3_client(), resolve_run_date())
+
     ats = collect.expand(vendor=ATS_VENDORS)
     leaders = collect_amazon()
     loaded = load.expand(vendor=ALL_VENDORS)
 
     ats >> loaded
     leaders >> loaded
-    loaded >> merge.expand(vendor=ALL_VENDORS) >> sync() >> prune()
+    loaded >> merge.expand(vendor=ALL_VENDORS) >> sync() >> prune() >> prune_lake_task()
 
 
 ats_jobs_daily()

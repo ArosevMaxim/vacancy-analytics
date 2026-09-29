@@ -5,7 +5,7 @@ import json
 import os
 from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from typing import TYPE_CHECKING, Any
 
 import boto3
@@ -170,3 +170,32 @@ def write_board_statuses(
     pq.write_table(table, buffer, compression="zstd")
     client.put_object(Bucket=bucket, Key=key, Body=buffer.getvalue())
     return key
+
+
+def parse_partition_date(key: str) -> date | None:
+    for part in key.split("/"):
+        if part.startswith("dt="):
+            try:
+                return date.fromisoformat(part[3:])
+            except ValueError:
+                return None
+    return None
+
+
+def prune_lake(
+    client: S3Client,
+    today: date,
+    keep_daily_days: int = 30,
+    bucket: str = RAW_BUCKET,
+) -> dict[str, int]:
+    cutoff = today - timedelta(days=keep_daily_days)
+    doomed: list[str] = []
+    for dataset in (JOBS_DATASET, BOARDS_DATASET):
+        for key in list_keys(client, f"{dataset}/", bucket):
+            partition_date = parse_partition_date(key)
+            if partition_date is None or partition_date >= cutoff:
+                continue
+            if partition_date.weekday() == 0:
+                continue
+            doomed.append(key)
+    return {"deleted": delete_keys(client, doomed, bucket), "scanned": len(doomed)}
