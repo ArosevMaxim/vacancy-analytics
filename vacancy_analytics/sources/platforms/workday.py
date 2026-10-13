@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import logging
 import time
 from collections.abc import Iterator
 from dataclasses import dataclass
@@ -18,6 +19,8 @@ from vacancy_analytics.storage import (
     write_board_statuses,
     write_partition,
 )
+
+log = logging.getLogger(__name__)
 
 PAGE_SIZE = 20
 BROWSER_UA = (
@@ -38,9 +41,16 @@ class WorkdaySite:
     slug: str
 
     @property
+    def base_url(self) -> str:
+        return f"https://{self.tenant}.{self.datacenter}.myworkdayjobs.com"
+
+    @property
     def jobs_url(self) -> str:
-        base = f"https://{self.tenant}.{self.datacenter}.myworkdayjobs.com"
-        return f"{base}/wday/cxs/{self.tenant}/{self.slug}/jobs"
+        return f"{self.base_url}/wday/cxs/{self.tenant}/{self.slug}/jobs"
+
+    def job_url(self, external_path: str) -> str:
+        path = external_path.lstrip("/")
+        return f"{self.base_url}/wday/cxs/{self.tenant}/{self.slug}/{path}"
 
 
 def load_sites(path: str, tenant: str | None = None) -> list[WorkdaySite]:
@@ -50,6 +60,10 @@ def load_sites(path: str, tenant: str | None = None) -> list[WorkdaySite]:
             for row in csv.DictReader(f)
         ]
     return [s for s in sites if tenant is None or s.tenant == tenant]
+
+
+def all_tenants(directory_path: str) -> list[str]:
+    return sorted({site.tenant for site in load_sites(directory_path)})
 
 
 def job_key(posting: dict[str, Any]) -> str:
@@ -85,6 +99,33 @@ def get_page(
     raise RuntimeError(f"Workday failed for {site.jobs_url}: {last_error}")
 
 
+def get_details(
+    client: httpx.Client,
+    site: WorkdaySite,
+    external_path: str,
+    retries: int = 2,
+    backoff: float = 2.0,
+) -> dict[str, Any] | None:
+    url = site.job_url(external_path)
+    for attempt in range(retries + 1):
+        try:
+            response = client.get(url)
+            if response.status_code == 200:
+                payload: dict[str, Any] = response.json()
+                info: dict[str, Any] | None = payload.get("jobPostingInfo")
+                return info
+            if response.status_code == 404:
+                return None
+            if response.status_code == 429:
+                time.sleep(backoff * 4 * (attempt + 1))
+                continue
+        except httpx.RequestError:
+            pass
+        if attempt < retries:
+            time.sleep(backoff * 2**attempt)
+    return None
+
+
 def iter_site(
     client: httpx.Client,
     site: WorkdaySite,
@@ -106,7 +147,13 @@ def iter_site(
         time.sleep(pause)
 
 
-def collect_workday(tenant: str, directory_path: str, logical_date: date) -> dict[str, int]:
+def collect_workday(
+    tenant: str,
+    directory_path: str,
+    logical_date: date,
+    with_details: bool = True,
+    details_pause: float = 0.5,
+) -> dict[str, int]:
     sites = load_sites(directory_path, tenant)
     if not sites:
         raise ValueError(f"В справочнике нет тенанта {tenant}")
@@ -114,28 +161,40 @@ def collect_workday(tenant: str, directory_path: str, logical_date: date) -> dic
     ingested_at = datetime.now(UTC)
     seen: set[str] = set()
     fetched = 0
+    enriched = 0
     statuses: list[tuple[str, str]] = []
     s3 = make_s3_client()
 
     with httpx.Client(headers=HEADERS, timeout=30.0, follow_redirects=True) as client:
 
         def raw_jobs() -> Iterator[RawJob]:
-            nonlocal fetched
+            nonlocal fetched, enriched
             for site in sites:
                 try:
                     postings = list(iter_site(client, site))
                 except RuntimeError:
                     statuses.append((site.slug, "failed"))
+                    log.warning("%s/%s: сайт не ответил", tenant, site.slug)
                     continue
                 statuses.append((site.slug, "ok"))
+                log.info("%s/%s: %s вакансий", tenant, site.slug, len(postings))
                 for posting in postings:
                     fetched += 1
-                    key = f"{site.slug}:{job_key(posting)}"
+                    path = job_key(posting)
+                    key = f"{site.slug}:{path}"
                     if key in seen:
                         continue
                     seen.add(key)
+                    if with_details:
+                        details = get_details(client, site, path)
+                        if details:
+                            posting = {**posting, **details}
+                            enriched += 1
+                            if enriched % 100 == 0:
+                                log.info("%s: описаний %s", tenant, enriched)
+                        time.sleep(details_pause)
                     yield to_raw_job(
-                        tenant, site.slug, posting, ingested_at, logical_date, job_key(posting)
+                        tenant, site.slug, posting, ingested_at, logical_date, path
                     )
 
         clear_partition(s3, tenant, logical_date)
@@ -153,9 +212,7 @@ def collect_workday(tenant: str, directory_path: str, logical_date: date) -> dic
         "failed": len(statuses) - ok,
         "fetched": fetched,
         "unique": len(seen),
+        "enriched": enriched,
         "files": len(written),
         "bytes": sum(size for _, size in written),
     }
-
-def all_tenants(directory_path: str) -> list[str]:
-    return sorted({site.tenant for site in load_sites(directory_path)})
