@@ -1,5 +1,5 @@
 x-airflow-common: &airflow-common
-  image: apache/airflow:3.3.1
+  image: apache/airflow:3.3.2
   profiles: ["airflow"]
   environment: &airflow-common-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
@@ -62,7 +62,7 @@ services:
     restart: unless-stopped
 
   ods:
-    image: postgres:16
+    image: postgres:18
     environment:
       POSTGRES_USER: ${ODS_USER}
       POSTGRES_PASSWORD: ${ODS_PASSWORD}
@@ -70,7 +70,7 @@ services:
     ports:
       - "5435:5432"
     volumes:
-      - ods-data:/var/lib/postgresql/data
+      - ods-data:/var/lib/postgresql
     mem_limit: 512m
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "${ODS_USER}"]
@@ -103,7 +103,7 @@ services:
     restart: unless-stopped
 
   postgres:
-    image: postgres:16
+    image: postgres:18
     profiles: ["airflow"]
     environment:
       POSTGRES_USER: ${POSTGRES_USER}
@@ -112,7 +112,7 @@ services:
     ports:
       - "5433:5432"
     volumes:
-      - airflow-db:/var/lib/postgresql/data
+      - airflow-db:/var/lib/postgresql
     mem_limit: 256m
     healthcheck:
       test: ["CMD", "pg_isready", "-U", "${POSTGRES_USER}"]

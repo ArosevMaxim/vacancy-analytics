@@ -5,7 +5,7 @@ from airflow.sdk import dag, get_current_context, task
 
 ATS_VENDORS = ["greenhouse", "lever", "ashby"]
 ALL_VENDORS = [*ATS_VENDORS, "amazon"]
-LIMIT_PER_VENDOR = 170
+LIMIT_PER_VENDOR: int | None = None
 
 
 def resolve_run_date() -> date:

@@ -2,7 +2,7 @@
 name = "vacancy-analytics"
 version = "0.1.0"
 description = "Аналитическая платформа по рынку вакансий"
-requires-python = ">=3.11,<3.12"
+requires-python = ">=3.13,<3.14"
 dependencies = [
     "boto3>=1.43.97",
     "httpx>=0.27",
@@ -23,13 +23,13 @@ dev = [
 
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py313"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.13"
 strict = true
 ignore_missing_imports = true
 

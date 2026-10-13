@@ -152,7 +152,7 @@ def merge_vendor(vendor: str, logical_date: date) -> dict[str, int]:
     with closing(connect_ods()) as conn:
         return merge_jobs(conn, vendor, logical_date)
 
-def prune_ods(logical_date: date, keep_days: int = 7) -> dict[str, int]:
+def prune_ods(logical_date: date, keep_days: int = 1) -> dict[str, int]:
     cutoff = logical_date - timedelta(days=keep_days)
     result: dict[str, int] = {}
     with closing(connect_ods()) as conn:
