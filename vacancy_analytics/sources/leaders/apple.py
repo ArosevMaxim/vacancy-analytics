@@ -101,7 +101,9 @@ def collect_apple(logical_date: date) -> dict[str, int]:
                 if not job_id or job_id in seen:
                     continue
                 seen.add(job_id)
-                yield to_raw_job("apple", "apple", position, ingested_at, logical_date)
+                yield to_raw_job(
+                    "apple", "apple", position, ingested_at, logical_date, job_id
+                )
 
         clear_partition(s3, "apple", logical_date)
         written = write_partition(s3, raw_jobs(), "apple", logical_date)
