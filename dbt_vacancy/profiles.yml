@@ -1,0 +1,13 @@
+vacancy_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('ODS_HOST', 'localhost') }}"
+      port: "{{ env_var('ODS_PORT', '5435') | int }}"
+      user: "{{ env_var('ODS_USER') }}"
+      password: "{{ env_var('ODS_PASSWORD') }}"
+      dbname: "{{ env_var('ODS_DB') }}"
+      schema: analytics
+      threads: 2
+      keepalives_idle: 0
