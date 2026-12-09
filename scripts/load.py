@@ -23,10 +23,15 @@ def vendors_in_lake(logical_date: date) -> list[str]:
     return sorted(vendors)
 
 
-def run(logical_date: date, only: str | None = None) -> None:
+def run(
+    logical_date: date,
+    only: str | None = None,
+    *,
+    selected_vendors: list[str] | None = None,
+) -> dict[str, str]:
     from vacancy_analytics.ods import load_vendor, merge_vendor
 
-    vendors = vendors_in_lake(logical_date)
+    vendors = vendors_in_lake(logical_date) if selected_vendors is None else selected_vendors
     if only:
         vendors = [v for v in vendors if v == only]
         if not vendors:
@@ -52,6 +57,7 @@ def run(logical_date: date, only: str | None = None) -> None:
     log.info("--- Итого %.0f минут ---", total / 60)
     for vendor, status in results.items():
         log.info("%-16s %s", vendor, status)
+    return results
 
 
 def main() -> None:

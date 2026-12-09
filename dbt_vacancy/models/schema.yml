@@ -1,0 +1,81 @@
+version: 2
+
+models:
+  - name: int_vacancies
+    columns:
+      - name: vendor
+        tests: [not_null]
+      - name: company_slug
+        tests: [not_null]
+      - name: job_id
+        tests: [not_null]
+
+  - name: int_vacancy_role
+    columns:
+      - name: job_key
+        tests: [not_null, unique]
+
+  - name: fct_vacancy
+    columns:
+      - name: job_key
+        tests: [not_null, unique]
+      - name: is_duplicate
+        tests: [not_null]
+      - name: is_tech_role
+        tests: [not_null]
+      - name: track
+        tests:
+          - accepted_values:
+              arguments:
+                values: [ 'ic', 'management' ]
+
+  - name: dim_tech
+    columns:
+      - name: tech
+        tests: [not_null, unique]
+      - name: category
+        tests:
+          - accepted_values:
+              arguments:
+                values: [ 'tool', 'language' ]
+
+  - name: mart_tech_demand
+    columns:
+      - name: tech
+        tests: [not_null, unique]
+
+  - name: int_location
+    columns:
+      - name: job_key
+        tests: [ not_null, unique ]
+
+  - name: mart_company
+    columns:
+      - name: company
+        tests: [ not_null, unique ]
+
+  - name: mart_geography
+    columns:
+      - name: country_code
+        tests: [ not_null ]
+
+  - name: mart_source_health
+    columns:
+      - name: vendor
+        tests: [ not_null, unique ]
+
+  - name: mart_salary
+    columns:
+      - name: tech
+        tests: [ not_null ]
+
+seeds:
+  - name: tech_dictionary
+    columns:
+      - name: tag
+        tests: [not_null, unique]
+      - name: category
+        tests:
+          - accepted_values:
+              arguments:
+                values: [ 'tool', 'language', 'area', 'concept' ]

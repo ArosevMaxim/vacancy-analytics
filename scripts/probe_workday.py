@@ -3,6 +3,8 @@ import re
 
 import httpx
 
+from vacancy_analytics.sources.platforms.workday import WORKDAY_DIRECTORY
+
 BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -88,7 +90,7 @@ def main() -> None:
             print(f"{tenant:<14} {dc:<6} сайтов: {len(sites):<3} вакансий: {total}")
             for slug, count in sites:
                 rows.append((tenant, dc, slug, count))
-    save(rows, "seeds/workday-tenants.csv")
+    save(rows, WORKDAY_DIRECTORY)
     print(f"\nСохранено сайтов: {len(rows)}")
 
 def save(rows: list[tuple[str, str, str, int]], path: str) -> None:

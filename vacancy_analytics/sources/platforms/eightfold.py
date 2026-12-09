@@ -45,6 +45,11 @@ TENANTS: dict[str, dict[str, str]] = {
         "domain": "microsoft.com",
         "api": "pcsx",
     },
+    "autodesk_eightfold": {
+        "base_url": "https://jobs.autodesk.com",
+        "domain": "autodesk.com",
+        "api": "pcsx",
+    },
 }
 
 API_PATHS = {

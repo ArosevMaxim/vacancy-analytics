@@ -19,6 +19,8 @@ create table if not exists ods.board_status (
     ingested_at  timestamptz not null,
     primary key (logical_date, vendor, board_slug)
 );
+alter table ods.board_status
+    add column if not exists failure_reason text;
 
 create table if not exists ods.jobs (
     vendor          text not null,

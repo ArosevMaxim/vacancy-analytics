@@ -1,0 +1,2093 @@
+tag,category,canonical,source,so_questions,match_pattern
+.net,tool,.net,stackoverflow,340210,\.net
+ajax,concept,ajax,stackoverflow,220297,ajax
+algorithm,area,algorithm,stackoverflow,121413,algorithm
+amazon-web-services,tool,amazon-web-services,stackoverflow,158601,amazon[-_. ]?web[-_. ]?services
+android,tool,android,stackoverflow,1413678,android
+android-studio,tool,android-studio,stackoverflow,90139,android[-_. ]?studio
+angular,tool,angular,stackoverflow,306367,angular
+angularjs,tool,angularjs,stackoverflow,261209,angularjs
+apache,tool,apache,stackoverflow,91448,apache
+apache-spark,tool,apache-spark,stackoverflow,82501,apache[-_. ]?spark
+arrays,concept,arrays,stackoverflow,417248,arrays
+asp.net,tool,asp.net,stackoverflow,372800,asp[-_. ]?net
+asp.net-core,tool,asp.net-core,stackoverflow,85360,asp[-_. ]?net[-_. ]?core
+asp.net-mvc,tool,asp.net-mvc,stackoverflow,200441,asp[-_. ]?net[-_. ]?mvc
+azure,tool,azure,stackoverflow,144929,azure
+bash,language,bash,stackoverflow,156524,bash
+c,language,c,stackoverflow,407964,c
+c#,language,c#,stackoverflow,1621619,c#
+c++,language,c++,stackoverflow,813942,c\+\+
+css,language,css,stackoverflow,805555,css
+csv,concept,csv,stackoverflow,90227,csv
+dart,language,dart,stackoverflow,94603,dart
+database,area,database,stackoverflow,193418,database
+dataframe,concept,dataframe,stackoverflow,148558,dataframe
+dictionary,concept,dictionary,stackoverflow,86201,dictionary
+django,tool,django,stackoverflow,311129,django
+docker,tool,docker,stackoverflow,138904,docker
+eclipse,tool,eclipse,stackoverflow,124403,eclipse
+entity-framework,tool,entity-framework,stackoverflow,91637,entity[-_. ]?framework
+excel,tool,excel,stackoverflow,288597,excel
+express,tool,express,stackoverflow,94703,express
+facebook,concept,facebook,stackoverflow,84865,facebook
+firebase,tool,firebase,stackoverflow,143111,firebase
+flutter,tool,flutter,stackoverflow,178568,flutter
+forms,concept,forms,stackoverflow,113077,forms
+function,concept,function,stackoverflow,111122,function
+git,tool,git,stackoverflow,153591,git
+hibernate,tool,hibernate,stackoverflow,94914,hibernate
+html,language,html,stackoverflow,1185004,html
+image,concept,image,stackoverflow,113250,image
+ios,tool,ios,stackoverflow,687704,ios
+iphone,concept,iphone,stackoverflow,219928,iphone
+java,language,java,stackoverflow,1914154,java
+javascript,language,javascript,stackoverflow,2521459,javascript
+jquery,tool,jquery,stackoverflow,1029874,jquery
+json,concept,json,stackoverflow,360129,json
+kotlin,language,kotlin,stackoverflow,97574,kotlin
+laravel,tool,laravel,stackoverflow,212350,laravel
+linq,tool,linq,stackoverflow,86667,linq
+linux,tool,linux,stackoverflow,226888,linux
+list,concept,list,stackoverflow,141727,list
+loops,concept,loops,stackoverflow,96481,loops
+macos,tool,macos,stackoverflow,118406,macos
+matlab,language,matlab,stackoverflow,94493,matlab
+maven,tool,maven,stackoverflow,88914,maven
+mongodb,tool,mongodb,stackoverflow,175156,mongodb
+multithreading,concept,multithreading,stackoverflow,140913,multithreading
+mysql,tool,mysql,stackoverflow,656969,mysql
+node.js,tool,node.js,stackoverflow,469545,node[-_. ]?js
+numpy,tool,numpy,stackoverflow,115102,numpy
+objective-c,language,objective-c,stackoverflow,291668,objective[-_. ]?c
+oracle-database,tool,oracle-database,stackoverflow,152318,oracle[-_. ]?database
+pandas,tool,pandas,stackoverflow,288808,pandas
+performance,area,performance,stackoverflow,102650,performance
+php,language,php,stackoverflow,1460710,php
+postgresql,tool,postgresql,stackoverflow,178778,postgresql
+powershell,language,powershell,stackoverflow,119065,powershell
+python,language,python,stackoverflow,2204232,python
+python-2.7,language,python,stackoverflow,94457,python[-_. ]?2[-_. ]?7
+python-3.x,language,python,stackoverflow,340543,python[-_. ]?3[-_. ]?x
+qt,tool,qt,stackoverflow,86257,qt
+r,language,r,stackoverflow,510327,r
+reactjs,tool,reactjs,stackoverflow,473735,reactjs
+react-native,tool,react-native,stackoverflow,136854,react[-_. ]?native
+regex,concept,regex,stackoverflow,260953,regex
+rest,area,rest,stackoverflow,91795,rest
+ruby,language,ruby,stackoverflow,229116,ruby
+ruby-on-rails,tool,ruby-on-rails,stackoverflow,337895,ruby[-_. ]?on[-_. ]?rails
+scala,language,scala,stackoverflow,112781,scala
+selenium,tool,selenium,stackoverflow,99912,selenium
+shell,language,shell,stackoverflow,92797,shell
+spring,tool,spring,stackoverflow,211572,spring
+spring-boot,tool,spring-boot,stackoverflow,150213,spring[-_. ]?boot
+sql,language,sql,stackoverflow,673434,sql
+sqlite,tool,sqlite,stackoverflow,94920,sqlite
+sql-server,tool,sql-server,stackoverflow,336206,sql[-_. ]?server
+string,concept,string,stackoverflow,184748,string
+swift,language,swift,stackoverflow,336092,swift
+twitter-bootstrap,tool,twitter-bootstrap,stackoverflow,102655,twitter[-_. ]?bootstrap
+typescript,language,typescript,stackoverflow,234078,typescript
+unit-testing,area,unit-testing,stackoverflow,85630,unit[-_. ]?testing
+vb.net,language,vb.net,stackoverflow,139865,vb[-_. ]?net
+vba,language,vba,stackoverflow,215922,vba
+visual-studio,tool,visual-studio,stackoverflow,115856,visual[-_. ]?studio
+vue.js,tool,vue.js,stackoverflow,107899,vue[-_. ]?js
+windows,tool,windows,stackoverflow,167636,windows
+winforms,tool,winforms,stackoverflow,99075,winforms
+wordpress,tool,wordpress,stackoverflow,189982,wordpress
+wpf,tool,wpf,stackoverflow,169786,wpf
+xcode,tool,xcode,stackoverflow,159509,xcode
+.htaccess,concept,.htaccess,stackoverflow,72617,\.htaccess
+.net-core,tool,.net,stackoverflow,45889,\.net[-_. ]?core
+amazon-s3,tool,amazon-s3,stackoverflow,50769,amazon[-_. ]?s3
+android-fragments,concept,android-fragments,stackoverflow,45495,android[-_. ]?fragments
+android-layout,concept,android-layout,stackoverflow,58945,android[-_. ]?layout
+animation,concept,animation,stackoverflow,44700,animation
+assembly,language,assembly,stackoverflow,45053,assembly
+asynchronous,concept,asynchronous,stackoverflow,51923,asynchronous
+authentication,area,authentication,stackoverflow,75476,authentication
+batch-file,language,batch-file,stackoverflow,50313,batch[-_. ]?file
+c++11,language,c++,stackoverflow,56714,c\+\+11
+class,concept,class,stackoverflow,79687,class
+codeigniter,tool,codeigniter,stackoverflow,69257,codeigniter
+cordova,tool,cordova,stackoverflow,61256,cordova
+curl,tool,curl,stackoverflow,43658,curl
+date,concept,date,stackoverflow,77040,date
+datetime,concept,datetime,stackoverflow,71436,datetime
+debugging,area,debugging,stackoverflow,52663,debugging
+delphi,language,delphi,stackoverflow,52547,delphi
+django-models,tool,django,stackoverflow,43667,django[-_. ]?models
+elasticsearch,tool,elasticsearch,stackoverflow,58153,elasticsearch
+email,concept,email,stackoverflow,59022,email
+exception,concept,exception,stackoverflow,53706,exception
+file,concept,file,stackoverflow,81224,file
+flask,tool,flask,stackoverflow,54969,flask
+for-loop,concept,for-loop,stackoverflow,71921,for[-_. ]?loop
+generics,concept,generics,stackoverflow,50345,generics
+ggplot2,tool,ggplot2,stackoverflow,57662,ggplot2
+github,tool,github,stackoverflow,58066,github
+go,language,go,stackoverflow,74455,go
+google-app-engine,tool,google-app-engine,stackoverflow,46894,google[-_. ]?app[-_. ]?engine
+google-apps-script,tool,google-apps-script,stackoverflow,55507,google[-_. ]?apps[-_. ]?script
+google-chrome,tool,google-chrome,stackoverflow,72036,google[-_. ]?chrome
+google-cloud-platform,tool,google-cloud-platform,stackoverflow,50290,google[-_. ]?cloud[-_. ]?platform
+google-maps,tool,google-maps,stackoverflow,65782,google[-_. ]?maps
+google-sheets,tool,google-sheets,stackoverflow,56248,google[-_. ]?sheets
+gradle,tool,gradle,stackoverflow,52778,gradle
+hadoop,tool,hadoop,stackoverflow,44108,hadoop
+haskell,language,haskell,stackoverflow,51838,haskell
+http,concept,http,stackoverflow,67883,http
+if-statement,concept,if-statement,stackoverflow,62023,if[-_. ]?statement
+intellij-idea,tool,intellij-idea,stackoverflow,43976,intellij[-_. ]?idea
+ionic-framework,tool,ionic-framework,stackoverflow,48370,ionic[-_. ]?framework
+jenkins,tool,jenkins,stackoverflow,50454,jenkins
+join,concept,join,stackoverflow,44012,join
+jpa,tool,jpa,stackoverflow,52037,jpa
+jsp,tool,jsp,stackoverflow,51302,jsp
+kubernetes,tool,kubernetes,stackoverflow,57707,kubernetes
+laravel-5,tool,laravel,stackoverflow,43593,laravel[-_. ]?5
+listview,concept,listview,stackoverflow,52530,listview
+machine-learning,area,machine-learning,stackoverflow,55538,machine[-_. ]?learning
+math,concept,math,stackoverflow,44452,math
+matplotlib,tool,matplotlib,stackoverflow,72702,matplotlib
+mongoose,tool,mongoose,stackoverflow,46576,mongoose
+ms-access,tool,ms-access,stackoverflow,57822,ms[-_. ]?access
+network-programming,area,network-programming,stackoverflow,47436,network[-_. ]?programming
+nginx,tool,nginx,stackoverflow,54458,nginx
+npm,tool,npm,stackoverflow,49761,npm
+object,concept,object,stackoverflow,64900,object
+oop,concept,oop,stackoverflow,62199,oop
+opencv,tool,opencv,stackoverflow,72623,opencv
+parsing,concept,parsing,stackoverflow,57501,parsing
+pdf,concept,pdf,stackoverflow,50988,pdf
+perl,language,perl,stackoverflow,68295,perl
+pointers,concept,pointers,stackoverflow,56947,pointers
+recursion,concept,recursion,stackoverflow,47385,recursion
+ruby-on-rails-3,tool,ruby-on-rails,stackoverflow,55850,ruby[-_. ]?on[-_. ]?rails[-_. ]?3
+rust,language,rust,stackoverflow,43975,rust
+security,area,security,stackoverflow,56223,security
+selenium-webdriver,tool,selenium,stackoverflow,57350,selenium[-_. ]?webdriver
+session,concept,session,stackoverflow,44145,session
+sockets,concept,sockets,stackoverflow,66209,sockets
+sorting,concept,sorting,stackoverflow,77229,sorting
+spring-mvc,tool,spring,stackoverflow,58277,spring[-_. ]?mvc
+sql-server-2008,tool,sql-server,stackoverflow,53558,sql[-_. ]?server[-_. ]?2008
+ssl,concept,ssl,stackoverflow,50897,ssl
+svg,concept,svg,stackoverflow,44229,svg
+swing,tool,swing,stackoverflow,81235,swing
+symfony,tool,symfony,stackoverflow,74096,symfony
+templates,concept,templates,stackoverflow,55704,templates
+tensorflow,tool,tensorflow,stackoverflow,82073,tensorflow
+testing,area,testing,stackoverflow,50326,testing
+tkinter,tool,tkinter,stackoverflow,52628,tkinter
+t-sql,language,t-sql,stackoverflow,73589,t[-_. ]?sql
+ubuntu,tool,ubuntu,stackoverflow,60340,ubuntu
+uitableview,concept,uitableview,stackoverflow,64275,uitableview
+unity-game-engine,tool,unity-game-engine,stackoverflow,76769,unity[-_. ]?game[-_. ]?engine
+unix,tool,unix,stackoverflow,47501,unix
+url,concept,url,stackoverflow,43256,url
+user-interface,area,user-interface,stackoverflow,57317,user[-_. ]?interface
+validation,concept,validation,stackoverflow,67563,validation
+variables,concept,variables,stackoverflow,53732,variables
+visual-studio-2010,tool,visual-studio,stackoverflow,46334,visual[-_. ]?studio[-_. ]?2010
+vs-code,tool,vs-code,stackoverflow,60946,vs[-_. ]?code
+wcf,tool,wcf,stackoverflow,50583,wcf
+web-scraping,area,web-scraping,stackoverflow,51303,web[-_. ]?scraping
+web-services,area,web-services,stackoverflow,59377,web[-_. ]?services
+winapi,tool,winapi,stackoverflow,43737,winapi
+xamarin,tool,xamarin,stackoverflow,50681,xamarin
+actionscript-3,language,actionscript-3,stackoverflow,41041,actionscript[-_. ]?3
+amazon-ec2,tool,amazon-ec2,stackoverflow,36639,amazon[-_. ]?ec2
+android-intent,concept,android-intent,stackoverflow,30875,android[-_. ]?intent
+apache-kafka,tool,apache-kafka,stackoverflow,33197,apache[-_. ]?kafka
+arraylist,concept,arraylist,stackoverflow,34496,arraylist
+asp.net-mvc-3,tool,asp.net-mvc,stackoverflow,38247,asp[-_. ]?net[-_. ]?mvc[-_. ]?3
+asp.net-mvc-4,tool,asp.net-mvc,stackoverflow,42096,asp[-_. ]?net[-_. ]?mvc[-_. ]?4
+asp.net-web-api,tool,asp.net-web-api,stackoverflow,37872,asp[-_. ]?net[-_. ]?web[-_. ]?api
+audio,concept,audio,stackoverflow,35864,audio
+awk,language,awk,stackoverflow,33261,awk
+aws-lambda,tool,aws-lambda,stackoverflow,31952,aws[-_. ]?lambda
+azure-devops,tool,azure-devops,stackoverflow,33335,azure[-_. ]?devops
+beautifulsoup,tool,beautifulsoup,stackoverflow,32787,beautifulsoup
+button,concept,button,stackoverflow,40620,button
+caching,area,caching,stackoverflow,38276,caching
+cakephp,tool,cakephp,stackoverflow,31585,cakephp
+canvas,concept,canvas,stackoverflow,35986,canvas
+checkbox,concept,checkbox,stackoverflow,29885,checkbox
+cocoa,tool,cocoa,stackoverflow,39591,cocoa
+cocoa-touch,tool,cocoa-touch,stackoverflow,34465,cocoa[-_. ]?touch
+cookies,concept,cookies,stackoverflow,34999,cookies
+d3.js,tool,d3.js,stackoverflow,39110,d3[-_. ]?js
+data-structures,area,data-structures,stackoverflow,34067,data[-_. ]?structures
+design-patterns,area,design-patterns,stackoverflow,32124,design[-_. ]?patterns
+django-rest-framework,tool,django-rest-framework,stackoverflow,31674,django[-_. ]?rest[-_. ]?framework
+docker-compose,tool,docker,stackoverflow,32216,docker[-_. ]?compose
+dom,concept,dom,stackoverflow,41717,dom
+dplyr,tool,dplyr,stackoverflow,37606,dplyr
+ecmascript-6,language,javascript,stackoverflow,29905,ecmascript[-_. ]?6
+encryption,area,encryption,stackoverflow,37063,encryption
+events,concept,events,stackoverflow,37915,events
+excel-formula,concept,excel-formula,stackoverflow,32624,excel[-_. ]?formula
+facebook-graph-api,tool,facebook-graph-api,stackoverflow,34973,facebook[-_. ]?graph[-_. ]?api
+filter,concept,filter,stackoverflow,32644,filter
+firebase-realtime-database,tool,firebase,stackoverflow,39976,firebase[-_. ]?realtime[-_. ]?database
+firefox,tool,firefox,stackoverflow,38780,firefox
+flash,tool,flash,stackoverflow,34773,flash
+gcc,tool,gcc,stackoverflow,42263,gcc
+google-cloud-firestore,tool,google-cloud-firestore,stackoverflow,42610,google[-_. ]?cloud[-_. ]?firestore
+grails,tool,grails,stackoverflow,29784,grails
+groovy,language,groovy,stackoverflow,30332,groovy
+heroku,tool,heroku,stackoverflow,43246,heroku
+http-redirect,concept,http-redirect,stackoverflow,43016,http[-_. ]?redirect
+iframe,concept,iframe,stackoverflow,32520,iframe
+iis,tool,iis,stackoverflow,39364,iis
+image-processing,area,image-processing,stackoverflow,42076,image[-_. ]?processing
+indexing,concept,indexing,stackoverflow,34519,indexing
+inheritance,concept,inheritance,stackoverflow,42861,inheritance
+input,concept,input,stackoverflow,35004,input
+installation,concept,installation,stackoverflow,29436,installation
+internet-explorer,tool,internet-explorer,stackoverflow,38746,internet[-_. ]?explorer
+ipad,concept,ipad,stackoverflow,34512,ipad
+javafx,tool,javafx,stackoverflow,38784,javafx
+jdbc,tool,jdbc,stackoverflow,33239,jdbc
+jquery-ui,tool,jquery,stackoverflow,39576,jquery[-_. ]?ui
+jsf,tool,jsf,stackoverflow,35444,jsf
+keras,tool,keras,stackoverflow,42084,keras
+lambda,concept,lambda,stackoverflow,30190,lambda
+logging,area,logging,stackoverflow,41645,logging
+magento,tool,magento,stackoverflow,37172,magento
+matrix,concept,matrix,stackoverflow,41192,matrix
+memory,concept,memory,stackoverflow,36411,memory
+methods,concept,methods,stackoverflow,30391,methods
+mobile,area,mobile,stackoverflow,30804,mobile
+model-view-controller,area,model-view-controller,stackoverflow,33740,model[-_. ]?view[-_. ]?controller
+mod-rewrite,concept,mod-rewrite,stackoverflow,33027,mod[-_. ]?rewrite
+multidimensional-array,concept,multidimensional-array,stackoverflow,36081,multidimensional[-_. ]?array
+mvvm,area,mvvm,stackoverflow,30316,mvvm
+next.js,tool,next.js,stackoverflow,41493,next[-_. ]?js
+opengl,tool,opengl,stackoverflow,37924,opengl
+optimization,area,optimization,stackoverflow,39881,optimization
+plot,concept,plot,stackoverflow,37749,plot
+post,concept,post,stackoverflow,40417,post
+pyspark,tool,pyspark,stackoverflow,40910,pyspark
+random,concept,random,stackoverflow,35537,random
+razor,tool,razor,stackoverflow,33260,razor
+react-hooks,tool,reactjs,stackoverflow,30513,react[-_. ]?hooks
+redux,tool,redux,stackoverflow,35316,redux
+routes,concept,routes,stackoverflow,33140,routes
+ruby-on-rails-4,tool,ruby-on-rails,stackoverflow,36659,ruby[-_. ]?on[-_. ]?rails[-_. ]?4
+search,concept,search,stackoverflow,37046,search
+select,concept,select,stackoverflow,38312,select
+serialization,concept,serialization,stackoverflow,33503,serialization
+servlets,tool,servlets,stackoverflow,32922,servlets
+ssh,tool,ssh,stackoverflow,29961,ssh
+stored-procedures,concept,stored-procedures,stackoverflow,37086,stored[-_. ]?procedures
+struct,concept,struct,stackoverflow,30744,struct
+swiftui,tool,swiftui,stackoverflow,41864,swiftui
+text,concept,text,stackoverflow,31832,text
+time,concept,time,stackoverflow,29877,time
+tomcat,tool,tomcat,stackoverflow,42775,tomcat
+vector,concept,vector,stackoverflow,35335,vector
+video,concept,video,stackoverflow,33724,video
+visual-c++,tool,visual-c++,stackoverflow,31774,visual[-_. ]?c\+\+
+web,concept,web,stackoverflow,37862,web
+webpack,tool,webpack,stackoverflow,42338,webpack
+woocommerce,tool,woocommerce,stackoverflow,32809,woocommerce
+xamarin.forms,tool,xamarin,stackoverflow,34573,xamarin[-_. ]?forms
+xpath,language,xpath,stackoverflow,39546,xpath
+activerecord,tool,activerecord,stackoverflow,28667,activerecord
+android-activity,concept,android-activity,stackoverflow,28957,android[-_. ]?activity
+android-recyclerview,concept,android-recyclerview,stackoverflow,29145,android[-_. ]?recyclerview
+ansible,tool,ansible,stackoverflow,22924,ansible
+apache-flex,tool,apache-flex,stackoverflow,23782,apache[-_. ]?flex
+apache-spark-sql,tool,apache-spark,stackoverflow,26900,apache[-_. ]?spark[-_. ]?sql
+async-await,concept,async-await,stackoverflow,27612,async[-_. ]?await
+automation,area,automation,stackoverflow,23521,automation
+axios,tool,axios,stackoverflow,24363,axios
+boost,tool,boost,stackoverflow,28078,boost
+bootstrap-4,tool,twitter-bootstrap,stackoverflow,28737,bootstrap[-_. ]?4
+browser,concept,browser,stackoverflow,26520,browser
+build,concept,build,stackoverflow,23624,build
+c#-4.0,language,c#,stackoverflow,25522,c#[-_. ]?4[-_. ]?0
+charts,concept,charts,stackoverflow,26731,charts
+cmake,tool,cmake,stackoverflow,29287,cmake
+cmd,tool,cmd,stackoverflow,24366,cmd
+collections,concept,collections,stackoverflow,24105,collections
+command-line,concept,command-line,stackoverflow,23331,command[-_. ]?line
+concurrency,area,concurrency,stackoverflow,23551,concurrency
+core-data,tool,core-data,stackoverflow,29130,core[-_. ]?data
+database-design,area,database-design,stackoverflow,24055,database[-_. ]?design
+data-binding,concept,data-binding,stackoverflow,23906,data[-_. ]?binding
+deep-learning,area,deep-learning,stackoverflow,27153,deep[-_. ]?learning
+dependency-injection,area,dependency-injection,stackoverflow,27043,dependency[-_. ]?injection
+deployment,area,deployment,stackoverflow,26296,deployment
+django-views,tool,django,stackoverflow,24244,django[-_. ]?views
+dll,concept,dll,stackoverflow,26010,dll
+dynamic,concept,dynamic,stackoverflow,27227,dynamic
+eloquent,tool,laravel,stackoverflow,27330,eloquent
+ember.js,tool,ember.js,stackoverflow,23953,ember[-_. ]?js
+encoding,concept,encoding,stackoverflow,24282,encoding
+entity-framework-core,tool,entity-framework,stackoverflow,23561,entity[-_. ]?framework[-_. ]?core
+enums,concept,enums,stackoverflow,22855,enums
+error-handling,concept,error-handling,stackoverflow,27286,error[-_. ]?handling
+extjs,tool,extjs,stackoverflow,24795,extjs
+ffmpeg,tool,ffmpeg,stackoverflow,25779,ffmpeg
+file-upload,concept,file-upload,stackoverflow,28074,file[-_. ]?upload
+foreach,concept,foreach,stackoverflow,25739,foreach
+google-bigquery,tool,google-bigquery,stackoverflow,26140,google[-_. ]?bigquery
+google-chrome-extension,tool,google-chrome-extension,stackoverflow,29401,google[-_. ]?chrome[-_. ]?extension
+google-maps-api-3,tool,google-maps,stackoverflow,24983,google[-_. ]?maps[-_. ]?api[-_. ]?3
+graph,concept,graph,stackoverflow,28311,graph
+gridview,concept,gridview,stackoverflow,26645,gridview
+group-by,concept,group-by,stackoverflow,28311,group[-_. ]?by
+hash,concept,hash,stackoverflow,24055,hash
+highcharts,tool,highcharts,stackoverflow,26158,highcharts
+html-table,concept,html-table,stackoverflow,23051,html[-_. ]?table
+https,concept,https,stackoverflow,24947,https
+import,concept,import,stackoverflow,27506,import
+jakarta-ee,tool,jakarta-ee,stackoverflow,29187,jakarta[-_. ]?ee
+java-8,language,java,stackoverflow,23158,java[-_. ]?8
+jestjs,tool,jestjs,stackoverflow,22859,jestjs
+junit,tool,junit,stackoverflow,28007,junit
+jupyter-notebook,tool,jupyter-notebook,stackoverflow,24983,jupyter[-_. ]?notebook
+layout,concept,layout,stackoverflow,26890,layout
+lua,language,lua,stackoverflow,22931,lua
+makefile,tool,makefile,stackoverflow,25645,makefile
+memory-management,area,memory-management,stackoverflow,27693,memory[-_. ]?management
+merge,concept,merge,stackoverflow,25184,merge
+meteor,tool,meteor,stackoverflow,29005,meteor
+neo4j,tool,neo4j,stackoverflow,23004,neo4j
+netbeans,tool,netbeans,stackoverflow,23926,netbeans
+oauth-2.0,tool,oauth-2.0,stackoverflow,24521,oauth[-_. ]?2[-_. ]?0
+parameters,concept,parameters,stackoverflow,22785,parameters
+pdo,tool,pdo,stackoverflow,23650,pdo
+pip,tool,pip,stackoverflow,24266,pip
+plsql,language,plsql,stackoverflow,29147,plsql
+plugins,concept,plugins,stackoverflow,25349,plugins
+printing,concept,printing,stackoverflow,23151,printing
+pytorch,tool,pytorch,stackoverflow,23811,pytorch
+react-redux,tool,redux,stackoverflow,23149,react[-_. ]?redux
+redis,tool,redis,stackoverflow,25405,redis
+reflection,concept,reflection,stackoverflow,25210,reflection
+replace,concept,replace,stackoverflow,28471,replace
+reporting-services,tool,reporting-services,stackoverflow,25395,reporting[-_. ]?services
+sass,language,sass,stackoverflow,27646,sass
+scikit-learn,tool,scikit-learn,stackoverflow,28168,scikit[-_. ]?learn
+sed,tool,sed,stackoverflow,28986,sed
+server,concept,server,stackoverflow,24682,server
+service,concept,service,stackoverflow,22948,service
+sharepoint,tool,sharepoint,stackoverflow,29325,sharepoint
+shiny,tool,shiny,stackoverflow,29390,shiny
+silverlight,tool,silverlight,stackoverflow,27095,silverlight
+soap,tool,soap,stackoverflow,27004,soap
+split,concept,split,stackoverflow,24539,split
+spring-data-jpa,tool,spring,stackoverflow,23199,spring[-_. ]?data[-_. ]?jpa
+spring-security,tool,spring,stackoverflow,29080,spring[-_. ]?security
+sqlalchemy,tool,sqlalchemy,stackoverflow,23614,sqlalchemy
+svn,tool,svn,stackoverflow,26650,svn
+tcp,concept,tcp,stackoverflow,23685,tcp
+terminal,concept,terminal,stackoverflow,24369,terminal
+twitter,concept,twitter,stackoverflow,24895,twitter
+types,concept,types,stackoverflow,29015,types
+unicode,concept,unicode,stackoverflow,25238,unicode
+view,concept,view,stackoverflow,25959,view
+vim,tool,vim,stackoverflow,28216,vim
+vuejs2,tool,vue.js,stackoverflow,26248,vuejs2
+websocket,tool,websocket,stackoverflow,28131,websocket
+angular-material,tool,angular-material,stackoverflow,19994,angular[-_. ]?material
+arduino,tool,arduino,stackoverflow,19408,arduino
+azure-active-directory,tool,azure-active-directory,stackoverflow,18443,azure[-_. ]?active[-_. ]?directory
+backbone.js,tool,backbone.js,stackoverflow,20542,backbone[-_. ]?js
+callback,concept,callback,stackoverflow,18138,callback
+cassandra,tool,cassandra,stackoverflow,20866,cassandra
+casting,concept,casting,stackoverflow,20059,casting
+colors,concept,colors,stackoverflow,21887,colors
+combobox,concept,combobox,stackoverflow,18137,combobox
+compiler-errors,concept,compiler-errors,stackoverflow,20542,compiler[-_. ]?errors
+conditional-statements,concept,conditional-statements,stackoverflow,19410,conditional[-_. ]?statements
+constructor,concept,constructor,stackoverflow,21160,constructor
+count,concept,count,stackoverflow,21738,count
+cron,tool,cron,stackoverflow,19426,cron
+datagridview,concept,datagridview,stackoverflow,20328,datagridview
+datatable,concept,datatable,stackoverflow,22042,datatable
+datatables,tool,datatables,stackoverflow,20412,datatables
+directory,concept,directory,stackoverflow,19463,directory
+discord,tool,discord,stackoverflow,20665,discord
+django-forms,tool,django,stackoverflow,20075,django[-_. ]?forms
+django-templates,tool,django,stackoverflow,19590,django[-_. ]?templates
+download,concept,download,stackoverflow,18307,download
+drop-down-menu,concept,drop-down-menu,stackoverflow,21877,drop[-_. ]?down[-_. ]?menu
+drupal,tool,drupal,stackoverflow,20266,drupal
+file-io,concept,file-io,stackoverflow,21113,file[-_. ]?io
+firebase-authentication,tool,firebase,stackoverflow,22296,firebase[-_. ]?authentication
+flexbox,concept,flexbox,stackoverflow,22706,flexbox
+fonts,concept,fonts,stackoverflow,21146,fonts
+functional-programming,area,functional-programming,stackoverflow,19250,functional[-_. ]?programming
+gitlab,tool,gitlab,stackoverflow,18299,gitlab
+google-analytics,tool,google-analytics,stackoverflow,21050,google[-_. ]?analytics
+google-api,tool,google-api,stackoverflow,19830,google[-_. ]?api
+google-cloud-functions,tool,google-cloud-functions,stackoverflow,18440,google[-_. ]?cloud[-_. ]?functions
+graphics,area,graphics,stackoverflow,20693,graphics
+graphql,tool,graphql,stackoverflow,20771,graphql
+gwt,tool,gwt,stackoverflow,20743,gwt
+hive,tool,hive,stackoverflow,21736,hive
+hyperlink,concept,hyperlink,stackoverflow,18637,hyperlink
+interface,concept,interface,stackoverflow,20095,interface
+jar,concept,jar,stackoverflow,18833,jar
+jmeter,tool,jmeter,stackoverflow,19972,jmeter
+jquery-mobile,tool,jquery,stackoverflow,22418,jquery[-_. ]?mobile
+jwt,tool,jwt,stackoverflow,18198,jwt
+knockout.js,tool,knockout.js,stackoverflow,20221,knockout[-_. ]?js
+linked-list,concept,linked-list,stackoverflow,19913,linked[-_. ]?list
+material-ui,tool,material-ui,stackoverflow,22603,material[-_. ]?ui
+memory-leaks,concept,memory-leaks,stackoverflow,20442,memory[-_. ]?leaks
+model,concept,model,stackoverflow,18943,model
+module,concept,module,stackoverflow,22650,module
+ms-word,tool,ms-word,stackoverflow,21447,ms[-_. ]?word
+mysqli,tool,mysql,stackoverflow,22195,mysqli
+neural-network,area,neural-network,stackoverflow,19947,neural[-_. ]?network
+nlp,area,nlp,stackoverflow,20256,nlp
+oauth,tool,oauth,stackoverflow,20248,oauth
+oracle11g,tool,oracle-database,stackoverflow,20232,oracle11g
+orm,area,orm,stackoverflow,19509,orm
+outlook,tool,outlook,stackoverflow,22525,outlook
+pagination,concept,pagination,stackoverflow,19033,pagination
+parallel-processing,area,parallel-processing,stackoverflow,21918,parallel[-_. ]?processing
+parse-platform,tool,parse-platform,stackoverflow,19533,parse[-_. ]?platform
+path,concept,path,stackoverflow,19567,path
+paypal,tool,paypal,stackoverflow,21030,paypal
+powerbi,tool,powerbi,stackoverflow,20514,powerbi
+primefaces,tool,primefaces,stackoverflow,19103,primefaces
+process,concept,process,stackoverflow,18205,process
+promise,concept,promise,stackoverflow,22719,promise
+properties,concept,properties,stackoverflow,18192,properties
+proxy,concept,proxy,stackoverflow,19348,proxy
+push-notification,concept,push-notification,stackoverflow,19235,push[-_. ]?notification
+python-requests,tool,python-requests,stackoverflow,21945,python[-_. ]?requests
+react-router,tool,react-router,stackoverflow,20534,react[-_. ]?router
+rspec,tool,rspec,stackoverflow,18264,rspec
+rxjs,tool,rxjs,stackoverflow,21223,rxjs
+scipy,tool,scipy,stackoverflow,21854,scipy
+scroll,concept,scroll,stackoverflow,21757,scroll
+socket.io,tool,socket.io,stackoverflow,20510,socket[-_. ]?io
+solr,tool,solr,stackoverflow,20473,solr
+sql-server-2005,tool,sql-server,stackoverflow,18312,sql[-_. ]?server[-_. ]?2005
+ssis,tool,ssis,stackoverflow,21169,ssis
+swift3,language,swift,stackoverflow,18370,swift3
+syntax,concept,syntax,stackoverflow,21557,syntax
+terraform,tool,terraform,stackoverflow,20187,terraform
+tfs,tool,tfs,stackoverflow,21843,tfs
+three.js,tool,three.js,stackoverflow,20864,three[-_. ]?js
+timer,concept,timer,stackoverflow,19647,timer
+triggers,concept,triggers,stackoverflow,20105,triggers
+twitter-bootstrap-3,tool,twitter-bootstrap,stackoverflow,21331,twitter[-_. ]?bootstrap[-_. ]?3
+uiview,concept,uiview,stackoverflow,18695,uiview
+url-rewriting,concept,url-rewriting,stackoverflow,20472,url[-_. ]?rewriting
+utf-8,concept,utf-8,stackoverflow,22331,utf[-_. ]?8
+uwp,tool,uwp,stackoverflow,22511,uwp
+vbscript,language,vbscript,stackoverflow,18523,vbscript
+visual-studio-2012,tool,visual-studio,stackoverflow,22725,visual[-_. ]?studio[-_. ]?2012
+visual-studio-2013,tool,visual-studio,stackoverflow,18566,visual[-_. ]?studio[-_. ]?2013
+visual-studio-2015,tool,visual-studio,stackoverflow,19493,visual[-_. ]?studio[-_. ]?2015
+web-applications,concept,web-applications,stackoverflow,22399,web[-_. ]?applications
+webview,concept,webview,stackoverflow,22387,webview
+windows-phone-7,tool,windows-phone,stackoverflow,19571,windows[-_. ]?phone[-_. ]?7
+xamarin.android,tool,xamarin,stackoverflow,18773,xamarin[-_. ]?android
+3d,concept,3d,stackoverflow,17082,3d
+active-directory,tool,active-directory,stackoverflow,16248,active[-_. ]?directory
+android-listview,concept,android-listview,stackoverflow,15483,android[-_. ]?listview
+angularjs-directive,tool,angularjs,stackoverflow,17467,angularjs[-_. ]?directive
+ant,tool,ant,stackoverflow,15320,ant
+architecture,area,architecture,stackoverflow,17204,architecture
+asp.net-core-mvc,tool,asp.net-core,stackoverflow,15241,asp[-_. ]?net[-_. ]?core[-_. ]?mvc
+asp.net-mvc-5,tool,asp.net-mvc,stackoverflow,15552,asp[-_. ]?net[-_. ]?mvc[-_. ]?5
+autocomplete,concept,autocomplete,stackoverflow,16748,autocomplete
+azure-functions,tool,azure-functions,stackoverflow,17494,azure[-_. ]?functions
+background,concept,background,stackoverflow,14820,background
+binding,concept,binding,stackoverflow,17326,binding
+bitmap,concept,bitmap,stackoverflow,15652,bitmap
+blazor,tool,blazor,stackoverflow,15515,blazor
+bluetooth,tool,bluetooth,stackoverflow,17199,bluetooth
+character-encoding,concept,character-encoding,stackoverflow,15281,character[-_. ]?encoding
+clojure,language,clojure,stackoverflow,17769,clojure
+compilation,concept,compilation,stackoverflow,17469,compilation
+computer-vision,area,computer-vision,stackoverflow,15848,computer[-_. ]?vision
+configuration,concept,configuration,stackoverflow,18136,configuration
+controller,concept,controller,stackoverflow,16622,controller
+cryptography,area,cryptography,stackoverflow,15211,cryptography
+css-selectors,concept,css-selectors,stackoverflow,15478,css[-_. ]?selectors
+datagrid,concept,datagrid,stackoverflow,16279,datagrid
+datepicker,concept,datepicker,stackoverflow,16735,datepicker
+devise,tool,devise,stackoverflow,14995,devise
+discord.js,tool,discord,stackoverflow,17136,discord[-_. ]?js
+discord.py,tool,discord,stackoverflow,16076,discord[-_. ]?py
+dns,concept,dns,stackoverflow,17096,dns
+dockerfile,tool,docker,stackoverflow,16077,dockerfile
+doctrine-orm,tool,doctrine-orm,stackoverflow,17193,doctrine[-_. ]?orm
+duplicates,concept,duplicates,stackoverflow,16006,duplicates
+electron,tool,electron,stackoverflow,15266,electron
+emacs,tool,emacs,stackoverflow,17800,emacs
+expo,tool,expo,stackoverflow,16687,expo
+f#,language,f#,stackoverflow,17084,f#
+floating-point,concept,floating-point,stackoverflow,15523,floating[-_. ]?point
+get,concept,get,stackoverflow,16962,get
+google-drive-api,tool,google-drive-api,stackoverflow,15084,google[-_. ]?drive[-_. ]?api
+grep,tool,grep,stackoverflow,16602,grep
+hashmap,concept,hashmap,stackoverflow,15298,hashmap
+io,concept,io,stackoverflow,17646,io
+jackson,tool,jackson,stackoverflow,16721,jackson
+jboss,tool,jboss,stackoverflow,15056,jboss
+joomla,tool,joomla,stackoverflow,15002,joomla
+jsf-2,tool,jsf,stackoverflow,15434,jsf[-_. ]?2
+kendo-ui,tool,kendo-ui,stackoverflow,16744,kendo[-_. ]?ui
+linux-kernel,tool,linux,stackoverflow,17801,linux[-_. ]?kernel
+menu,concept,menu,stackoverflow,15794,menu
+mocking,area,mocking,stackoverflow,15938,mocking
+mongodb-query,tool,mongodb,stackoverflow,17485,mongodb[-_. ]?query
+msbuild,tool,msbuild,stackoverflow,15284,msbuild
+multiprocessing,concept,multiprocessing,stackoverflow,14793,multiprocessing
+navigation,concept,navigation,stackoverflow,14834,navigation
+nested,concept,nested,stackoverflow,16523,nested
+nhibernate,tool,nhibernate,stackoverflow,17516,nhibernate
+notifications,concept,notifications,stackoverflow,16011,notifications
+nullpointerexception,concept,nullpointerexception,stackoverflow,15913,nullpointerexception
+openssl,tool,openssl,stackoverflow,16615,openssl
+package,concept,package,stackoverflow,16958,package
+permissions,concept,permissions,stackoverflow,17689,permissions
+phpmyadmin,tool,phpmyadmin,stackoverflow,15751,phpmyadmin
+playframework,tool,playframework,stackoverflow,17265,playframework
+plotly,tool,plotly,stackoverflow,15647,plotly
+pycharm,tool,pycharm,stackoverflow,15790,pycharm
+pygame,tool,pygame,stackoverflow,17956,pygame
+pyqt,tool,pyqt,stackoverflow,17142,pyqt
+raspberry-pi,tool,raspberry-pi,stackoverflow,17476,raspberry[-_. ]?pi
+reference,concept,reference,stackoverflow,17311,reference
+request,concept,request,stackoverflow,17249,request
+responsive-design,area,responsive-design,stackoverflow,17418,responsive[-_. ]?design
+rubygems,tool,rubygems,stackoverflow,17015,rubygems
+safari,tool,safari,stackoverflow,17779,safari
+sas,tool,sas,stackoverflow,16163,sas
+scope,concept,scope,stackoverflow,17619,scope
+scrapy,tool,scrapy,stackoverflow,17825,scrapy
+scripting,concept,scripting,stackoverflow,17645,scripting
+sdk,concept,sdk,stackoverflow,15034,sdk
+selenium-chromedriver,tool,selenium,stackoverflow,14902,selenium[-_. ]?chromedriver
+sql-server-2012,tool,sql-server,stackoverflow,16994,sql[-_. ]?server[-_. ]?2012
+static,concept,static,stackoverflow,16459,static
+statistics,area,statistics,stackoverflow,16223,statistics
+stl,tool,stl,stackoverflow,15490,stl
+stream,concept,stream,stackoverflow,15235,stream
+sum,concept,sum,stackoverflow,15723,sum
+time-series,area,time-series,stackoverflow,15362,time[-_. ]?series
+transactions,concept,transactions,stackoverflow,16296,transactions
+tree,concept,tree,stackoverflow,16762,tree
+uiviewcontroller,concept,uiviewcontroller,stackoverflow,16278,uiviewcontroller
+version-control,area,version-control,stackoverflow,17205,version[-_. ]?control
+visual-studio-2008,tool,visual-studio,stackoverflow,15566,visual[-_. ]?studio[-_. ]?2008
+webforms,tool,webforms,stackoverflow,16181,webforms
+windows-phone-8,tool,windows-phone,stackoverflow,18126,windows[-_. ]?phone[-_. ]?8
+x86,concept,x86,stackoverflow,17700,x86
+xamarin.ios,tool,xamarin,stackoverflow,16590,xamarin[-_. ]?ios
+yaml,concept,yaml,stackoverflow,15793,yaml
+yii,tool,yii,stackoverflow,16698,yii
+yii2,tool,yii,stackoverflow,15496,yii2
+aggregation-framework,tool,mongodb,stackoverflow,12488,aggregation[-_. ]?framework
+amazon-dynamodb,tool,amazon-dynamodb,stackoverflow,14307,amazon[-_. ]?dynamodb
+anaconda,tool,anaconda,stackoverflow,14753,anaconda
+android-asynctask,concept,android-asynctask,stackoverflow,14454,android[-_. ]?asynctask
+android-emulator,tool,android,stackoverflow,12381,android[-_. ]?emulator
+android-gradle-plugin,tool,gradle,stackoverflow,13163,android[-_. ]?gradle[-_. ]?plugin
+android-jetpack-compose,tool,android-jetpack-compose,stackoverflow,14269,android[-_. ]?jetpack[-_. ]?compose
+android-ndk,tool,android,stackoverflow,13522,android[-_. ]?ndk
+annotations,concept,annotations,stackoverflow,12785,annotations
+arm,concept,arm,stackoverflow,12626,arm
+attributes,concept,attributes,stackoverflow,13131,attributes
+automated-tests,area,automated-tests,stackoverflow,13207,automated[-_. ]?tests
+azure-pipelines,tool,azure-pipelines,stackoverflow,13181,azure[-_. ]?pipelines
+azure-web-app-service,tool,azure-web-app-service,stackoverflow,12525,azure[-_. ]?web[-_. ]?app[-_. ]?service
+binary,concept,binary,stackoverflow,14774,binary
+calendar,concept,calendar,stackoverflow,13598,calendar
+camera,concept,camera,stackoverflow,14652,camera
+char,concept,char,stackoverflow,13375,char
+coldfusion,language,coldfusion,stackoverflow,14199,coldfusion
+console,concept,console,stackoverflow,14092,console
+continuous-integration,area,continuous-integration,stackoverflow,14026,continuous[-_. ]?integration
+cors,concept,cors,stackoverflow,14643,cors
+crash,concept,crash,stackoverflow,13255,crash
+crystal-reports,tool,crystal-reports,stackoverflow,12441,crystal[-_. ]?reports
+cuda,tool,cuda,stackoverflow,14765,cuda
+data.table,tool,data.table,stackoverflow,13820,data[-_. ]?table
+db2,tool,db2,stackoverflow,12912,db2
+dependencies,concept,dependencies,stackoverflow,13198,dependencies
+dom-events,concept,dom-events,stackoverflow,12514,dom[-_. ]?events
+drag-and-drop,concept,drag-and-drop,stackoverflow,13341,drag[-_. ]?and[-_. ]?drop
+environment-variables,concept,environment-variables,stackoverflow,14234,environment[-_. ]?variables
+event-handling,concept,event-handling,stackoverflow,12853,event[-_. ]?handling
+firebase-cloud-messaging,tool,firebase,stackoverflow,12961,firebase[-_. ]?cloud[-_. ]?messaging
+flutter-layout,concept,flutter-layout,stackoverflow,12818,flutter[-_. ]?layout
+format,concept,format,stackoverflow,13050,format
+formatting,concept,formatting,stackoverflow,13843,formatting
+fortran,language,fortran,stackoverflow,13196,fortran
+frontend,area,frontend,stackoverflow,14436,frontend
+ftp,concept,ftp,stackoverflow,14011,ftp
+geometry,concept,geometry,stackoverflow,13270,geometry
+google-sheets-formula,concept,google-sheets-formula,stackoverflow,12414,google[-_. ]?sheets[-_. ]?formula
+gulp,tool,gulp,stackoverflow,12622,gulp
+header,concept,header,stackoverflow,13111,header
+insert,concept,insert,stackoverflow,14282,insert
+integer,concept,integer,stackoverflow,13645,integer
+ios7,tool,ios,stackoverflow,14624,ios7
+iterator,concept,iterator,stackoverflow,14761,iterator
+itext,tool,itext,stackoverflow,13153,itext
+jasmine,tool,jasmine,stackoverflow,13357,jasmine
+jenkins-pipeline,tool,jenkins,stackoverflow,12788,jenkins[-_. ]?pipeline
+jquery-plugins,tool,jquery,stackoverflow,12959,jquery[-_. ]?plugins
+json.net,tool,json.net,stackoverflow,13890,json[-_. ]?net
+julia,language,julia,stackoverflow,12841,julia
+jvm,tool,jvm,stackoverflow,12415,jvm
+keyboard,concept,keyboard,stackoverflow,12714,keyboard
+kivy,tool,kivy,stackoverflow,13685,kivy
+laravel-4,tool,laravel,stackoverflow,14352,laravel[-_. ]?4
+leaflet,tool,leaflet,stackoverflow,12740,leaflet
+libgdx,tool,libgdx,stackoverflow,12614,libgdx
+linker,concept,linker,stackoverflow,14255,linker
+linq-to-sql,tool,linq,stackoverflow,14746,linq[-_. ]?to[-_. ]?sql
+localization,area,localization,stackoverflow,13899,localization
+macros,concept,macros,stackoverflow,13857,macros
+mariadb,tool,mariadb,stackoverflow,14585,mariadb
+mfc,tool,mfc,stackoverflow,13173,mfc
+microsoft-graph-api,tool,microsoft-graph-api,stackoverflow,14366,microsoft[-_. ]?graph[-_. ]?api
+mockito,tool,mockito,stackoverflow,13893,mockito
+namespaces,concept,namespaces,stackoverflow,12472,namespaces
+nestjs,tool,nestjs,stackoverflow,12557,nestjs
+nosql,area,nosql,stackoverflow,13106,nosql
+nuxt.js,tool,nuxt.js,stackoverflow,12976,nuxt[-_. ]?js
+odoo,tool,odoo,stackoverflow,12835,odoo
+onclick,concept,onclick,stackoverflow,14630,onclick
+opengl-es,tool,opengl,stackoverflow,14003,opengl[-_. ]?es
+operating-system,area,operating-system,stackoverflow,13788,operating[-_. ]?system
+postman,tool,postman,stackoverflow,12556,postman
+prolog,language,prolog,stackoverflow,13457,prolog
+pyqt5,tool,pyqt,stackoverflow,14688,pyqt5
+rabbitmq,tool,rabbitmq,stackoverflow,14313,rabbitmq
+segmentation-fault,concept,segmentation-fault,stackoverflow,13585,segmentation[-_. ]?fault
+sequelize.js,tool,sequelize.js,stackoverflow,12387,sequelize[-_. ]?js
+sprite-kit,tool,sprite-kit,stackoverflow,13209,sprite[-_. ]?kit
+stripe-payments,tool,stripe-payments,stackoverflow,12545,stripe[-_. ]?payments
+swagger,tool,swagger,stackoverflow,12399,swagger
+synchronization,concept,synchronization,stackoverflow,12525,synchronization
+tabs,concept,tabs,stackoverflow,14320,tabs
+textbox,concept,textbox,stackoverflow,12692,textbox
+textview,concept,textview,stackoverflow,14095,textview
+timestamp,concept,timestamp,stackoverflow,13696,timestamp
+timezone,concept,timezone,stackoverflow,12578,timezone
+type-conversion,concept,type-conversion,stackoverflow,13822,type[-_. ]?conversion
+uicollectionview,concept,uicollectionview,stackoverflow,14318,uicollectionview
+uikit,tool,uikit,stackoverflow,12504,uikit
+uiscrollview,concept,uiscrollview,stackoverflow,12484,uiscrollview
+upload,concept,upload,stackoverflow,14036,upload
+visual-studio-2017,tool,visual-studio,stackoverflow,12656,visual[-_. ]?studio[-_. ]?2017
+vuejs3,tool,vue.js,stackoverflow,13564,vuejs3
+wso2,tool,wso2,stackoverflow,12474,wso2
+xml-parsing,concept,xml-parsing,stackoverflow,13871,xml[-_. ]?parsing
+android-edittext,concept,android-edittext,stackoverflow,12057,android[-_. ]?edittext
+android-viewpager,concept,android-viewpager,stackoverflow,10712,android[-_. ]?viewpager
+apache-camel,tool,apache-camel,stackoverflow,11675,apache[-_. ]?camel
+append,concept,append,stackoverflow,11141,append
+arguments,concept,arguments,stackoverflow,11161,arguments
+asp-classic,tool,asp-classic,stackoverflow,11396,asp[-_. ]?classic
+autolayout,concept,autolayout,stackoverflow,11037,autolayout
+base64,concept,base64,stackoverflow,11216,base64
+boolean,concept,boolean,stackoverflow,11766,boolean
+c++17,language,c++,stackoverflow,11405,c\+\+17
+centos,tool,centos,stackoverflow,12202,centos
+chart.js,tool,chart.js,stackoverflow,12335,chart[-_. ]?js
+clang,tool,clang,stackoverflow,10754,clang
+com,tool,com,stackoverflow,12378,com
+components,concept,components,stackoverflow,11742,components
+composer-php,tool,composer-php,stackoverflow,11117,composer[-_. ]?php
+concatenation,concept,concatenation,stackoverflow,12193,concatenation
+containers,area,containers,stackoverflow,11375,containers
+copy,concept,copy,stackoverflow,11286,copy
+cucumber,tool,cucumber,stackoverflow,10993,cucumber
+dataset,concept,dataset,stackoverflow,11305,dataset
+delegates,concept,delegates,stackoverflow,11355,delegates
+dialog,concept,dialog,stackoverflow,12238,dialog
+doctrine,tool,doctrine,stackoverflow,12009,doctrine
+eclipse-plugin,tool,eclipse,stackoverflow,11604,eclipse[-_. ]?plugin
+embedded,area,embedded,stackoverflow,11219,embedded
+entity-framework-6,tool,entity-framework,stackoverflow,10957,entity[-_. ]?framework[-_. ]?6
+find,concept,find,stackoverflow,11235,find
+foreign-keys,concept,foreign-keys,stackoverflow,11390,foreign[-_. ]?keys
+frameworks,concept,frameworks,stackoverflow,11486,frameworks
+g++,tool,gcc,stackoverflow,10733,g\+\+
+garbage-collection,concept,garbage-collection,stackoverflow,12263,garbage[-_. ]?collection
+gdb,tool,gdb,stackoverflow,11655,gdb
+geolocation,concept,geolocation,stackoverflow,12261,geolocation
+github-actions,tool,github-actions,stackoverflow,11207,github[-_. ]?actions
+gmail,tool,gmail,stackoverflow,10680,gmail
+google-cloud-storage,tool,google-cloud-storage,stackoverflow,11238,google[-_. ]?cloud[-_. ]?storage
+google-play,tool,google-play,stackoverflow,11629,google[-_. ]?play
+grid,concept,grid,stackoverflow,11891,grid
+hover,concept,hover,stackoverflow,10767,hover
+html5-canvas,concept,html5-canvas,stackoverflow,12258,html5[-_. ]?canvas
+http-headers,concept,http-headers,stackoverflow,11953,http[-_. ]?headers
+ide,concept,ide,stackoverflow,10933,ide
+initialization,concept,initialization,stackoverflow,11826,initialization
+internationalization,area,internationalization,stackoverflow,11794,internationalization
+ionic2,tool,ionic-framework,stackoverflow,12097,ionic2
+ios5,tool,ios,stackoverflow,11708,ios5
+iteration,concept,iteration,stackoverflow,10927,iteration
+java-stream,concept,java-stream,stackoverflow,12140,java[-_. ]?stream
+jaxb,tool,jaxb,stackoverflow,11147,jaxb
+jqgrid,tool,jqgrid,stackoverflow,10779,jqgrid
+label,concept,label,stackoverflow,11339,label
+latex,language,latex,stackoverflow,11519,latex
+ldap,tool,ldap,stackoverflow,11608,ldap
+listbox,concept,listbox,stackoverflow,11840,listbox
+lucene,tool,lucene,stackoverflow,11940,lucene
+mapreduce,area,mapreduce,stackoverflow,12093,mapreduce
+migration,concept,migration,stackoverflow,11161,migration
+modal-dialog,concept,modal-dialog,stackoverflow,12008,modal[-_. ]?dialog
+nuget,tool,nuget,stackoverflow,12011,nuget
+numbers,concept,numbers,stackoverflow,12165,numbers
+passwords,concept,passwords,stackoverflow,10657,passwords
+pivot,concept,pivot,stackoverflow,11605,pivot
+popup,concept,popup,stackoverflow,10872,popup
+protractor,tool,protractor,stackoverflow,11299,protractor
+qml,language,qml,stackoverflow,12154,qml
+queue,concept,queue,stackoverflow,11218,queue
+radio-button,concept,radio-button,stackoverflow,12001,radio[-_. ]?button
+range,concept,range,stackoverflow,10724,range
+return,concept,return,stackoverflow,11634,return
+r-markdown,tool,r-markdown,stackoverflow,10818,r[-_. ]?markdown
+rotation,concept,rotation,stackoverflow,12020,rotation
+serial-port,concept,serial-port,stackoverflow,11611,serial[-_. ]?port
+set,concept,set,stackoverflow,12129,set
+smtp,concept,smtp,stackoverflow,11964,smtp
+snowflake-cloud-data-platform,tool,snowflake-cloud-data-platform,stackoverflow,12237,snowflake[-_. ]?cloud[-_. ]?data[-_. ]?platform
+sonarqube,tool,sonarqube,stackoverflow,11899,sonarqube
+spring-data,tool,spring,stackoverflow,12011,spring[-_. ]?data
+sql-server-2008-r2,tool,sql-server,stackoverflow,11257,sql[-_. ]?server[-_. ]?2008[-_. ]?r2
+sql-update,concept,sql-update,stackoverflow,12259,sql[-_. ]?update
+ssl-certificate,concept,ssl-certificate,stackoverflow,10675,ssl[-_. ]?certificate
+stack,concept,stack,stackoverflow,11072,stack
+struts2,tool,struts2,stackoverflow,11291,struts2
+subprocess,concept,subprocess,stackoverflow,12311,subprocess
+subquery,concept,subquery,stackoverflow,11473,subquery
+switch-statement,concept,switch-statement,stackoverflow,11829,switch[-_. ]?statement
+tags,concept,tags,stackoverflow,11467,tags
+tuples,concept,tuples,stackoverflow,12123,tuples
+uibutton,concept,uibutton,stackoverflow,11276,uibutton
+uinavigationcontroller,concept,uinavigationcontroller,stackoverflow,11387,uinavigationcontroller
+uiwebview,concept,uiwebview,stackoverflow,10655,uiwebview
+vb6,language,vb6,stackoverflow,10829,vb6
+webdriver,tool,selenium,stackoverflow,12266,webdriver
+widget,concept,widget,stackoverflow,12130,widget
+windows-10,tool,windows,stackoverflow,12004,windows[-_. ]?10
+windows-7,tool,windows,stackoverflow,10859,windows[-_. ]?7
+xampp,tool,xampp,stackoverflow,12318,xampp
+xmlhttprequest,concept,xmlhttprequest,stackoverflow,11877,xmlhttprequest
+youtube-api,tool,youtube-api,stackoverflow,11536,youtube[-_. ]?api
+admob,tool,admob,stackoverflow,10007,admob
+ado.net,tool,ado.net,stackoverflow,10099,ado[-_. ]?net
+airflow,tool,airflow,stackoverflow,10647,airflow
+angular-ui-router,tool,angularjs,stackoverflow,10422,angular[-_. ]?ui[-_. ]?router
+apache-poi,tool,apache-poi,stackoverflow,9785,apache[-_. ]?poi
+asp.net-core-webapi,tool,asp.net-core,stackoverflow,9766,asp[-_. ]?net[-_. ]?core[-_. ]?webapi
+authorization,area,authorization,stackoverflow,10486,authorization
+azure-data-factory,tool,azure-data-factory,stackoverflow,9817,azure[-_. ]?data[-_. ]?factory
+azure-sql-database,tool,azure-sql-database,stackoverflow,10109,azure[-_. ]?sql[-_. ]?database
+babeljs,tool,babeljs,stackoverflow,9678,babeljs
+bluetooth-lowenergy,tool,bluetooth,stackoverflow,9651,bluetooth[-_. ]?lowenergy
+botframework,tool,botframework,stackoverflow,9374,botframework
+bots,area,bots,stackoverflow,10299,bots
+build.gradle,tool,gradle,stackoverflow,9407,build[-_. ]?gradle
+certificate,concept,certificate,stackoverflow,9964,certificate
+cocoapods,tool,cocoapods,stackoverflow,9618,cocoapods
+cocos2d-iphone,tool,cocos2d-iphone,stackoverflow,10149,cocos2d[-_. ]?iphone
+coffeescript,language,coffeescript,stackoverflow,9703,coffeescript
+command,concept,command,stackoverflow,10599,command
+command-line-interface,concept,command-line-interface,stackoverflow,9636,command[-_. ]?line[-_. ]?interface
+compare,concept,compare,stackoverflow,10234,compare
+connection,concept,connection,stackoverflow,10119,connection
+constants,concept,constants,stackoverflow,10433,constants
+conv-neural-network,area,conv-neural-network,stackoverflow,10322,conv[-_. ]?neural[-_. ]?network
+cypher,language,cypher,stackoverflow,9919,cypher
+cypress,tool,cypress,stackoverflow,9695,cypress
+dax,language,dax,stackoverflow,9703,dax
+debian,tool,debian,stackoverflow,10166,debian
+django-admin,tool,django,stackoverflow,10187,django[-_. ]?admin
+drupal-7,tool,drupal,stackoverflow,9684,drupal[-_. ]?7
+elixir,language,elixir,stackoverflow,9638,elixir
+erlang,language,erlang,stackoverflow,9696,erlang
+export,concept,export,stackoverflow,9548,export
+fetch,concept,fetch,stackoverflow,9799,fetch
+filesystems,concept,filesystems,stackoverflow,9611,filesystems
+fullcalendar,tool,fullcalendar,stackoverflow,9846,fullcalendar
+google-oauth,tool,google-oauth,stackoverflow,10079,google[-_. ]?oauth
+gps,concept,gps,stackoverflow,10206,gps
+gson,tool,gson,stackoverflow,9830,gson
+hex,concept,hex,stackoverflow,9710,hex
+icons,concept,icons,stackoverflow,9628,icons
+iis-7,tool,iis,stackoverflow,9411,iis[-_. ]?7
+imageview,concept,imageview,stackoverflow,9805,imageview
+include,concept,include,stackoverflow,9770,include
+int,concept,int,stackoverflow,9583,int
+ionic3,tool,ionic-framework,stackoverflow,10338,ionic3
+ios4,tool,ios,stackoverflow,10635,ios4
+java-native-interface,tool,java-native-interface,stackoverflow,9785,java[-_. ]?native[-_. ]?interface
+jersey,tool,jersey,stackoverflow,10352,jersey
+jframe,concept,jframe,stackoverflow,9951,jframe
+jinja2,tool,jinja2,stackoverflow,9721,jinja2
+key,concept,key,stackoverflow,9445,key
+localhost,concept,localhost,stackoverflow,10067,localhost
+local-storage,concept,local-storage,stackoverflow,10448,local[-_. ]?storage
+location,concept,location,stackoverflow,9561,location
+log4j,tool,log4j,stackoverflow,9584,log4j
+logic,concept,logic,stackoverflow,9408,logic
+mapping,concept,mapping,stackoverflow,9849,mapping
+maps,concept,maps,stackoverflow,9368,maps
+mono,tool,mono,stackoverflow,9968,mono
+observable,concept,observable,stackoverflow,9687,observable
+odbc,tool,odbc,stackoverflow,9573,odbc
+output,concept,output,stackoverflow,9818,output
+phpunit,tool,phpunit,stackoverflow,10080,phpunit
+pipe,concept,pipe,stackoverflow,9992,pipe
+polymorphism,concept,polymorphism,stackoverflow,10422,polymorphism
+printf,concept,printf,stackoverflow,9643,printf
+pytest,tool,pytest,stackoverflow,10507,pytest
+python-imaging-library,tool,python-imaging-library,stackoverflow,10107,python[-_. ]?imaging[-_. ]?library
+realm,tool,realm,stackoverflow,9454,realm
+regression,area,regression,stackoverflow,9380,regression
+ruby-on-rails-5,tool,ruby-on-rails,stackoverflow,9393,ruby[-_. ]?on[-_. ]?rails[-_. ]?5
+runtime-error,concept,runtime-error,stackoverflow,9758,runtime[-_. ]?error
+salesforce,tool,salesforce,stackoverflow,10301,salesforce
+save,concept,save,stackoverflow,9961,save
+sbt,tool,sbt,stackoverflow,10005,sbt
+seaborn,tool,seaborn,stackoverflow,9749,seaborn
+signalr,tool,signalr,stackoverflow,9816,signalr
+slider,concept,slider,stackoverflow,10072,slider
+storyboard,concept,storyboard,stackoverflow,9473,storyboard
+substring,concept,substring,stackoverflow,9737,substring
+syntax-error,concept,syntax-error,stackoverflow,9474,syntax[-_. ]?error
+tailwind-css,tool,tailwind-css,stackoverflow,10550,tailwind[-_. ]?css
+telerik,tool,telerik,stackoverflow,9428,telerik
+thread-safety,concept,thread-safety,stackoverflow,9549,thread[-_. ]?safety
+tidyverse,tool,tidyverse,stackoverflow,10251,tidyverse
+time-complexity,concept,time-complexity,stackoverflow,10325,time[-_. ]?complexity
+timeout,concept,timeout,stackoverflow,9794,timeout
+treeview,concept,treeview,stackoverflow,9493,treeview
+twig,tool,twig,stackoverflow,10614,twig
+twilio,tool,twilio,stackoverflow,10514,twilio
+typo3,tool,typo3,stackoverflow,9752,typo3
+udp,concept,udp,stackoverflow,10649,udp
+uiimageview,concept,uiimageview,stackoverflow,10589,uiimageview
+user-controls,concept,user-controls,stackoverflow,10305,user[-_. ]?controls
+vue-component,tool,vue.js,stackoverflow,10652,vue[-_. ]?component
+web-crawler,area,web-crawler,stackoverflow,9616,web[-_. ]?crawler
+window,concept,window,stackoverflow,9506,window
+windows-8,tool,windows,stackoverflow,10221,windows[-_. ]?8
+.net-4.0,tool,.net,stackoverflow,8778,\.net[-_. ]?4[-_. ]?0
+actionscript,language,actionscript,stackoverflow,9089,actionscript
+aggregate,concept,aggregate,stackoverflow,8405,aggregate
+alignment,concept,alignment,stackoverflow,8767,alignment
+amazon-elastic-beanstalk,tool,amazon-elastic-beanstalk,stackoverflow,9197,amazon[-_. ]?elastic[-_. ]?beanstalk
+amazon-redshift,tool,amazon-redshift,stackoverflow,8774,amazon[-_. ]?redshift
+android-actionbar,concept,android-actionbar,stackoverflow,8867,android[-_. ]?actionbar
+angularjs-ng-repeat,tool,angularjs,stackoverflow,9047,angularjs[-_. ]?ng[-_. ]?repeat
+angularjs-scope,tool,angularjs,stackoverflow,8910,angularjs[-_. ]?scope
+applescript,language,applescript,stackoverflow,8874,applescript
+artificial-intelligence,area,artificial-intelligence,stackoverflow,8809,artificial[-_. ]?intelligence
+asp.net-identity,tool,asp.net-identity,stackoverflow,9031,asp[-_. ]?net[-_. ]?identity
+asp.net-mvc-2,tool,asp.net-mvc,stackoverflow,8415,asp[-_. ]?net[-_. ]?mvc[-_. ]?2
+azure-blob-storage,tool,azure-blob-storage,stackoverflow,9175,azure[-_. ]?blob[-_. ]?storage
+backend,area,backend,stackoverflow,8555,backend
+bar-chart,concept,bar-chart,stackoverflow,8393,bar[-_. ]?chart
+bitbucket,tool,bitbucket,stackoverflow,8460,bitbucket
+broadcastreceiver,concept,broadcastreceiver,stackoverflow,8372,broadcastreceiver
+c++14,language,c++,stackoverflow,8576,c\+\+14
+celery,tool,celery,stackoverflow,8989,celery
+ckeditor,tool,ckeditor,stackoverflow,9130,ckeditor
+click,concept,click,stackoverflow,9313,click
+closures,concept,closures,stackoverflow,9034,closures
+cloud,area,cloud,stackoverflow,9043,cloud
+compression,concept,compression,stackoverflow,9284,compression
+constraints,concept,constraints,stackoverflow,8963,constraints
+controls,concept,controls,stackoverflow,8400,controls
+cross-browser,concept,cross-browser,stackoverflow,9055,cross[-_. ]?browser
+databricks,tool,databricks,stackoverflow,8431,databricks
+data-science,area,data-science,stackoverflow,8584,data[-_. ]?science
+dojo,tool,dojo,stackoverflow,9183,dojo
+ef-code-first,tool,entity-framework,stackoverflow,8506,ef[-_. ]?code[-_. ]?first
+escaping,concept,escaping,stackoverflow,9084,escaping
+gitlab-ci,tool,gitlab,stackoverflow,8881,gitlab[-_. ]?ci
+global-variables,concept,global-variables,stackoverflow,8863,global[-_. ]?variables
+google-chrome-devtools,tool,google-chrome-devtools,stackoverflow,8846,google[-_. ]?chrome[-_. ]?devtools
+google-visualization,tool,google-visualization,stackoverflow,8987,google[-_. ]?visualization
+gpu,concept,gpu,stackoverflow,9107,gpu
+gruntjs,tool,gruntjs,stackoverflow,9018,gruntjs
+gtk,tool,gtk,stackoverflow,8554,gtk
+http-post,concept,http-post,stackoverflow,8704,http[-_. ]?post
+imagemagick,tool,imagemagick,stackoverflow,9087,imagemagick
+in-app-purchase,concept,in-app-purchase,stackoverflow,9316,in[-_. ]?app[-_. ]?purchase
+internet-explorer-8,tool,internet-explorer,stackoverflow,8404,internet[-_. ]?explorer[-_. ]?8
+ios6,tool,ios,stackoverflow,8652,ios6
+ios8,tool,ios,stackoverflow,9255,ios8
+ip,concept,ip,stackoverflow,9189,ip
+jquery-selectors,concept,jquery-selectors,stackoverflow,9001,jquery[-_. ]?selectors
+jsx,language,javascript,stackoverflow,9285,jsx
+jtable,concept,jtable,stackoverflow,8490,jtable
+kernel,concept,kernel,stackoverflow,9364,kernel
+language-lawyer,concept,language-lawyer,stackoverflow,9111,language[-_. ]?lawyer
+locking,concept,locking,stackoverflow,8911,locking
+logstash,tool,logstash,stackoverflow,8560,logstash
+malloc,concept,malloc,stackoverflow,9360,malloc
+many-to-many,concept,many-to-many,stackoverflow,8769,many[-_. ]?to[-_. ]?many
+markdown,language,markdown,stackoverflow,9021,markdown
+match,concept,match,stackoverflow,8815,match
+material-design,area,material-design,stackoverflow,8629,material[-_. ]?design
+maui,tool,maui,stackoverflow,8679,maui
+max,concept,max,stackoverflow,9088,max
+microservices,area,microservices,stackoverflow,9275,microservices
+mocha.js,tool,mocha.js,stackoverflow,8449,mocha[-_. ]?js
+office365,tool,office365,stackoverflow,9005,office365
+operator-overloading,concept,operator-overloading,stackoverflow,8587,operator[-_. ]?overloading
+pandas-groupby,tool,pandas,stackoverflow,8677,pandas[-_. ]?groupby
+position,concept,position,stackoverflow,9239,position
+pthreads,tool,pthreads,stackoverflow,8991,pthreads
+qt5,tool,qt,stackoverflow,8754,qt5
+react-navigation,tool,react-navigation,stackoverflow,8547,react[-_. ]?navigation
+repository,concept,repository,stackoverflow,9094,repository
+resize,concept,resize,stackoverflow,9195,resize
+resources,concept,resources,stackoverflow,9293,resources
+retrofit,tool,retrofit,stackoverflow,8501,retrofit
+sh,language,shell,stackoverflow,8566,sh
+sharepoint-2010,tool,sharepoint,stackoverflow,8396,sharepoint[-_. ]?2010
+shopify,tool,shopify,stackoverflow,8769,shopify
+singleton,concept,singleton,stackoverflow,8652,singleton
+spring-batch,tool,spring,stackoverflow,8568,spring[-_. ]?batch
+state,concept,state,stackoverflow,9217,state
+styles,concept,styles,stackoverflow,8735,styles
+swift2,language,swift,stackoverflow,8838,swift2
+task,concept,task,stackoverflow,8652,task
+testng,tool,testng,stackoverflow,8400,testng
+thymeleaf,tool,thymeleaf,stackoverflow,9273,thymeleaf
+try-catch,concept,try-catch,stackoverflow,8810,try[-_. ]?catch
+uiimage,concept,uiimage,stackoverflow,9226,uiimage
+uitextfield,concept,uitextfield,stackoverflow,8514,uitextfield
+vagrant,tool,vagrant,stackoverflow,8478,vagrant
+video-streaming,area,video-streaming,stackoverflow,8524,video[-_. ]?streaming
+vuetify.js,tool,vuetify.js,stackoverflow,9277,vuetify[-_. ]?js
+web-config,concept,web-config,stackoverflow,8658,web[-_. ]?config
+webrtc,tool,webrtc,stackoverflow,9001,webrtc
+where-clause,concept,where-clause,stackoverflow,9285,where[-_. ]?clause
+windows-installer,tool,windows-installer,stackoverflow,8938,windows[-_. ]?installer
+windows-runtime,tool,windows-runtime,stackoverflow,8712,windows[-_. ]?runtime
+windows-services,concept,windows-services,stackoverflow,8976,windows[-_. ]?services
+wordpress-theming,tool,wordpress,stackoverflow,9212,wordpress[-_. ]?theming
+wsdl,concept,wsdl,stackoverflow,9152,wsdl
+accessibility,area,accessibility,stackoverflow,8265,accessibility
+adb,tool,android,stackoverflow,7733,adb
+air,tool,air,stackoverflow,7727,air
+akka,tool,akka,stackoverflow,8233,akka
+android-sqlite,tool,sqlite,stackoverflow,8253,android[-_. ]?sqlite
+angular6,tool,angular,stackoverflow,7838,angular6
+apache2,tool,apache,stackoverflow,7841,apache2
+apache-flink,tool,apache-flink,stackoverflow,7855,apache[-_. ]?flink
+apk,concept,apk,stackoverflow,7865,apk
+appium,tool,appium,stackoverflow,7673,appium
+apple-push-notifications,concept,apple-push-notifications,stackoverflow,8070,apple[-_. ]?push[-_. ]?notifications
+app-store,concept,app-store,stackoverflow,8108,app[-_. ]?store
+asp.net-web-api2,tool,asp.net-web-api,stackoverflow,7689,asp[-_. ]?net[-_. ]?web[-_. ]?api2
+aws-api-gateway,tool,aws-api-gateway,stackoverflow,7759,aws[-_. ]?api[-_. ]?gateway
+aws-cloudformation,tool,aws-cloudformation,stackoverflow,8365,aws[-_. ]?cloudformation
+azure-cosmosdb,tool,azure-cosmosdb,stackoverflow,7774,azure[-_. ]?cosmosdb
+bigdata,area,bigdata,stackoverflow,7929,bigdata
+bit-manipulation,concept,bit-manipulation,stackoverflow,8030,bit[-_. ]?manipulation
+blackberry,tool,blackberry,stackoverflow,8326,blackberry
+blob,concept,blob,stackoverflow,7663,blob
+bootstrap-modal,concept,bootstrap-modal,stackoverflow,7699,bootstrap[-_. ]?modal
+boto3,tool,boto3,stackoverflow,7827,boto3
+byte,concept,byte,stackoverflow,7806,byte
+case,concept,case,stackoverflow,8249,case
+character,concept,character,stackoverflow,7756,character
+classification,area,classification,stackoverflow,7732,classification
+client,concept,client,stackoverflow,8115,client
+coding-style,concept,coding-style,stackoverflow,7717,coding[-_. ]?style
+comparison,concept,comparison,stackoverflow,8185,comparison
+conda,tool,conda,stackoverflow,8298,conda
+css-animations,concept,css-animations,stackoverflow,7702,css[-_. ]?animations
+cygwin,tool,cygwin,stackoverflow,7885,cygwin
+deserialization,concept,deserialization,stackoverflow,8183,deserialization
+devops,area,devops,stackoverflow,8100,devops
+double,concept,double,stackoverflow,8357,double
+dynamics-crm,tool,dynamics-crm,stackoverflow,7884,dynamics[-_. ]?crm
+expression,concept,expression,stackoverflow,7699,expression
+filtering,concept,filtering,stackoverflow,7657,filtering
+fragment,concept,fragment,stackoverflow,8075,fragment
+full-text-search,area,full-text-search,stackoverflow,8043,full[-_. ]?text[-_. ]?search
+glassfish,tool,glassfish,stackoverflow,7649,glassfish
+glsl,language,glsl,stackoverflow,8207,glsl
+google-colaboratory,tool,google-colaboratory,stackoverflow,7673,google[-_. ]?colaboratory
+grouping,concept,grouping,stackoverflow,7863,grouping
+handlebars.js,tool,handlebars.js,stackoverflow,7666,handlebars[-_. ]?js
+hdfs,tool,hadoop,stackoverflow,8243,hdfs
+html5-video,concept,html5-video,stackoverflow,7966,html5[-_. ]?video
+httprequest,concept,httprequest,stackoverflow,7799,httprequest
+jasper-reports,tool,jasper-reports,stackoverflow,8370,jasper[-_. ]?reports
+jax-rs,tool,jax-rs,stackoverflow,7700,jax[-_. ]?rs
+jms,tool,jms,stackoverflow,7632,jms
+jupyter,tool,jupyter-notebook,stackoverflow,8012,jupyter
+keycloak,tool,keycloak,stackoverflow,7894,keycloak
+language-agnostic,concept,language-agnostic,stackoverflow,8351,language[-_. ]?agnostic
+left-join,concept,left-join,stackoverflow,8316,left[-_. ]?join
+media-queries,concept,media-queries,stackoverflow,8035,media[-_. ]?queries
+mercurial,tool,mercurial,stackoverflow,8256,mercurial
+momentjs,tool,momentjs,stackoverflow,8123,momentjs
+mule,tool,mule,stackoverflow,8091,mule
+ocaml,language,ocaml,stackoverflow,7663,ocaml
+odata,tool,odata,stackoverflow,7632,odata
+openshift,tool,openshift,stackoverflow,7641,openshift
+operators,concept,operators,stackoverflow,7833,operators
+oracle-sqldeveloper,tool,oracle-sqldeveloper,stackoverflow,7638,oracle[-_. ]?sqldeveloper
+out-of-memory,concept,out-of-memory,stackoverflow,8217,out[-_. ]?of[-_. ]?memory
+overriding,concept,overriding,stackoverflow,8183,overriding
+parameter-passing,concept,parameter-passing,stackoverflow,8154,parameter[-_. ]?passing
+pattern-matching,concept,pattern-matching,stackoverflow,7778,pattern[-_. ]?matching
+pivot-table,concept,pivot-table,stackoverflow,8268,pivot[-_. ]?table
+polymer,tool,polymer,stackoverflow,8254,polymer
+protocol-buffers,tool,protocol-buffers,stackoverflow,7858,protocol[-_. ]?buffers
+puppeteer,tool,puppeteer,stackoverflow,8001,puppeteer
+python-asyncio,tool,python-asyncio,stackoverflow,7945,python[-_. ]?asyncio
+query-optimization,area,query-optimization,stackoverflow,8286,query[-_. ]?optimization
+react-router-dom,tool,react-router,stackoverflow,7802,react[-_. ]?router[-_. ]?dom
+refactoring,area,refactoring,stackoverflow,7977,refactoring
+requirejs,tool,requirejs,stackoverflow,7690,requirejs
+row,concept,row,stackoverflow,7788,row
+rss,concept,rss,stackoverflow,7656,rss
+rstudio,tool,rstudio,stackoverflow,7814,rstudio
+runtime,concept,runtime,stackoverflow,7833,runtime
+scheme,language,scheme,stackoverflow,8213,scheme
+seo,area,seo,stackoverflow,7844,seo
+shared-libraries,concept,shared-libraries,stackoverflow,8101,shared[-_. ]?libraries
+sharedpreferences,concept,sharedpreferences,stackoverflow,7707,sharedpreferences
+single-sign-on,area,single-sign-on,stackoverflow,7635,single[-_. ]?sign[-_. ]?on
+spring-integration,tool,spring,stackoverflow,8103,spring[-_. ]?integration
+sql-order-by,concept,sql-order-by,stackoverflow,7771,sql[-_. ]?order[-_. ]?by
+tableview,concept,tableview,stackoverflow,7914,tableview
+tcl,language,tcl,stackoverflow,8176,tcl
+themes,concept,themes,stackoverflow,8166,themes
+tinymce,tool,tinymce,stackoverflow,8111,tinymce
+token,concept,token,stackoverflow,7642,token
+typeerror,concept,typeerror,stackoverflow,7749,typeerror
+usb,concept,usb,stackoverflow,7930,usb
+virtual-machine,concept,virtual-machine,stackoverflow,8100,virtual[-_. ]?machine
+visual-studio-2019,tool,visual-studio,stackoverflow,7671,visual[-_. ]?studio[-_. ]?2019
+vuex,tool,vuex,stackoverflow,7710,vuex
+webserver,concept,webserver,stackoverflow,8119,webserver
+2d,concept,2d,stackoverflow,7578,2d
+aes,concept,aes,stackoverflow,7330,aes
+amazon-cognito,tool,amazon-cognito,stackoverflow,7276,amazon[-_. ]?cognito
+amazon-rds,tool,amazon-rds,stackoverflow,7012,amazon[-_. ]?rds
+android-room,tool,android-room,stackoverflow,7123,android[-_. ]?room
+android-webview,concept,android-webview,stackoverflow,7419,android[-_. ]?webview
+angular-cli,tool,angular,stackoverflow,7453,angular[-_. ]?cli
+applet,concept,applet,stackoverflow,7393,applet
+ascii,concept,ascii,stackoverflow,6961,ascii
+big-o,concept,big-o,stackoverflow,6873,big[-_. ]?o
+buffer,concept,buffer,stackoverflow,7086,buffer
+console-application,concept,console-application,stackoverflow,7367,console[-_. ]?application
+content-management-system,area,content-management-system,stackoverflow,7050,content[-_. ]?management[-_. ]?system
+database-connection,concept,database-connection,stackoverflow,7185,database[-_. ]?connection
+data-visualization,area,data-visualization,stackoverflow,7356,data[-_. ]?visualization
+decimal,concept,decimal,stackoverflow,7606,decimal
+devexpress,tool,devexpress,stackoverflow,7187,devexpress
+domain-driven-design,area,domain-driven-design,stackoverflow,6934,domain[-_. ]?driven[-_. ]?design
+entity-framework-4,tool,entity-framework,stackoverflow,7355,entity[-_. ]?framework[-_. ]?4
+eslint,tool,eslint,stackoverflow,7001,eslint
+extract,concept,extract,stackoverflow,6973,extract
+fastapi,tool,fastapi,stackoverflow,7292,fastapi
+firebase-storage,tool,firebase,stackoverflow,7230,firebase[-_. ]?storage
+firefox-addon,concept,firefox-addon,stackoverflow,7435,firefox[-_. ]?addon
+flask-sqlalchemy,tool,flask,stackoverflow,7030,flask[-_. ]?sqlalchemy
+flutter-dependencies,concept,flutter-dependencies,stackoverflow,6941,flutter[-_. ]?dependencies
+focus,concept,focus,stackoverflow,7324,focus
+gnuplot,tool,gnuplot,stackoverflow,6910,gnuplot
+google-calendar-api,tool,google-calendar-api,stackoverflow,7209,google[-_. ]?calendar[-_. ]?api
+google-cloud-datastore,tool,google-cloud-datastore,stackoverflow,7202,google[-_. ]?cloud[-_. ]?datastore
+google-cloud-messaging,tool,google-cloud-messaging,stackoverflow,7263,google[-_. ]?cloud[-_. ]?messaging
+google-kubernetes-engine,tool,google-kubernetes-engine,stackoverflow,6977,google[-_. ]?kubernetes[-_. ]?engine
+google-play-services,tool,google-play,stackoverflow,7182,google[-_. ]?play[-_. ]?services
+hbase,tool,hbase,stackoverflow,6894,hbase
+homebrew,tool,homebrew,stackoverflow,6973,homebrew
+http-status-code-404,concept,http-status-code-404,stackoverflow,6948,http[-_. ]?status[-_. ]?code[-_. ]?404
+integration-testing,area,integration-testing,stackoverflow,7061,integration[-_. ]?testing
+ipython,tool,ipython,stackoverflow,7201,ipython
+javascript-objects,concept,javascript-objects,stackoverflow,7147,javascript[-_. ]?objects
+jenkins-plugins,tool,jenkins,stackoverflow,7203,jenkins[-_. ]?plugins
+jetty,tool,jetty,stackoverflow,7242,jetty
+jpanel,concept,jpanel,stackoverflow,7577,jpanel
+jq,tool,jq,stackoverflow,6922,jq
+kendo-grid,tool,kendo-ui,stackoverflow,7437,kendo[-_. ]?grid
+laravel-8,tool,laravel,stackoverflow,7197,laravel[-_. ]?8
+laravel-blade,tool,laravel,stackoverflow,7459,laravel[-_. ]?blade
+less,language,less,stackoverflow,7263,less
+lisp,language,lisp,stackoverflow,7050,lisp
+list-comprehension,concept,list-comprehension,stackoverflow,7156,list[-_. ]?comprehension
+load,concept,load,stackoverflow,7122,load
+lodash,tool,lodash,stackoverflow,6991,lodash
+mpi,tool,mpi,stackoverflow,7108,mpi
+mysql-workbench,tool,mysql-workbench,stackoverflow,6925,mysql[-_. ]?workbench
+nativescript,tool,nativescript,stackoverflow,7253,nativescript
+nltk,tool,nltk,stackoverflow,7073,nltk
+notepad++,tool,notepad++,stackoverflow,7195,notepad\+\+
+nsstring,concept,nsstring,stackoverflow,7110,nsstring
+nunit,tool,nunit,stackoverflow,7536,nunit
+oracle10g,tool,oracle-database,stackoverflow,7086,oracle10g
+oracle-apex,tool,oracle-apex,stackoverflow,7138,oracle[-_. ]?apex
+overloading,concept,overloading,stackoverflow,6993,overloading
+pdf-generation,concept,pdf-generation,stackoverflow,7443,pdf[-_. ]?generation
+phantomjs,tool,phantomjs,stackoverflow,7549,phantomjs
+phpstorm,tool,phpstorm,stackoverflow,7598,phpstorm
+pine-script,language,pine-script,stackoverflow,7239,pine[-_. ]?script
+playframework-2.0,tool,playframework,stackoverflow,6958,playframework[-_. ]?2[-_. ]?0
+powerpoint,tool,powerpoint,stackoverflow,7144,powerpoint
+progress-bar,concept,progress-bar,stackoverflow,7580,progress[-_. ]?bar
+prometheus,tool,prometheus,stackoverflow,6965,prometheus
+registry,concept,registry,stackoverflow,7365,registry
+rendering,concept,rendering,stackoverflow,6950,rendering
+report,concept,report,stackoverflow,7413,report
+retrofit2,tool,retrofit,stackoverflow,7538,retrofit2
+rsa,concept,rsa,stackoverflow,6934,rsa
+ruby-on-rails-3.2,tool,ruby-on-rails,stackoverflow,6952,ruby[-_. ]?on[-_. ]?rails[-_. ]?3[-_. ]?2
+rx-java,tool,rx-java,stackoverflow,6955,rx[-_. ]?java
+sapui5,tool,sapui5,stackoverflow,6978,sapui5
+scanf,concept,scanf,stackoverflow,7486,scanf
+scheduled-tasks,concept,scheduled-tasks,stackoverflow,7188,scheduled[-_. ]?tasks
+schema,concept,schema,stackoverflow,7547,schema
+scrollview,concept,scrollview,stackoverflow,7052,scrollview
+shader,concept,shader,stackoverflow,6982,shader
+signals,concept,signals,stackoverflow,7598,signals
+size,concept,size,stackoverflow,7044,size
+sms,concept,sms,stackoverflow,7528,sms
+ssms,tool,ssms,stackoverflow,7543,ssms
+streaming,area,streaming,stackoverflow,7373,streaming
+subset,concept,subset,stackoverflow,6875,subset
+tooltip,concept,tooltip,stackoverflow,7236,tooltip
+uilabel,concept,uilabel,stackoverflow,7079,uilabel
+uml,tool,uml,stackoverflow,7085,uml
+vaadin,tool,vaadin,stackoverflow,7016,vaadin
+virtualenv,tool,virtualenv,stackoverflow,7512,virtualenv
+visualization,area,visualization,stackoverflow,6995,visualization
+webkit,tool,webkit,stackoverflow,7420,webkit
+websphere,tool,websphere,stackoverflow,7057,websphere
+windows-store-apps,concept,windows-store-apps,stackoverflow,6958,windows[-_. ]?store[-_. ]?apps
+wxpython,tool,wxpython,stackoverflow,7234,wxpython
+x86-64,concept,x86-64,stackoverflow,7433,x86[-_. ]?64
+android-camera,concept,android-camera,stackoverflow,6477,android[-_. ]?camera
+android-service,concept,android-service,stackoverflow,6706,android[-_. ]?service
+android-volley,tool,android-volley,stackoverflow,6693,android[-_. ]?volley
+angular5,tool,angular,stackoverflow,6516,angular5
+automapper,tool,automapper,stackoverflow,6643,automapper
+avfoundation,tool,avfoundation,stackoverflow,6518,avfoundation
+aws-sdk,tool,aws-sdk,stackoverflow,6325,aws[-_. ]?sdk
+awt,tool,awt,stackoverflow,6590,awt
+azure-storage,tool,azure-storage,stackoverflow,6617,azure[-_. ]?storage
+binary-search-tree,concept,binary-search-tree,stackoverflow,6389,binary[-_. ]?search[-_. ]?tree
+binary-tree,concept,binary-tree,stackoverflow,6827,binary[-_. ]?tree
+blockchain,area,blockchain,stackoverflow,6699,blockchain
+bootstrap-5,tool,twitter-bootstrap,stackoverflow,6463,bootstrap[-_. ]?5
+chef-infra,tool,chef-infra,stackoverflow,6479,chef[-_. ]?infra
+client-server,area,client-server,stackoverflow,6475,client[-_. ]?server
+combinations,concept,combinations,stackoverflow,6454,combinations
+comments,concept,comments,stackoverflow,6283,comments
+common-lisp,language,common-lisp,stackoverflow,6435,common[-_. ]?lisp
+coordinates,concept,coordinates,stackoverflow,6800,coordinates
+cross-domain,concept,cross-domain,stackoverflow,6316,cross[-_. ]?domain
+css-grid,concept,css-grid,stackoverflow,6431,css[-_. ]?grid
+css-position,concept,css-position,stackoverflow,6331,css[-_. ]?position
+css-transitions,concept,css-transitions,stackoverflow,6311,css[-_. ]?transitions
+cursor,concept,cursor,stackoverflow,6846,cursor
+django-queryset,tool,django,stackoverflow,6854,django[-_. ]?queryset
+docusignapi,tool,docusignapi,stackoverflow,6268,docusignapi
+dropdown,concept,dropdown,stackoverflow,6489,dropdown
+ejb,tool,ejb,stackoverflow,6655,ejb
+ejs,tool,ejs,stackoverflow,6455,ejs
+element,concept,element,stackoverflow,6255,element
+entity,concept,entity,stackoverflow,6425,entity
+ethereum,tool,ethereum,stackoverflow,6670,ethereum
+fork,concept,fork,stackoverflow,6704,fork
+formula,concept,formula,stackoverflow,6293,formula
+generator,concept,generator,stackoverflow,6483,generator
+gis,area,gis,stackoverflow,6622,gis
+google-compute-engine,tool,google-compute-engine,stackoverflow,6704,google[-_. ]?compute[-_. ]?engine
+grpc,tool,grpc,stackoverflow,6785,grpc
+heap-memory,concept,heap-memory,stackoverflow,6663,heap[-_. ]?memory
+histogram,concept,histogram,stackoverflow,6767,histogram
+httpclient,tool,httpclient,stackoverflow,6871,httpclient
+ibm-cloud,tool,ibm-cloud,stackoverflow,6778,ibm[-_. ]?cloud
+inner-join,concept,inner-join,stackoverflow,6677,inner[-_. ]?join
+interface-builder,tool,interface-builder,stackoverflow,6228,interface[-_. ]?builder
+java.util.scanner,concept,java.util.scanner,stackoverflow,6454,java[-_. ]?util[-_. ]?scanner
+jekyll,tool,jekyll,stackoverflow,6337,jekyll
+jquery-validate,tool,jquery,stackoverflow,6736,jquery[-_. ]?validate
+jsoup,tool,jsoup,stackoverflow,6773,jsoup
+karma-jasmine,tool,jasmine,stackoverflow,6588,karma[-_. ]?jasmine
+kibana,tool,kibana,stackoverflow,6294,kibana
+kubernetes-helm,tool,kubernetes-helm,stackoverflow,6367,kubernetes[-_. ]?helm
+liferay,tool,liferay,stackoverflow,6459,liferay
+linear-regression,area,linear-regression,stackoverflow,6495,linear[-_. ]?regression
+linq-to-entities,tool,linq,stackoverflow,6862,linq[-_. ]?to[-_. ]?entities
+llvm,tool,llvm,stackoverflow,6569,llvm
+mapbox,tool,mapbox,stackoverflow,6490,mapbox
+metadata,concept,metadata,stackoverflow,6440,metadata
+mingw,tool,mingw,stackoverflow,6839,mingw
+mouseevent,concept,mouseevent,stackoverflow,6233,mouseevent
+mqtt,tool,mqtt,stackoverflow,6442,mqtt
+node-modules,concept,node-modules,stackoverflow,6586,node[-_. ]?modules
+openmp,tool,openmp,stackoverflow,6724,openmp
+overflow,concept,overflow,stackoverflow,6400,overflow
+passport.js,tool,passport.js,stackoverflow,6840,passport[-_. ]?js
+png,concept,png,stackoverflow,6776,png
+port,concept,port,stackoverflow,6690,port
+powerquery,tool,powerquery,stackoverflow,6558,powerquery
+processing,tool,processing,stackoverflow,6834,processing
+pug,tool,pug,stackoverflow,6356,pug
+pyinstaller,tool,pyinstaller,stackoverflow,6664,pyinstaller
+pymongo,tool,pymongo,stackoverflow,6869,pymongo
+relational-database,area,relational-database,stackoverflow,6800,relational[-_. ]?database
+robotframework,tool,robotframework,stackoverflow,6812,robotframework
+sails.js,tool,sails.js,stackoverflow,6549,sails[-_. ]?js
+scrollbar,concept,scrollbar,stackoverflow,6474,scrollbar
+sitecore,tool,sitecore,stackoverflow,6437,sitecore
+slice,concept,slice,stackoverflow,6351,slice
+solidity,language,solidity,stackoverflow,6560,solidity
+spring-webflux,tool,spring,stackoverflow,6395,spring[-_. ]?webflux
+std,concept,std,stackoverflow,6225,std
+storage,concept,storage,stackoverflow,6734,storage
+structure,concept,structure,stackoverflow,6553,structure
+sublimetext3,tool,sublimetext3,stackoverflow,6322,sublimetext3
+svelte,tool,svelte,stackoverflow,6284,svelte
+task-parallel-library,tool,task-parallel-library,stackoverflow,6292,task[-_. ]?parallel[-_. ]?library
+textarea,concept,textarea,stackoverflow,6396,textarea
+text-files,concept,text-files,stackoverflow,6721,text[-_. ]?files
+this,concept,this,stackoverflow,6339,this
+touch,concept,touch,stackoverflow,6291,touch
+uitabbarcontroller,concept,uitabbarcontroller,stackoverflow,6524,uitabbarcontroller
+undefined,concept,undefined,stackoverflow,6762,undefined
+vectorization,concept,vectorization,stackoverflow,6821,vectorization
+verilog,language,verilog,stackoverflow,6411,verilog
+version,concept,version,stackoverflow,6869,version
+vite,tool,vite,stackoverflow,6808,vite
+vsto,tool,vsto,stackoverflow,6689,vsto
+webgl,tool,webgl,stackoverflow,6731,webgl
+wildfly,tool,wildfly,stackoverflow,6634,wildfly
+windows-phone,tool,windows-phone,stackoverflow,6756,windows[-_. ]?phone
+.net-3.5,tool,.net,stackoverflow,5924,\.net[-_. ]?3[-_. ]?5
+.net-6.0,tool,.net,stackoverflow,5840,\.net[-_. ]?6[-_. ]?0
+64-bit,concept,64-bit,stackoverflow,6109,64[-_. ]?bit
+adobe,concept,adobe,stackoverflow,5988,adobe
+aggregate-functions,concept,aggregate-functions,stackoverflow,5935,aggregate[-_. ]?functions
+alamofire,tool,alamofire,stackoverflow,6076,alamofire
+android-manifest,concept,android-manifest,stackoverflow,6081,android[-_. ]?manifest
+apply,concept,apply,stackoverflow,6038,apply
+app-store-connect,tool,app-store-connect,stackoverflow,6152,app[-_. ]?store[-_. ]?connect
+associations,concept,associations,stackoverflow,6143,associations
+average,concept,average,stackoverflow,5851,average
+azure-ad-b2c,tool,azure-active-directory,stackoverflow,6182,azure[-_. ]?ad[-_. ]?b2c
+background-image,concept,background-image,stackoverflow,6034,background[-_. ]?image
+border,concept,border,stackoverflow,5926,border
+c++20,language,c++,stackoverflow,6190,c\+\+20
+c++-cli,language,c++,stackoverflow,6174,c\+\+[-_. ]?cli
+capybara,tool,capybara,stackoverflow,5937,capybara
+carousel,concept,carousel,stackoverflow,6196,carousel
+chat,concept,chat,stackoverflow,5778,chat
+cluster-analysis,area,cluster-analysis,stackoverflow,6143,cluster[-_. ]?analysis
+compiler-construction,area,compiler-construction,stackoverflow,5874,compiler[-_. ]?construction
+config,concept,config,stackoverflow,6146,config
+couchdb,tool,couchdb,stackoverflow,6126,couchdb
+c-preprocessor,concept,c-preprocessor,stackoverflow,5972,c[-_. ]?preprocessor
+create-react-app,tool,reactjs,stackoverflow,5834,create[-_. ]?react[-_. ]?app
+cross-platform,concept,cross-platform,stackoverflow,6044,cross[-_. ]?platform
+css-float,concept,css-float,stackoverflow,5966,css[-_. ]?float
+directx,tool,directx,stackoverflow,5936,directx
+drawing,concept,drawing,stackoverflow,5922,drawing
+driver,concept,driver,stackoverflow,5979,driver
+editor,concept,editor,stackoverflow,5884,editor
+etl,area,etl,stackoverflow,5935,etl
+excel-2010,tool,excel,stackoverflow,6225,excel[-_. ]?2010
+exec,concept,exec,stackoverflow,5935,exec
+fetch-api,concept,fetch-api,stackoverflow,6183,fetch[-_. ]?api
+field,concept,field,stackoverflow,5924,field
+gatsby,tool,gatsby,stackoverflow,5826,gatsby
+google-sheets-api,tool,google-sheets,stackoverflow,6153,google[-_. ]?sheets[-_. ]?api
+grafana,tool,grafana,stackoverflow,5841,grafana
+gzip,concept,gzip,stackoverflow,6095,gzip
+height,concept,height,stackoverflow,6172,height
+html-lists,concept,html-lists,stackoverflow,5988,html[-_. ]?lists
+html-parsing,concept,html-parsing,stackoverflow,6097,html[-_. ]?parsing
+hyperledger-fabric,tool,hyperledger-fabric,stackoverflow,6188,hyperledger[-_. ]?fabric
+ibm-mobilefirst,tool,ibm-mobilefirst,stackoverflow,6055,ibm[-_. ]?mobilefirst
+instagram,concept,instagram,stackoverflow,6035,instagram
+interop,concept,interop,stackoverflow,5798,interop
+ios-simulator,tool,ios,stackoverflow,6081,ios[-_. ]?simulator
+javafx-8,tool,javafx,stackoverflow,5910,javafx[-_. ]?8
+jira,tool,jira,stackoverflow,5862,jira
+jquery-animate,tool,jquery,stackoverflow,6119,jquery[-_. ]?animate
+lazy-loading,concept,lazy-loading,stackoverflow,6006,lazy[-_. ]?loading
+line,concept,line,stackoverflow,6221,line
+lstm,area,lstm,stackoverflow,6099,lstm
+mapkit,tool,mapkit,stackoverflow,5996,mapkit
+mips,concept,mips,stackoverflow,5874,mips
+moq,tool,moq,stackoverflow,5845,moq
+ms-access-2010,tool,ms-access,stackoverflow,5999,ms[-_. ]?access[-_. ]?2010
+ms-office,tool,ms-office,stackoverflow,5937,ms[-_. ]?office
+multiple-columns,concept,multiple-columns,stackoverflow,5895,multiple[-_. ]?columns
+navbar,concept,navbar,stackoverflow,6112,navbar
+networkx,tool,networkx,stackoverflow,6065,networkx
+nodes,concept,nodes,stackoverflow,6222,nodes
+ocr,area,ocr,stackoverflow,6206,ocr
+osgi,tool,osgi,stackoverflow,6224,osgi
+posix,concept,posix,stackoverflow,6175,posix
+preg-replace,concept,preg-replace,stackoverflow,5817,preg[-_. ]?replace
+prepared-statement,concept,prepared-statement,stackoverflow,6105,prepared[-_. ]?statement
+prestashop,tool,prestashop,stackoverflow,5806,prestashop
+profiling,area,profiling,stackoverflow,6069,profiling
+python-import,concept,python-import,stackoverflow,6043,python[-_. ]?import
+racket,language,racket,stackoverflow,5907,racket
+response,concept,response,stackoverflow,5861,response
+sequence,concept,sequence,stackoverflow,6063,sequence
+signal-processing,area,signal-processing,stackoverflow,5885,signal[-_. ]?processing
+sparql,language,sparql,stackoverflow,6225,sparql
+ssrs-2008,tool,reporting-services,stackoverflow,6125,ssrs[-_. ]?2008
+swt,tool,swt,stackoverflow,6113,swt
+sympy,tool,sympy,stackoverflow,6033,sympy
+tdd,area,tdd,stackoverflow,6133,tdd
+teamcity,tool,teamcity,stackoverflow,6057,teamcity
+telegram,tool,telegram,stackoverflow,6101,telegram
+textures,concept,textures,stackoverflow,5842,textures
+toggle,concept,toggle,stackoverflow,5938,toggle
+transform,concept,transform,stackoverflow,6020,transform
+uinavigationbar,concept,uinavigationbar,stackoverflow,6220,uinavigationbar
+uitextview,concept,uitextview,stackoverflow,5825,uitextview
+unique,concept,unique,stackoverflow,6188,unique
+uri,concept,uri,stackoverflow,6154,uri
+vue-router,tool,vue.js,stackoverflow,6197,vue[-_. ]?router
+warnings,concept,warnings,stackoverflow,5871,warnings
+weblogic,tool,weblogic,stackoverflow,5933,weblogic
+width,concept,width,stackoverflow,6044,width
+wifi,concept,wifi,stackoverflow,5877,wifi
+windows-subsystem-for-linux,tool,windows-subsystem-for-linux,stackoverflow,5970,windows[-_. ]?subsystem[-_. ]?for[-_. ]?linux
+xcode6,tool,xcode,stackoverflow,6099,xcode6
+xmpp,tool,xmpp,stackoverflow,5897,xmpp
+xslt-1.0,language,xslt-1.0,stackoverflow,6133,xslt[-_. ]?1[-_. ]?0
+zooming,concept,zooming,stackoverflow,6025,zooming
+abstract-class,concept,abstract-class,stackoverflow,5343,abstract[-_. ]?class
+activemq-classic,tool,activemq-classic,stackoverflow,5723,activemq[-_. ]?classic
+addition,concept,addition,stackoverflow,5576,addition
+amazon-ecs,tool,amazon-ecs,stackoverflow,5424,amazon[-_. ]?ecs
+amazon-iam,tool,amazon-iam,stackoverflow,5628,amazon[-_. ]?iam
+android-alertdialog,concept,android-alertdialog,stackoverflow,5702,android[-_. ]?alertdialog
+android-animation,concept,android-animation,stackoverflow,5612,android[-_. ]?animation
+android-widget,concept,android-widget,stackoverflow,5711,android[-_. ]?widget
+backup,concept,backup,stackoverflow,5710,backup
+blazor-server-side,tool,blazor,stackoverflow,5401,blazor[-_. ]?server[-_. ]?side
+branch,concept,branch,stackoverflow,5473,branch
+bundle,concept,bundle,stackoverflow,5464,bundle
+cluster-computing,area,cluster-computing,stackoverflow,5478,cluster[-_. ]?computing
+code-coverage,area,code-coverage,stackoverflow,5385,code[-_. ]?coverage
+converters,concept,converters,stackoverflow,5655,converters
+cordova-plugins,tool,cordova,stackoverflow,5546,cordova[-_. ]?plugins
+cxf,tool,cxf,stackoverflow,5433,cxf
+cython,language,cython,stackoverflow,5339,cython
+dialogflow-es,tool,dialogflow-es,stackoverflow,5434,dialogflow[-_. ]?es
+dynamic-programming,area,dynamic-programming,stackoverflow,5705,dynamic[-_. ]?programming
+echo,concept,echo,stackoverflow,5719,echo
+eclipse-rcp,tool,eclipse,stackoverflow,5644,eclipse[-_. ]?rcp
+ember-data,tool,ember.js,stackoverflow,5473,ember[-_. ]?data
+exe,concept,exe,stackoverflow,5421,exe
+extjs4,tool,extjs,stackoverflow,5550,extjs4
+fft,concept,fft,stackoverflow,5429,fft
+firebase-security,tool,firebase,stackoverflow,5605,firebase[-_. ]?security
+fluent-nhibernate,tool,nhibernate,stackoverflow,5492,fluent[-_. ]?nhibernate
+font-awesome,tool,font-awesome,stackoverflow,5625,font[-_. ]?awesome
+google-cloud-dataflow,tool,google-cloud-dataflow,stackoverflow,5534,google[-_. ]?cloud[-_. ]?dataflow
+hashtable,concept,hashtable,stackoverflow,5511,hashtable
+hook,concept,hook,stackoverflow,5712,hook
+hosting,concept,hosting,stackoverflow,5600,hosting
+httpwebrequest,concept,httpwebrequest,stackoverflow,5545,httpwebrequest
+identityserver4,tool,identityserver4,stackoverflow,5401,identityserver4
+instance,concept,instance,stackoverflow,5380,instance
+internet-explorer-11,tool,internet-explorer,stackoverflow,5507,internet[-_. ]?explorer[-_. ]?11
+ionic4,tool,ionic-framework,stackoverflow,5572,ionic4
+java-me,tool,java,stackoverflow,5741,java[-_. ]?me
+jquery-select2,tool,jquery-select2,stackoverflow,5565,jquery[-_. ]?select2
+jstl,tool,jstl,stackoverflow,5440,jstl
+keyboard-shortcuts,concept,keyboard-shortcuts,stackoverflow,5594,keyboard[-_. ]?shortcuts
+knitr,tool,knitr,stackoverflow,5372,knitr
+listener,concept,listener,stackoverflow,5631,listener
+locale,concept,locale,stackoverflow,5315,locale
+lxml,tool,lxml,stackoverflow,5470,lxml
+maven-2,tool,maven,stackoverflow,5681,maven[-_. ]?2
+microsoft-teams,tool,microsoft-teams,stackoverflow,5470,microsoft[-_. ]?teams
+navigation-drawer,concept,navigation-drawer,stackoverflow,5771,navigation[-_. ]?drawer
+npm-install,tool,npm,stackoverflow,5397,npm[-_. ]?install
+nsarray,concept,nsarray,stackoverflow,5330,nsarray
+office-js,tool,office-js,stackoverflow,5753,office[-_. ]?js
+opencl,tool,opencl,stackoverflow,5777,opencl
+openid-connect,tool,openid-connect,stackoverflow,5678,openid[-_. ]?connect
+openpyxl,tool,openpyxl,stackoverflow,5648,openpyxl
+parent-child,concept,parent-child,stackoverflow,5327,parent[-_. ]?child
+performance-testing,area,performance-testing,stackoverflow,5521,performance[-_. ]?testing
+permutation,concept,permutation,stackoverflow,5316,permutation
+phpmailer,tool,phpmailer,stackoverflow,5530,phpmailer
+pipeline,concept,pipeline,stackoverflow,5666,pipeline
+preg-match,concept,preg-match,stackoverflow,5347,preg[-_. ]?match
+progressive-web-apps,area,progressive-web-apps,stackoverflow,5510,progressive[-_. ]?web[-_. ]?apps
+protocols,concept,protocols,stackoverflow,5598,protocols
+prototype,concept,prototype,stackoverflow,5440,prototype
+push,concept,push,stackoverflow,5442,push
+pyqt4,tool,pyqt,stackoverflow,5562,pyqt4
+python-3.6,language,python,stackoverflow,5577,python[-_. ]?3[-_. ]?6
+reactive-programming,area,reactive-programming,stackoverflow,5756,reactive[-_. ]?programming
+refresh,concept,refresh,stackoverflow,5318,refresh
+relationship,concept,relationship,stackoverflow,5641,relationship
+rename,concept,rename,stackoverflow,5494,rename
+rounding,concept,rounding,stackoverflow,5598,rounding
+settimeout,concept,settimeout,stackoverflow,5367,settimeout
+settings,concept,settings,stackoverflow,5418,settings
+sinatra,tool,sinatra,stackoverflow,5358,sinatra
+single-page-application,area,single-page-application,stackoverflow,5378,single[-_. ]?page[-_. ]?application
+spark-streaming,tool,apache-spark,stackoverflow,5581,spark[-_. ]?streaming
+speech-recognition,area,speech-recognition,stackoverflow,5335,speech[-_. ]?recognition
+ssas,tool,ssas,stackoverflow,5639,ssas
+stm32,tool,stm32,stackoverflow,5686,stm32
+subdomain,concept,subdomain,stackoverflow,5733,subdomain
+swift4,language,swift,stackoverflow,5657,swift4
+tableau-api,tool,tableau-api,stackoverflow,5348,tableau[-_. ]?api
+tensorflow2.0,tool,tensorflow,stackoverflow,5599,tensorflow2[-_. ]?0
+teradata,tool,teradata,stackoverflow,5601,teradata
+titanium,tool,titanium,stackoverflow,5317,titanium
+tomcat7,tool,tomcat,stackoverflow,5421,tomcat7
+underscore.js,tool,underscore.js,stackoverflow,5728,underscore[-_. ]?js
+union,concept,union,stackoverflow,5359,union
+user-input,concept,user-input,stackoverflow,5612,user[-_. ]?input
+vhdl,language,vhdl,stackoverflow,5464,vhdl
+virtualbox,tool,virtualbox,stackoverflow,5580,virtualbox
+wamp,tool,wamp,stackoverflow,5431,wamp
+webstorm,tool,webstorm,stackoverflow,5515,webstorm
+win-universal-app,concept,win-universal-app,stackoverflow,5599,win[-_. ]?universal[-_. ]?app
+workflow,concept,workflow,stackoverflow,5422,workflow
+wpf-controls,tool,wpf,stackoverflow,5720,wpf[-_. ]?controls
+xcode4,tool,xcode,stackoverflow,5379,xcode4
+xpages,tool,xpages,stackoverflow,5454,xpages
+action,concept,action,stackoverflow,4901,action
+adapter,concept,adapter,stackoverflow,5018,adapter
+aem,tool,aem,stackoverflow,5003,aem
+ag-grid,tool,ag-grid,stackoverflow,4965,ag[-_. ]?grid
+alert,concept,alert,stackoverflow,4916,alert
+amazon-cloudfront,tool,amazon-cloudfront,stackoverflow,5016,amazon[-_. ]?cloudfront
+anchor,concept,anchor,stackoverflow,5009,anchor
+android-linearlayout,concept,android-linearlayout,stackoverflow,4948,android[-_. ]?linearlayout
+android-notifications,concept,android-notifications,stackoverflow,4942,android[-_. ]?notifications
+angular7,tool,angular,stackoverflow,5199,angular7
+angular-reactive-forms,tool,angular,stackoverflow,4907,angular[-_. ]?reactive[-_. ]?forms
+antd,tool,antd,stackoverflow,5189,antd
+apache-nifi,tool,apache-nifi,stackoverflow,5266,apache[-_. ]?nifi
+apache-pig,tool,apache-pig,stackoverflow,5168,apache[-_. ]?pig
+asp.net-ajax,tool,asp.net,stackoverflow,5280,asp[-_. ]?net[-_. ]?ajax
+azure-databricks,tool,databricks,stackoverflow,5036,azure[-_. ]?databricks
+cell,concept,cell,stackoverflow,5189,cell
+cgi,concept,cgi,stackoverflow,5164,cgi
+codeigniter-3,tool,codeigniter,stackoverflow,5204,codeigniter[-_. ]?3
+codenameone,tool,codenameone,stackoverflow,5018,codenameone
+command-line-arguments,concept,command-line-arguments,stackoverflow,5053,command[-_. ]?line[-_. ]?arguments
+counter,concept,counter,stackoverflow,5275,counter
+cpanel,tool,cpanel,stackoverflow,5236,cpanel
+decorator,concept,decorator,stackoverflow,4998,decorator
+distinct,concept,distinct,stackoverflow,5181,distinct
+eclipselink,tool,eclipselink,stackoverflow,5062,eclipselink
+e-commerce,area,e-commerce,stackoverflow,5241,e[-_. ]?commerce
+es6-promise,concept,es6-promise,stackoverflow,5287,es6[-_. ]?promise
+eval,concept,eval,stackoverflow,4947,eval
+export-to-csv,concept,export-to-csv,stackoverflow,5307,export[-_. ]?to[-_. ]?csv
+facebook-javascript-sdk,tool,facebook-javascript-sdk,stackoverflow,5265,facebook[-_. ]?javascript[-_. ]?sdk
+fancybox,tool,fancybox,stackoverflow,5199,fancybox
+geospatial,area,geospatial,stackoverflow,4928,geospatial
+github-pages,tool,github,stackoverflow,4961,github[-_. ]?pages
+google-maps-markers,concept,google-maps-markers,stackoverflow,5307,google[-_. ]?maps[-_. ]?markers
+google-places-api,tool,google-places-api,stackoverflow,5033,google[-_. ]?places[-_. ]?api
+google-signin,tool,google-signin,stackoverflow,5132,google[-_. ]?signin
+google-tag-manager,tool,google-tag-manager,stackoverflow,4996,google[-_. ]?tag[-_. ]?manager
+gstreamer,tool,gstreamer,stackoverflow,4930,gstreamer
+h2,tool,h2,stackoverflow,5059,h2
+hql,language,hql,stackoverflow,5057,hql
+href,concept,href,stackoverflow,5052,href
+html-email,concept,html-email,stackoverflow,5147,html[-_. ]?email
+html-select,concept,html-select,stackoverflow,5200,html[-_. ]?select
+interpolation,concept,interpolation,stackoverflow,5269,interpolation
+jakarta-mail,tool,jakarta-mail,stackoverflow,5186,jakarta[-_. ]?mail
+jpeg,concept,jpeg,stackoverflow,4939,jpeg
+jquery-events,concept,jquery-events,stackoverflow,5183,jquery[-_. ]?events
+legend,concept,legend,stackoverflow,5194,legend
+linkedin-api,tool,linkedin-api,stackoverflow,5222,linkedin[-_. ]?api
+linq-to-xml,tool,linq,stackoverflow,5059,linq[-_. ]?to[-_. ]?xml
+linux-device-driver,area,linux-device-driver,stackoverflow,5122,linux[-_. ]?device[-_. ]?driver
+load-balancing,area,load-balancing,stackoverflow,5201,load[-_. ]?balancing
+magento2,tool,magento,stackoverflow,4962,magento2
+maven-3,tool,maven,stackoverflow,5239,maven[-_. ]?3
+memcached,tool,memcached,stackoverflow,5167,memcached
+microsoft-edge,tool,microsoft-edge,stackoverflow,5042,microsoft[-_. ]?edge
+mkmapview,tool,mapkit,stackoverflow,4974,mkmapview
+nasm,tool,nasm,stackoverflow,5312,nasm
+nested-loops,concept,nested-loops,stackoverflow,4971,nested[-_. ]?loops
+netty,tool,netty,stackoverflow,4974,netty
+newline,concept,newline,stackoverflow,5132,newline
+nsmutablearray,concept,nsmutablearray,stackoverflow,5300,nsmutablearray
+octave,language,octave,stackoverflow,5313,octave
+opencart,tool,opencart,stackoverflow,5257,opencart
+openlayers,tool,openlayers,stackoverflow,5166,openlayers
+persistence,concept,persistence,stackoverflow,5108,persistence
+pickle,tool,pickle,stackoverflow,4979,pickle
+pom.xml,tool,maven,stackoverflow,5285,pom[-_. ]?xml
+product,concept,product,stackoverflow,5083,product
+python-multiprocessing,concept,python,stackoverflow,4939,python[-_. ]?multiprocessing
+qt4,tool,qt,stackoverflow,5273,qt4
+qt-creator,tool,qt-creator,stackoverflow,4946,qt[-_. ]?creator
+query-string,concept,query-string,stackoverflow,5160,query[-_. ]?string
+rails-activerecord,tool,activerecord,stackoverflow,4900,rails[-_. ]?activerecord
+render,concept,render,stackoverflow,5240,render
+resharper,tool,resharper,stackoverflow,4951,resharper
+responsive,concept,responsive,stackoverflow,5070,responsive
+reverse-proxy,area,reverse-proxy,stackoverflow,5078,reverse[-_. ]?proxy
+ruby-on-rails-3.1,tool,ruby-on-rails,stackoverflow,5232,ruby[-_. ]?on[-_. ]?rails[-_. ]?3[-_. ]?1
+sdl,tool,sdl,stackoverflow,4989,sdl
+segue,concept,segue,stackoverflow,5108,segue
+servicestack,tool,servicestack,stackoverflow,5312,servicestack
+sftp,concept,sftp,stackoverflow,5156,sftp
+silverlight-4.0,tool,silverlight,stackoverflow,5145,silverlight[-_. ]?4[-_. ]?0
+simulation,area,simulation,stackoverflow,5303,simulation
+special-characters,concept,special-characters,stackoverflow,5050,special[-_. ]?characters
+spinner,concept,spinner,stackoverflow,5125,spinner
+spring-cloud,tool,spring,stackoverflow,5172,spring[-_. ]?cloud
+spyder,tool,spyder,stackoverflow,5069,spyder
+sql-insert,concept,sql-insert,stackoverflow,5218,sql[-_. ]?insert
+submit,concept,submit,stackoverflow,5258,submit
+telegram-bot,tool,telegram,stackoverflow,5033,telegram[-_. ]?bot
+textfield,concept,textfield,stackoverflow,5179,textfield
+transition,concept,transition,stackoverflow,5250,transition
+typescript-generics,concept,typescript,stackoverflow,4913,typescript[-_. ]?generics
+url-routing,concept,url-routing,stackoverflow,5139,url[-_. ]?routing
+user-defined-functions,concept,user-defined-functions,stackoverflow,4980,user[-_. ]?defined[-_. ]?functions
+viewmodel,concept,viewmodel,stackoverflow,4955,viewmodel
+alarmmanager,concept,alarmmanager,stackoverflow,4590,alarmmanager
+analytics,area,analytics,stackoverflow,4825,analytics
+android-mediaplayer,concept,android-mediaplayer,stackoverflow,4758,android[-_. ]?mediaplayer
+angular2-routing,tool,angular,stackoverflow,4810,angular2[-_. ]?routing
+angular8,tool,angular,stackoverflow,4699,angular8
+angular-ui-bootstrap,tool,angularjs,stackoverflow,4634,angular[-_. ]?ui[-_. ]?bootstrap
+apache-beam,tool,apache-beam,stackoverflow,4857,apache[-_. ]?beam
+augmented-reality,area,augmented-reality,stackoverflow,4630,augmented[-_. ]?reality
+autodesk-forge,tool,autodesk-forge,stackoverflow,4584,autodesk[-_. ]?forge
+autohotkey,language,autohotkey,stackoverflow,4669,autohotkey
+aws-amplify,tool,aws-amplify,stackoverflow,4877,aws[-_. ]?amplify
+bokeh,tool,bokeh,stackoverflow,4733,bokeh
+boost-asio,tool,boost,stackoverflow,4887,boost[-_. ]?asio
+calculator,concept,calculator,stackoverflow,4603,calculator
+categories,concept,categories,stackoverflow,4633,categories
+classpath,concept,classpath,stackoverflow,4844,classpath
+connection-string,concept,connection-string,stackoverflow,4597,connection[-_. ]?string
+core-graphics,tool,core-graphics,stackoverflow,4782,core[-_. ]?graphics
+cpu,concept,cpu,stackoverflow,4703,cpu
+cross-compiling,concept,cross-compiling,stackoverflow,4638,cross[-_. ]?compiling
+crud,concept,crud,stackoverflow,4581,crud
+csrf,concept,csrf,stackoverflow,4711,csrf
+dask,tool,dask,stackoverflow,4628,dask
+data-analysis,area,data-analysis,stackoverflow,4812,data[-_. ]?analysis
+datasource,concept,datasource,stackoverflow,4735,datasource
+diff,concept,diff,stackoverflow,4672,diff
+documentation,concept,documentation,stackoverflow,4679,documentation
+embed,concept,embed,stackoverflow,4883,embed
+embedded-linux,area,embedded-linux,stackoverflow,4598,embedded[-_. ]?linux
+exchange-server,tool,exchange-server,stackoverflow,4756,exchange[-_. ]?server
+fabricjs,tool,fabricjs,stackoverflow,4623,fabricjs
+gcloud,tool,gcloud,stackoverflow,4588,gcloud
+global,concept,global,stackoverflow,4716,global
+gnu-make,tool,makefile,stackoverflow,4646,gnu[-_. ]?make
+gunicorn,tool,gunicorn,stackoverflow,4614,gunicorn
+hide,concept,hide,stackoverflow,4715,hide
+hiveql,language,hiveql,stackoverflow,4804,hiveql
+inno-setup,tool,inno-setup,stackoverflow,4881,inno[-_. ]?setup
+integration,concept,integration,stackoverflow,4772,integration
+intellisense,concept,intellisense,stackoverflow,4590,intellisense
+ipc,concept,ipc,stackoverflow,4624,ipc
+javafx-2,tool,javafx,stackoverflow,4824,javafx[-_. ]?2
+jbutton,concept,jbutton,stackoverflow,4899,jbutton
+jhipster,tool,jhipster,stackoverflow,4880,jhipster
+karate,tool,karate,stackoverflow,4726,karate
+karma-runner,tool,karma-runner,stackoverflow,4597,karma[-_. ]?runner
+kotlin-coroutines,concept,kotlin,stackoverflow,4807,kotlin[-_. ]?coroutines
+linear-algebra,area,linear-algebra,stackoverflow,4639,linear[-_. ]?algebra
+metaprogramming,concept,metaprogramming,stackoverflow,4855,metaprogramming
+middleware,concept,middleware,stackoverflow,4645,middleware
+mobile-safari,tool,safari,stackoverflow,4652,mobile[-_. ]?safari
+mongoid,tool,mongoid,stackoverflow,4727,mongoid
+monitoring,area,monitoring,stackoverflow,4721,monitoring
+multipartform-data,concept,multipartform-data,stackoverflow,4729,multipartform[-_. ]?data
+mutex,concept,mutex,stackoverflow,4819,mutex
+native,concept,native,stackoverflow,4714,native
+netsuite,tool,netsuite,stackoverflow,4872,netsuite
+ngrx,tool,ngrx,stackoverflow,4645,ngrx
+nsdate,concept,nsdate,stackoverflow,4825,nsdate
+openapi,tool,openapi,stackoverflow,4787,openapi
+overlay,concept,overlay,stackoverflow,4841,overlay
+owin,tool,owin,stackoverflow,4604,owin
+polygon,concept,polygon,stackoverflow,4588,polygon
+postgis,tool,postgis,stackoverflow,4698,postgis
+precision,concept,precision,stackoverflow,4652,precision
+primeng,tool,primeng,stackoverflow,4712,primeng
+project,concept,project,stackoverflow,4780,project
+quarkus,tool,quarkus,stackoverflow,4868,quarkus
+razor-pages,tool,razor,stackoverflow,4676,razor[-_. ]?pages
+return-value,concept,return-value,stackoverflow,4751,return[-_. ]?value
+screen,concept,screen,stackoverflow,4701,screen
+screenshot,concept,screenshot,stackoverflow,4745,screenshot
+sencha-touch,tool,sencha-touch,stackoverflow,4722,sencha[-_. ]?touch
+server-side-rendering,area,server-side-rendering,stackoverflow,4882,server[-_. ]?side[-_. ]?rendering
+service-worker,concept,service-worker,stackoverflow,4720,service[-_. ]?worker
+session-cookies,concept,session-cookies,stackoverflow,4822,session[-_. ]?cookies
+setinterval,concept,setinterval,stackoverflow,4744,setinterval
+sharepoint-2013,tool,sharepoint,stackoverflow,4779,sharepoint[-_. ]?2013
+spring-kafka,tool,spring,stackoverflow,4589,spring[-_. ]?kafka
+sprite,concept,sprite,stackoverflow,4751,sprite
+sql-server-2014,tool,sql-server,stackoverflow,4709,sql[-_. ]?server[-_. ]?2014
+stata,tool,stata,stackoverflow,4655,stata
+static-libraries,concept,static-libraries,stackoverflow,4585,static[-_. ]?libraries
+stdout,concept,stdout,stackoverflow,4822,stdout
+system,concept,system,stackoverflow,4659,system
+threadpool,concept,threadpool,stackoverflow,4731,threadpool
+tortoisesvn,tool,svn,stackoverflow,4894,tortoisesvn
+translation,concept,translation,stackoverflow,4894,translation
+typeorm,tool,typeorm,stackoverflow,4667,typeorm
+typescript-typings,concept,typescript,stackoverflow,4821,typescript[-_. ]?typings
+ubuntu-14.04,tool,ubuntu,stackoverflow,4797,ubuntu[-_. ]?14[-_. ]?04
+ubuntu-16.04,tool,ubuntu,stackoverflow,4888,ubuntu[-_. ]?16[-_. ]?04
+upgrade,concept,upgrade,stackoverflow,4747,upgrade
+visual-studio-2022,tool,visual-studio,stackoverflow,4725,visual[-_. ]?studio[-_. ]?2022
+vscode-extensions,tool,vs-code,stackoverflow,4661,vscode[-_. ]?extensions
+webbrowser-control,concept,webbrowser-control,stackoverflow,4718,webbrowser[-_. ]?control
+webhooks,concept,webhooks,stackoverflow,4845,webhooks
+wildcard,concept,wildcard,stackoverflow,4661,wildcard
+xml-serialization,concept,xml-serialization,stackoverflow,4682,xml[-_. ]?serialization
+addeventlistener,concept,addeventlistener,stackoverflow,4444,addeventlistener
+admin,concept,admin,stackoverflow,4526,admin
+advanced-custom-fields,tool,wordpress,stackoverflow,4529,advanced[-_. ]?custom[-_. ]?fields
+alias,concept,alias,stackoverflow,4517,alias
+amazon-sqs,tool,amazon-sqs,stackoverflow,4293,amazon[-_. ]?sqs
+android-arrayadapter,concept,android-arrayadapter,stackoverflow,4362,android[-_. ]?arrayadapter
+antlr,tool,antlr,stackoverflow,4313,antlr
+apollo,tool,apollo,stackoverflow,4520,apollo
+artifactory,tool,artifactory,stackoverflow,4365,artifactory
+autofac,tool,autofac,stackoverflow,4333,autofac
+aws-cli,tool,amazon-web-services,stackoverflow,4486,aws[-_. ]?cli
+azure-logic-apps,tool,azure-logic-apps,stackoverflow,4418,azure[-_. ]?logic[-_. ]?apps
+bioinformatics,area,bioinformatics,stackoverflow,4452,bioinformatics
+cakephp-3.0,tool,cakephp,stackoverflow,4454,cakephp[-_. ]?3[-_. ]?0
+centos7,tool,centos,stackoverflow,4509,centos7
+chromium,tool,chromium,stackoverflow,4337,chromium
+clone,concept,clone,stackoverflow,4535,clone
+codeblocks,tool,codeblocks,stackoverflow,4289,codeblocks
+collision-detection,concept,collision-detection,stackoverflow,4443,collision[-_. ]?detection
+common-table-expression,concept,common-table-expression,stackoverflow,4330,common[-_. ]?table[-_. ]?expression
+computer-science,area,computer-science,stackoverflow,4449,computer[-_. ]?science
+contextmenu,concept,contextmenu,stackoverflow,4555,contextmenu
+cpu-architecture,area,cpu-architecture,stackoverflow,4344,cpu[-_. ]?architecture
+customization,concept,customization,stackoverflow,4568,customization
+database-migration,concept,database-migration,stackoverflow,4377,database[-_. ]?migration
+decode,concept,decode,stackoverflow,4333,decode
+dynamics-crm-2011,tool,dynamics-crm,stackoverflow,4416,dynamics[-_. ]?crm[-_. ]?2011
+emulation,concept,emulation,stackoverflow,4438,emulation
+enzyme,tool,enzyme,stackoverflow,4278,enzyme
+function-pointers,concept,function-pointers,stackoverflow,4481,function[-_. ]?pointers
+geojson,concept,geojson,stackoverflow,4338,geojson
+gmail-api,tool,gmail,stackoverflow,4317,gmail[-_. ]?api
+google-analytics-api,tool,google-analytics,stackoverflow,4267,google[-_. ]?analytics[-_. ]?api
+gradient,concept,gradient,stackoverflow,4374,gradient
+grails-orm,tool,grails-orm,stackoverflow,4253,grails[-_. ]?orm
+graph-theory,area,graph-theory,stackoverflow,4566,graph[-_. ]?theory
+greatest-n-per-group,concept,greatest-n-per-group,stackoverflow,4302,greatest[-_. ]?n[-_. ]?per[-_. ]?group
+heatmap,concept,heatmap,stackoverflow,4435,heatmap
+ibm-mq,tool,ibm-mq,stackoverflow,4495,ibm[-_. ]?mq
+imap,concept,imap,stackoverflow,4519,imap
+innodb,tool,mysql,stackoverflow,4445,innodb
+inputstream,concept,inputstream,stackoverflow,4374,inputstream
+internet-explorer-9,tool,internet-explorer,stackoverflow,4363,internet[-_. ]?explorer[-_. ]?9
+inversion-of-control,area,inversion-of-control,stackoverflow,4386,inversion[-_. ]?of[-_. ]?control
+kafka-consumer-api,tool,apache-kafka,stackoverflow,4315,kafka[-_. ]?consumer[-_. ]?api
+laravel-5.1,tool,laravel,stackoverflow,4511,laravel[-_. ]?5[-_. ]?1
+limit,concept,limit,stackoverflow,4425,limit
+log4j2,tool,log4j,stackoverflow,4487,log4j2
+message,concept,message,stackoverflow,4502,message
+mouse,concept,mouse,stackoverflow,4341,mouse
+mp3,concept,mp3,stackoverflow,4513,mp3
+ms-access-2007,tool,ms-access,stackoverflow,4344,ms[-_. ]?access[-_. ]?2007
+nan,concept,nan,stackoverflow,4380,nan
+nfc,concept,nfc,stackoverflow,4500,nfc
+object-detection,area,object-detection,stackoverflow,4476,object[-_. ]?detection
+okhttp,tool,okhttp,stackoverflow,4469,okhttp
+oledb,tool,oledb,stackoverflow,4445,oledb
+openstreetmap,tool,openstreetmap,stackoverflow,4351,openstreetmap
+outlook-addin,tool,outlook,stackoverflow,4575,outlook[-_. ]?addin
+paperclip,tool,paperclip,stackoverflow,4271,paperclip
+pass-by-reference,concept,pass-by-reference,stackoverflow,4573,pass[-_. ]?by[-_. ]?reference
+plotly-dash,tool,plotly-dash,stackoverflow,4569,plotly[-_. ]?dash
+plpgsql,language,plpgsql,stackoverflow,4446,plpgsql
+powerbi-desktop,tool,powerbi,stackoverflow,4484,powerbi[-_. ]?desktop
+powershell-2.0,language,powershell,stackoverflow,4428,powershell[-_. ]?2[-_. ]?0
+primary-key,concept,primary-key,stackoverflow,4575,primary[-_. ]?key
+prism,tool,prism,stackoverflow,4446,prism
+proguard,tool,proguard,stackoverflow,4439,proguard
+psycopg2,tool,psycopg2,stackoverflow,4519,psycopg2
+python-typing,concept,python,stackoverflow,4364,python[-_. ]?typing
+rake,tool,rake,stackoverflow,4364,rake
+rdf,concept,rdf,stackoverflow,4337,rdf
+real-time,concept,real-time,stackoverflow,4563,real[-_. ]?time
+recaptcha,tool,recaptcha,stackoverflow,4366,recaptcha
+rows,concept,rows,stackoverflow,4359,rows
+scale,concept,scale,stackoverflow,4538,scale
+shapes,concept,shapes,stackoverflow,4406,shapes
+share,concept,share,stackoverflow,4414,share
+smarty,tool,smarty,stackoverflow,4470,smarty
+soapui,tool,soapui,stackoverflow,4548,soapui
+sparse-matrix,concept,sparse-matrix,stackoverflow,4331,sparse[-_. ]?matrix
+spreadsheet,concept,spreadsheet,stackoverflow,4578,spreadsheet
+string-formatting,concept,string-formatting,stackoverflow,4328,string[-_. ]?formatting
+styled-components,tool,styled-components,stackoverflow,4553,styled[-_. ]?components
+svm,area,svm,stackoverflow,4477,svm
+swagger-ui,tool,swagger,stackoverflow,4555,swagger[-_. ]?ui
+terraform-provider-aws,tool,terraform,stackoverflow,4275,terraform[-_. ]?provider[-_. ]?aws
+tesseract,tool,tesseract,stackoverflow,4413,tesseract
+tidyr,tool,tidyverse,stackoverflow,4397,tidyr
+uicollectionviewcell,concept,uicollectionviewcell,stackoverflow,4456,uicollectionviewcell
+umbraco,tool,umbraco,stackoverflow,4499,umbraco
+variable-assignment,concept,variable-assignment,stackoverflow,4481,variable[-_. ]?assignment
+vlookup,concept,vlookup,stackoverflow,4532,vlookup
+web-deployment,concept,web-deployment,stackoverflow,4576,web[-_. ]?deployment
+whitespace,concept,whitespace,stackoverflow,4409,whitespace
+window-functions,concept,window-functions,stackoverflow,4372,window[-_. ]?functions
+wmi,tool,wmi,stackoverflow,4363,wmi
+wolfram-mathematica,tool,wolfram-mathematica,stackoverflow,4475,wolfram[-_. ]?mathematica
+xss,area,xss,stackoverflow,4468,xss
+access-token,concept,access-token,stackoverflow,4144,access[-_. ]?token
+accordion,concept,accordion,stackoverflow,4148,accordion
+amazon-cloudwatch,tool,amazon-cloudwatch,stackoverflow,4168,amazon[-_. ]?cloudwatch
+android-imageview,concept,android-imageview,stackoverflow,4232,android[-_. ]?imageview
+android-permissions,concept,android-permissions,stackoverflow,4101,android[-_. ]?permissions
+android-view,concept,android-view,stackoverflow,3991,android[-_. ]?view
+antlr4,tool,antlr,stackoverflow,4083,antlr4
+apache-kafka-streams,tool,apache-kafka,stackoverflow,4002,apache[-_. ]?kafka[-_. ]?streams
+asp.net-core-2.0,tool,asp.net-core,stackoverflow,4169,asp[-_. ]?net[-_. ]?core[-_. ]?2[-_. ]?0
+asp.net-mvc-routing,concept,asp.net-mvc-routing,stackoverflow,4150,asp[-_. ]?net[-_. ]?mvc[-_. ]?routing
+atomic,concept,atomic,stackoverflow,4093,atomic
+aws-glue,tool,aws-glue,stackoverflow,4171,aws[-_. ]?glue
+azure-application-insights,tool,azure-application-insights,stackoverflow,4172,azure[-_. ]?application[-_. ]?insights
+batch-processing,area,batch-processing,stackoverflow,4002,batch[-_. ]?processing
+bind,concept,bind,stackoverflow,3979,bind
+blazor-webassembly,tool,blazor,stackoverflow,4084,blazor[-_. ]?webassembly
+bundler,tool,bundler,stackoverflow,4163,bundler
+cakephp-2.0,tool,cakephp,stackoverflow,4090,cakephp[-_. ]?2[-_. ]?0
+call,concept,call,stackoverflow,4183,call
+cdi,tool,cdi,stackoverflow,4044,cdi
+chatbot,area,chatbot,stackoverflow,4242,chatbot
+classloader,concept,classloader,stackoverflow,4159,classloader
+clipboard,concept,clipboard,stackoverflow,4156,clipboard
+contacts,concept,contacts,stackoverflow,3990,contacts
+core-animation,tool,core-animation,stackoverflow,4152,core[-_. ]?animation
+couchbase,tool,couchbase,stackoverflow,4093,couchbase
+ctypes,tool,ctypes,stackoverflow,4242,ctypes
+custom-controls,concept,custom-controls,stackoverflow,4209,custom[-_. ]?controls
+delay,concept,delay,stackoverflow,4223,delay
+digital-ocean,tool,digital-ocean,stackoverflow,3961,digital[-_. ]?ocean
+django-orm,tool,django,stackoverflow,4073,django[-_. ]?orm
+drools,tool,drools,stackoverflow,4089,drools
+exchangewebservices,tool,exchange-server,stackoverflow,4088,exchangewebservices
+facebook-like,concept,facebook-like,stackoverflow,3975,facebook[-_. ]?like
+filenames,concept,filenames,stackoverflow,4189,filenames
+firemonkey,tool,firemonkey,stackoverflow,3997,firemonkey
+flutter-web,tool,flutter,stackoverflow,4045,flutter[-_. ]?web
+game-development,area,game-development,stackoverflow,4099,game[-_. ]?development
+google-plus,concept,google-plus,stackoverflow,4097,google[-_. ]?plus
+igraph,tool,igraph,stackoverflow,4019,igraph
+iis-7.5,tool,iis,stackoverflow,4181,iis[-_. ]?7[-_. ]?5
+internet-explorer-7,tool,internet-explorer,stackoverflow,4084,internet[-_. ]?explorer[-_. ]?7
+ios9,tool,ios,stackoverflow,4144,ios9
+javabeans,concept,javabeans,stackoverflow,3976,javabeans
+jax-ws,tool,jax-ws,stackoverflow,4037,jax[-_. ]?ws
+jsonp,concept,jsonp,stackoverflow,4029,jsonp
+junit4,tool,junit,stackoverflow,4143,junit4
+lapply,concept,lapply,stackoverflow,4054,lapply
+laravel-5.3,tool,laravel,stackoverflow,4201,laravel[-_. ]?5[-_. ]?3
+laravel-5.4,tool,laravel,stackoverflow,4139,laravel[-_. ]?5[-_. ]?4
+linker-errors,concept,linker-errors,stackoverflow,4038,linker[-_. ]?errors
+liquid,language,liquid,stackoverflow,4018,liquid
+log4net,tool,log4net,stackoverflow,4011,log4net
+md5,concept,md5,stackoverflow,4068,md5
+message-queue,area,message-queue,stackoverflow,3979,message[-_. ]?queue
+naming-conventions,concept,naming-conventions,stackoverflow,4016,naming[-_. ]?conventions
+netlogo,tool,netlogo,stackoverflow,4206,netlogo
+nsdictionary,concept,nsdictionary,stackoverflow,4098,nsdictionary
+onclicklistener,concept,onclicklistener,stackoverflow,4167,onclicklistener
+oracle12c,tool,oracle-database,stackoverflow,3974,oracle12c
+orientation,concept,orientation,stackoverflow,4157,orientation
+padding,concept,padding,stackoverflow,4032,padding
+panel,concept,panel,stackoverflow,4046,panel
+parquet,tool,parquet,stackoverflow,4115,parquet
+payment-gateway,area,payment-gateway,stackoverflow,4231,payment[-_. ]?gateway
+phoenix-framework,tool,phoenix-framework,stackoverflow,4072,phoenix[-_. ]?framework
+phonegap-plugins,tool,cordova,stackoverflow,4175,phonegap[-_. ]?plugins
+pixel,concept,pixel,stackoverflow,4052,pixel
+probability,area,probability,stackoverflow,4042,probability
+programming-languages,concept,programming-languages,stackoverflow,4048,programming[-_. ]?languages
+puppet,tool,puppet,stackoverflow,4102,puppet
+python-3.7,language,python,stackoverflow,4093,python[-_. ]?3[-_. ]?7
+python-multithreading,concept,python,stackoverflow,4105,python[-_. ]?multithreading
+qr-code,concept,qr-code,stackoverflow,4126,qr[-_. ]?code
+raspberry-pi3,tool,raspberry-pi,stackoverflow,4033,raspberry[-_. ]?pi3
+rdd,concept,rdd,stackoverflow,4062,rdd
+react-bootstrap,tool,react-bootstrap,stackoverflow,4021,react[-_. ]?bootstrap
+rvm,tool,rvm,stackoverflow,4101,rvm
+rx-java2,tool,rx-java,stackoverflow,4134,rx[-_. ]?java2
+scenekit,tool,scenekit,stackoverflow,4137,scenekit
+selection,concept,selection,stackoverflow,4052,selection
+sharepoint-online,tool,sharepoint,stackoverflow,3960,sharepoint[-_. ]?online
+spotify,tool,spotify,stackoverflow,3975,spotify
+stack-overflow,concept,stack-overflow,stackoverflow,4252,stack[-_. ]?overflow
+subclass,concept,subclass,stackoverflow,4170,subclass
+sublimetext2,tool,sublimetext3,stackoverflow,4030,sublimetext2
+symfony1,tool,symfony,stackoverflow,3975,symfony1
+symfony4,tool,symfony,stackoverflow,4065,symfony4
+travis-ci,tool,travis-ci,stackoverflow,4070,travis[-_. ]?ci
+uiimagepickercontroller,concept,uiimagepickercontroller,stackoverflow,4110,uiimagepickercontroller
+valgrind,tool,valgrind,stackoverflow,4229,valgrind
+variadic-templates,concept,variadic-templates,stackoverflow,4096,variadic[-_. ]?templates
+webclient,tool,webclient,stackoverflow,4076,webclient
+winrt-xaml,tool,windows-runtime,stackoverflow,3985,winrt[-_. ]?xaml
+wso2-esb,tool,wso2,stackoverflow,4099,wso2[-_. ]?esb
+wxwidgets,tool,wxwidgets,stackoverflow,4252,wxwidgets
+xcode5,tool,xcode,stackoverflow,3964,xcode5
+xcode8,tool,xcode,stackoverflow,4188,xcode8
+yarnpkg,tool,yarnpkg,stackoverflow,4241,yarnpkg
+.net-4.5,tool,.net,stackoverflow,3777,\.net[-_. ]?4[-_. ]?5
+activex,tool,activex,stackoverflow,3809,activex
+ads,concept,ads,stackoverflow,3869,ads
+afnetworking,tool,afnetworking,stackoverflow,3731,afnetworking
+android-canvas,concept,android-canvas,stackoverflow,3790,android[-_. ]?canvas
+android-relativelayout,concept,android-relativelayout,stackoverflow,3847,android[-_. ]?relativelayout
+angular-routing,tool,angular,stackoverflow,3761,angular[-_. ]?routing
+apache-kafka-connect,tool,apache-kafka,stackoverflow,3831,apache[-_. ]?kafka[-_. ]?connect
+automatic-ref-counting,concept,automatic-ref-counting,stackoverflow,3830,automatic[-_. ]?ref[-_. ]?counting
+aws-cdk,tool,aws-cdk,stackoverflow,3880,aws[-_. ]?cdk
+azureservicebus,tool,azureservicebus,stackoverflow,3878,azureservicebus
+capistrano,tool,capistrano,stackoverflow,3867,capistrano
+clr,tool,.net,stackoverflow,3957,clr
+cocos2d-x,tool,cocos2d-x,stackoverflow,3851,cocos2d[-_. ]?x
+code-generation,concept,code-generation,stackoverflow,3905,code[-_. ]?generation
+command-prompt,concept,command-prompt,stackoverflow,3837,command[-_. ]?prompt
+complexity-theory,area,complexity-theory,stackoverflow,3877,complexity[-_. ]?theory
+data-manipulation,concept,data-manipulation,stackoverflow,3931,data[-_. ]?manipulation
+distance,concept,distance,stackoverflow,3959,distance
+django-urls,tool,django,stackoverflow,3767,django[-_. ]?urls
+each,concept,each,stackoverflow,3859,each
+elisp,language,elisp,stackoverflow,3789,elisp
+entity-framework-5,tool,entity-framework,stackoverflow,3895,entity[-_. ]?framework[-_. ]?5
+facebook-opengraph,concept,facebook-opengraph,stackoverflow,3923,facebook[-_. ]?opengraph
+firebird,tool,firebird,stackoverflow,3778,firebird
+flex4,tool,apache-flex,stackoverflow,3893,flex4
+future,concept,future,stackoverflow,3898,future
+gallery,concept,gallery,stackoverflow,3732,gallery
+game-engine,area,game-engine,stackoverflow,3805,game[-_. ]?engine
+game-physics,area,game-physics,stackoverflow,3945,game[-_. ]?physics
+github-api,tool,github,stackoverflow,3762,github[-_. ]?api
+google-cloud-sql,tool,google-cloud-sql,stackoverflow,3867,google[-_. ]?cloud[-_. ]?sql
+grand-central-dispatch,tool,grand-central-dispatch,stackoverflow,3772,grand[-_. ]?central[-_. ]?dispatch
+hadoop-yarn,tool,hadoop,stackoverflow,3755,hadoop[-_. ]?yarn
+httpresponse,concept,httpresponse,stackoverflow,3830,httpresponse
+hyperledger,tool,hyperledger-fabric,stackoverflow,3914,hyperledger
+immutability,concept,immutability,stackoverflow,3737,immutability
+inline,concept,inline,stackoverflow,3813,inline
+iot,area,iot,stackoverflow,3857,iot
+ip-address,concept,ip-address,stackoverflow,3844,ip[-_. ]?address
+junit5,tool,junit,stackoverflow,3792,junit5
+kubernetes-ingress,tool,kubernetes,stackoverflow,3908,kubernetes[-_. ]?ingress
+liquibase,tool,liquibase,stackoverflow,3876,liquibase
+loading,concept,loading,stackoverflow,3830,loading
+manifest,concept,manifest,stackoverflow,3858,manifest
+margin,concept,margin,stackoverflow,3756,margin
+marklogic,tool,marklogic,stackoverflow,3908,marklogic
+marshalling,concept,marshalling,stackoverflow,3774,marshalling
+matlab-figure,concept,matlab,stackoverflow,3843,matlab[-_. ]?figure
+mdx,language,mdx,stackoverflow,3951,mdx
+mean,concept,mean,stackoverflow,3952,mean
+mean-stack,area,mean-stack,stackoverflow,3850,mean[-_. ]?stack
+media-player,concept,media-player,stackoverflow,3929,media[-_. ]?player
+microcontroller,area,microcontroller,stackoverflow,3772,microcontroller
+microsoft-metro,concept,microsoft-metro,stackoverflow,3864,microsoft[-_. ]?metro
+minecraft,concept,minecraft,stackoverflow,3845,minecraft
+ninject,tool,ninject,stackoverflow,3843,ninject
+nsuserdefaults,concept,nsuserdefaults,stackoverflow,3772,nsuserdefaults
+nuget-package,tool,nuget,stackoverflow,3756,nuget[-_. ]?package
+numpy-ndarray,tool,numpy,stackoverflow,3928,numpy[-_. ]?ndarray
+nvidia,concept,nvidia,stackoverflow,3739,nvidia
+one-to-many,concept,one-to-many,stackoverflow,3757,one[-_. ]?to[-_. ]?many
+opengl-es-2.0,tool,opengl,stackoverflow,3894,opengl[-_. ]?es[-_. ]?2[-_. ]?0
+openxml,tool,openxml,stackoverflow,3824,openxml
+option-type,concept,option-type,stackoverflow,3837,option[-_. ]?type
+pdfbox,tool,pdfbox,stackoverflow,3742,pdfbox
+pentaho,tool,pentaho,stackoverflow,3840,pentaho
+pinvoke,concept,pinvoke,stackoverflow,3816,pinvoke
+psql,tool,postgresql,stackoverflow,3750,psql
+pyodbc,tool,pyodbc,stackoverflow,3902,pyodbc
+python-sphinx,tool,python-sphinx,stackoverflow,3831,python[-_. ]?sphinx
+quartz-scheduler,tool,quartz-scheduler,stackoverflow,3779,quartz[-_. ]?scheduler
+raster,concept,raster,stackoverflow,3779,raster
+redhat,tool,redhat,stackoverflow,3826,redhat
+replication,concept,replication,stackoverflow,3892,replication
+reshape,concept,reshape,stackoverflow,3894,reshape
+reverse,concept,reverse,stackoverflow,3818,reverse
+reverse-engineering,area,reverse-engineering,stackoverflow,3947,reverse[-_. ]?engineering
+router,concept,router,stackoverflow,3758,router
+selector,concept,selector,stackoverflow,3887,selector
+sencha-touch-2,tool,sencha-touch,stackoverflow,3832,sencha[-_. ]?touch[-_. ]?2
+session-variables,concept,session-variables,stackoverflow,3831,session[-_. ]?variables
+simplexml,tool,simplexml,stackoverflow,3928,simplexml
+spacy,tool,spacy,stackoverflow,3790,spacy
+splash-screen,concept,splash-screen,stackoverflow,3728,splash[-_. ]?screen
+sql-injection,area,sql-injection,stackoverflow,3803,sql[-_. ]?injection
+sql-server-2016,tool,sql-server,stackoverflow,3866,sql[-_. ]?server[-_. ]?2016
+stdin,concept,stdin,stackoverflow,3937,stdin
+system-calls,concept,system-calls,stackoverflow,3814,system[-_. ]?calls
+text-to-speech,area,text-to-speech,stackoverflow,3738,text[-_. ]?to[-_. ]?speech
+tornado,tool,tornado,stackoverflow,3750,tornado
+ui-automation,area,ui-automation,stackoverflow,3831,ui[-_. ]?automation
+unity-container,tool,unity-container,stackoverflow,3890,unity[-_. ]?container
+urllib,tool,urllib,stackoverflow,3945,urllib
+web-component,concept,web-component,stackoverflow,3841,web[-_. ]?component
+wget,tool,wget,stackoverflow,3829,wget
+wicket,tool,wicket,stackoverflow,3753,wicket
+wkwebview,concept,wkwebview,stackoverflow,3864,wkwebview
+xcode7,tool,xcode,stackoverflow,3923,xcode7
+zig,language,zig,manual,0,zig
+elm,language,elm,manual,0,elm
+nim,language,nim,manual,0,nim
+crystal-lang,language,crystal-lang,manual,0,crystal[-_. ]?lang
+dbt,tool,dbt,manual,0,dbt
+clickhouse,tool,clickhouse,manual,0,clickhouse
+duckdb,tool,duckdb,manual,0,duckdb
+minio,tool,minio,manual,0,minio
+polars,tool,polars,manual,0,polars
+pyarrow,tool,pyarrow,manual,0,pyarrow
+dagster,tool,dagster,manual,0,dagster
+prefect,tool,prefect,manual,0,prefect
+trino,tool,trino,manual,0,trino
+presto,tool,presto,manual,0,presto
+apache-iceberg,tool,apache-iceberg,manual,0,apache[-_. ]?iceberg
+delta-lake,tool,delta-lake,manual,0,delta[-_. ]?lake
+apache-superset,tool,apache-superset,manual,0,apache[-_. ]?superset
+metabase,tool,metabase,manual,0,metabase
+looker,tool,looker,manual,0,looker
+great-expectations,tool,great-expectations,manual,0,great[-_. ]?expectations
+soda-core,tool,soda-core,manual,0,soda[-_. ]?core
+langchain,tool,langchain,manual,0,langchain
+langgraph,tool,langgraph,manual,0,langgraph
+llamaindex,tool,llamaindex,manual,0,llamaindex
+openai-api,tool,openai-api,manual,0,openai[-_. ]?api
+anthropic,tool,anthropic,manual,0,anthropic
+claude,tool,anthropic,manual,0,claude
+ollama,tool,ollama,manual,0,ollama
+vllm,tool,vllm,manual,0,vllm
+huggingface,tool,huggingface,manual,0,huggingface
+transformers,tool,transformers,manual,0,transformers
+mcp,tool,mcp,manual,0,mcp
+pinecone,tool,pinecone,manual,0,pinecone
+weaviate,tool,weaviate,manual,0,weaviate
+qdrant,tool,qdrant,manual,0,qdrant
+chromadb,tool,chromadb,manual,0,chromadb
+milvus,tool,milvus,manual,0,milvus
+pydantic,tool,pydantic,manual,0,pydantic
+ruff,tool,ruff,manual,0,ruff
+mypy,tool,mypy,manual,0,mypy
+uv,tool,uv,manual,0,uv
+poetry,tool,poetry,manual,0,poetry
+pre-commit,tool,pre-commit,manual,0,pre[-_. ]?commit
+hatch,tool,hatch,manual,0,hatch
+terragrunt,tool,terragrunt,manual,0,terragrunt
+pulumi,tool,pulumi,manual,0,pulumi
+argo-cd,tool,argo-cd,manual,0,argo[-_. ]?cd
+argo-workflows,tool,argo-workflows,manual,0,argo[-_. ]?workflows
+vault,tool,vault,manual,0,vault
+consul,tool,consul,manual,0,consul
+nomad,tool,nomad,manual,0,nomad
+opentelemetry,tool,opentelemetry,manual,0,opentelemetry
+datadog,tool,datadog,manual,0,datadog
+splunk,tool,splunk,manual,0,splunk
+loki,tool,loki,manual,0,loki
+jaeger,tool,jaeger,manual,0,jaeger
+sentry,tool,sentry,manual,0,sentry
+deno,tool,deno,manual,0,deno
+bun,tool,bun,manual,0,bun
+astro,tool,astro,manual,0,astro
+remix,tool,remix,manual,0,remix
+svelte-kit,tool,svelte-kit,manual,0,svelte[-_. ]?kit
+solidjs,tool,solidjs,manual,0,solidjs
+htmx,tool,htmx,manual,0,htmx
+tanstack-query,tool,tanstack-query,manual,0,tanstack[-_. ]?query
+trpc,tool,trpc,manual,0,trpc
+prisma,tool,prisma,manual,0,prisma
+drizzle,tool,drizzle,manual,0,drizzle
+zod,tool,zod,manual,0,zod
+supabase,tool,supabase,manual,0,supabase
+planetscale,tool,planetscale,manual,0,planetscale
+vercel,tool,vercel,manual,0,vercel
+netlify,tool,netlify,manual,0,netlify
+cloudflare-workers,tool,cloudflare-workers,manual,0,cloudflare[-_. ]?workers
+confluence,tool,confluence,manual,0,confluence
+notion,tool,notion,manual,0,notion
+figma,tool,figma,manual,0,figma
+miro,tool,miro,manual,0,miro
+linear,tool,linear,manual,0,linear
+asana,tool,asana,manual,0,asana
+trello,tool,trello,manual,0,trello
+servicenow,tool,servicenow,manual,0,servicenow
+slack,tool,slack,manual,0,slack
+playwright,tool,playwright,manual,0,playwright
+vitest,tool,vitest,manual,0,vitest
+k6,tool,k6,manual,0,k6
+locust,tool,locust,manual,0,locust
+podman,tool,podman,manual,0,podman
+containerd,tool,containerd,manual,0,containerd
+rancher,tool,rancher,manual,0,rancher
+openstack,tool,openstack,manual,0,openstack
+feast,tool,feast,manual,0,feast
+mlflow,tool,mlflow,manual,0,mlflow
+kubeflow,tool,kubeflow,manual,0,kubeflow
+airbyte,tool,airbyte,manual,0,airbyte
+fivetran,tool,fivetran,manual,0,fivetran
+meltano,tool,meltano,manual,0,meltano
+singer-io,tool,singer-io,manual,0,singer[-_. ]?io
+debezium,tool,debezium,manual,0,debezium
+yugabytedb,tool,yugabytedb,manual,0,yugabytedb
+cockroachdb,tool,cockroachdb,manual,0,cockroachdb
+timescaledb,tool,timescaledb,manual,0,timescaledb
+questdb,tool,questdb,manual,0,questdb
+influxdb,tool,influxdb,manual,0,influxdb
+victoriametrics,tool,victoriametrics,manual,0,victoriametrics
+opensearch,tool,opensearch,manual,0,opensearch
+spark-connect,tool,apache-spark,manual,0,spark[-_. ]?connect
+flink-sql,tool,apache-flink,manual,0,flink[-_. ]?sql
+ksqldb,tool,ksqldb,manual,0,ksqldb
+nifi,tool,apache-nifi,manual,0,nifi
+rag,area,rag,manual,0,rag
+vector-database,area,vector-database,manual,0,vector[-_. ]?database

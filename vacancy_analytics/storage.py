@@ -7,6 +7,7 @@ from collections.abc import Iterable, Iterator
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
 from typing import TYPE_CHECKING, Any
+from urllib.parse import quote
 
 import boto3
 import pyarrow as pa
@@ -18,6 +19,17 @@ if TYPE_CHECKING:
 RAW_BUCKET = "raw"
 JOBS_DATASET = "jobs"
 BOARDS_DATASET = "boards"
+
+RAW_JOB_SCHEMA = pa.schema(
+    [
+        ("vendor", pa.string()),
+        ("board_slug", pa.string()),
+        ("job_id", pa.string()),
+        ("raw", pa.string()),
+        ("ingested_at", pa.timestamp("us", tz="UTC")),
+        ("logical_date", pa.date32()),
+    ]
+)
 
 
 def make_s3_client() -> S3Client:
@@ -88,8 +100,10 @@ def write_parquet(
     jobs: list[RawJob],
     key: str,
     bucket: str = RAW_BUCKET,
+    *,
+    schema: pa.Schema | None = None,
 ) -> int:
-    if not jobs:
+    if not jobs and schema is None:
         return 0
 
     table = pa.table(
@@ -100,7 +114,8 @@ def write_parquet(
             "raw": [j.raw for j in jobs],
             "ingested_at": [j.ingested_at for j in jobs],
             "logical_date": [j.logical_date for j in jobs],
-        }
+        },
+        schema=schema,
     )
 
     buffer = io.BytesIO()
@@ -109,6 +124,35 @@ def write_parquet(
 
     client.put_object(Bucket=bucket, Key=key, Body=body)
     return len(body)
+
+
+def require_board_partition_layout(
+    client: S3Client,
+    vendor: str,
+    logical_date: date,
+    bucket: str = RAW_BUCKET,
+) -> None:
+    prefix = partition_prefix(JOBS_DATASET, vendor, logical_date)
+    if list_keys(client, f"{prefix}part-", bucket):
+        raise ValueError(f"{vendor}/{logical_date}: партиция записана в старом формате")
+
+
+def write_board_partition(
+    client: S3Client,
+    vendor: str,
+    logical_date: date,
+    board_slug: str,
+    jobs: list[RawJob],
+    bucket: str = RAW_BUCKET,
+) -> tuple[str, int]:
+    expected = (vendor, logical_date, board_slug)
+    if any((job.vendor, job.logical_date, job.board_slug) != expected for job in jobs):
+        raise ValueError(f"{vendor}/{logical_date}/{board_slug}: запись из другой доски")
+
+    prefix = partition_prefix(JOBS_DATASET, vendor, logical_date)
+    key = f"{prefix}board={quote(board_slug, safe='')}/jobs.parquet"
+    size = write_parquet(client, jobs, key, bucket, schema=RAW_JOB_SCHEMA)
+    return key, size
 
 
 def batched(items: Iterable[RawJob], size: int) -> Iterator[list[RawJob]]:
@@ -155,8 +199,11 @@ def write_board_statuses(
     logical_date: date,
     ingested_at: datetime,
     bucket: str = RAW_BUCKET,
+    *,
+    failure_reasons: dict[str, str] | None = None,
 ) -> str:
     key = f"{partition_prefix(BOARDS_DATASET, vendor, logical_date)}boards.parquet"
+    reasons = failure_reasons or {}
     table = pa.table(
         {
             "vendor": [vendor] * len(statuses),
@@ -164,6 +211,10 @@ def write_board_statuses(
             "status": [status for _, status in statuses],
             "ingested_at": [ingested_at] * len(statuses),
             "logical_date": [logical_date] * len(statuses),
+            "failure_reason": pa.array(
+                [reasons.get(slug) for slug, _ in statuses],
+                type=pa.string(),
+            ),
         }
     )
     buffer = io.BytesIO()

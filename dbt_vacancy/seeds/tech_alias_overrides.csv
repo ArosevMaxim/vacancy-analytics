@@ -1,0 +1,65 @@
+action,alias,canonical
+block,go,
+block,r,
+block,c,
+block,az,
+block,vc,
+block,hg,
+block,ie,
+add,golang,go
+add,go lang,go
+add,go language,go
+add,go programming,go
+add,go developer,go
+add,r programming,r
+add,r language,r
+add,r shiny,r
+add,c programming,c
+add,c language,c
+add,c c++,c
+add,ansi c,c
+add,embedded c,c
+block,make,
+block,market,
+block,requests,
+block,processing,
+block,linkedin,
+block,span,
+block,room,
+block,less,
+block,air,
+block,exchange,
+block,assembly,
+block,backbone,
+block,coffee,
+block,scheme,
+block,liquid,
+block,boost,
+block,jersey,
+block,batch,
+block,express,
+block,amplify,
+block,sheets,
+block,gtm,
+block,apache,
+block,com,
+block,maui,
+block,jackson,
+add,apache http,apache
+add,apache httpd,apache
+add,httpd,apache
+add,.net maui,maui
+add,dotnet maui,maui
+add,python requests,python-requests
+add,linkedin api,linkedin-api
+add,adobe air,air
+add,assembly language,assembly
+add,x86 assembly,assembly
+add,express.js,express
+add,expressjs,express
+add,express js,express
+add,less css,less
+add,lesscss,less
+add,liquid template,liquid
+add,shopify liquid,liquid
+add,boost library,boost

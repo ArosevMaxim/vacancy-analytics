@@ -1,0 +1,39 @@
+kind,priority,value,pattern
+seniority,95,intern,\m(intern|internship|trainee|apprentice|co.?op|werkstudent|praktikum|praktikant|stagiaire)\M
+seniority,85,principal,\m(principal|distinguished|fellow)\M
+seniority,80,staff,\m(staff)\M
+seniority,75,senior,\m(senior|sr|snr|senior|sénior|senor)\M
+seniority,70,lead,\m(lead|leader|leitung)\M
+seniority,55,mid,\m(mid|middle|iii|ii)\M
+seniority,50,junior,\m(junior|jr|entry.?level|graduate|grad|einsteiger)\M
+seniority,45,executive,\m(chief|cto|cio|cpo|vp|svp|evp)\M
+seniority,40,director,\m(director|head|direktor|directeur)\M
+seniority,35,manager,\m(manager|mgr|gerente|responsable)\M
+track,10,management,\m(manager|mgr|director|head|chief|vp|svp|evp|gerente|direktor|leitung)\M
+family,100,data-engineering,\m(data engineer|data engineering|analytics engineer|etl developer|data platform)\M
+family,99,ml-ai,\m(machine learning|deep learning|ml engineer|ai engineer|applied scientist|research scientist|nlp|computer vision)\M
+family,98,data-science,\m(data scientist|data science|cientista de dados)\M
+family,97,analytics,\m(data analyst|business analyst|bi analyst|business intelligence|analytics manager)\M
+family,96,devops,\m(devops|sre|site reliability|platform engineer|infrastructure engineer|cloud engineer)\M
+family,95,security,\m(security|infosec|appsec|penetration|cryptography|sicherheit)\M
+family,94,qa,\m(qa|quality assurance|test engineer|sdet|automation engineer)\M
+family,93,mobile,\m(android|ios)\M|\mmobile (developer|engineer|app|application|software)\M
+family,92,embedded,\m(embedded|firmware|fpga|asic)\M
+family,91,gamedev,\m(game|gameplay|unreal|unity)\M
+family,90,frontend,\m(frontend|front.?end|web developer)\M
+family,89,backend,\m(backend|back.?end)\M
+family,88,fullstack,\m(full.?stack)\M
+family,87,architecture,\m(architect|arquitecto|architekt)\M
+family,86,product,\m(product manager|product owner|technical program manager|tpm)\M
+family,85,design,\m(designer|ux|user experience|graphic design|diseñador)\M
+family,84,sales,\m(sales|account executive|account manager|business development|bdr|sdr|solutions engineer|partnerships|comercial|ventas|vendas|vertrieb)\M
+family,83,engineering-other,\m(mechanical|electrical|civil|chemical|industrial|manufacturing|hardware|process) engineer\M
+family,82,hr,\m(recruiter|recruiting|talent|human resources|personal)\M
+family,81,marketing,\m(marketing|content|seo|social media|brand)\M
+family,80,support,\m(support|customer success|help desk|service desk|atendimento)\M
+family,79,finance,\m(finance|financial|accountant|accounting|controller|payroll|audit|contabil|finanzas)\M
+family,78,legal,\m(legal|counsel|attorney|paralegal|compliance)\M
+family,77,healthcare,\m(nurse|clinical|physician|therapist|medical|caregiver|enfermeir|psychiatrist|surgeon)\M
+family,76,operations,\m(warehouse|logistics|driver|operator|technician|cashier|retail|facilities|logistica)\M
+family,51,software,\m(ingenieur|ingénieur|ingeniero|desarrollador|développeur|entwickler|desenvolvedor|sviluppatore|programmeur|logiciel)\M
+family,50,software,\m(software|developer|engineer|programmer|swe)\M

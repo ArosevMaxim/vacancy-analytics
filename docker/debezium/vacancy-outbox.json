@@ -1,0 +1,23 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "tasks.max": "1",
+  "database.hostname": "ods",
+  "database.port": "5432",
+  "database.dbname": "${env:ODS_DB}",
+  "database.user": "${env:ODS_USER}",
+  "database.password": "${env:ODS_PASSWORD}",
+  "topic.prefix": "vacancy-cdc",
+  "plugin.name": "pgoutput",
+  "publication.name": "vacancy_outbox_pub",
+  "publication.autocreate.mode": "disabled",
+  "slot.name": "vacancy_outbox_slot",
+  "slot.drop.on.stop": "false",
+  "table.include.list": "ods.job_outbox",
+  "snapshot.mode": "no_data",
+  "key.converter": "org.apache.kafka.connect.storage.StringConverter",
+  "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+  "value.converter.schemas.enable": "false",
+  "transforms": "outbox",
+  "transforms.outbox.type": "io.debezium.transforms.outbox.EventRouter",
+  "transforms.outbox.table.expand.json.payload": "true"
+}

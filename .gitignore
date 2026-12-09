@@ -21,3 +21,6 @@ data/
 *.parquet
 
 logs/
+/pipeline-*.log
+
+tree.py

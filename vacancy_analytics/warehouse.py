@@ -38,6 +38,49 @@ def run_clickhouse(sql: str) -> str:
         raise RuntimeError(f"ClickHouse {response.status_code}: {response.text[:2000]}")
     return response.text
 
+def verify_bi_snapshot(logical_date: date) -> None:
+    from vacancy_analytics.ods import connect_ods
+
+    with closing(connect_ods()) as conn, conn.cursor() as cur:
+        conn.set_session(readonly=True)
+        cur.execute(
+            """
+            SELECT vendor, count(*)
+            FROM ods.jobs
+            WHERE last_seen_date = %s
+            GROUP BY vendor
+            """,
+            (logical_date,),
+        )
+        expected: dict[str, int] = dict(cur.fetchall())
+
+    if not expected:
+        raise RuntimeError(f"В ODS нет вакансий, наблюдавшихся {logical_date}")
+
+    response = run_clickhouse(
+        "SELECT vendor, count() FROM vacancy_marts.fct_vacancy "
+        f"WHERE last_seen_date = toDate('{logical_date.isoformat()}') "
+        "GROUP BY vendor FORMAT TSV"
+    )
+    actual = {}
+    for line in response.splitlines():
+        vendor, count = line.split("\t")
+        actual[vendor] = int(count)
+
+    if expected != actual:
+        differences = {
+            vendor: (expected.get(vendor, 0), actual.get(vendor, 0))
+            for vendor in sorted(expected.keys() | actual.keys())
+            if expected.get(vendor) != actual.get(vendor)
+        }
+        raise RuntimeError(f"Расхождения за {logical_date} (ODS, ClickHouse): {differences}")
+
+    log.info(
+        "Витрина Superset за %s проверена: %d вакансий, %d источников",
+        logical_date,
+        sum(actual.values()),
+        len(actual),
+    )
 
 def list_vendors() -> list[str]:
     from vacancy_analytics.ods import connect_ods
