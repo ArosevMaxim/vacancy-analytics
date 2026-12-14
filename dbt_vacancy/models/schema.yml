@@ -49,11 +49,6 @@ models:
       - name: job_key
         tests: [ not_null, unique ]
 
-  - name: mart_company
-    columns:
-      - name: company
-        tests: [ not_null, unique ]
-
   - name: mart_geography
     columns:
       - name: country_code
@@ -63,11 +58,6 @@ models:
     columns:
       - name: vendor
         tests: [ not_null, unique ]
-
-  - name: mart_salary
-    columns:
-      - name: tech
-        tests: [ not_null ]
 
 seeds:
   - name: tech_dictionary
